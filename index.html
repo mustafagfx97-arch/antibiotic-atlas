@@ -478,7 +478,66 @@ select,.field input{background:#0d1d27;color:var(--text);border:1px solid #38536
 
 .v5section{padding:17px;border:1px solid var(--line);background:var(--panel);border-radius:14px;margin:13px 0;display:grid;gap:10px;line-height:1.65}.v5section h2{font-size:1.16rem;color:var(--mint)}.v5section p,.v5facts dd,.v5sitecard p{font-size:1rem;line-height:1.65}.v5facts{display:grid;gap:0}.v5facts>div{padding:10px 0;border-bottom:1px solid var(--line)}.v5facts>div:last-child{border:0}.v5facts dt{color:var(--muted);font-size:.84rem;font-weight:700;margin-bottom:4px}.v5notice{border-left:3px solid var(--amber);background:var(--bg-elevated);padding:14px 16px;border-radius:8px;margin:14px 0;display:grid;gap:4px;line-height:1.6}.v5notice strong{color:var(--amber)}.v5notice span{font-size:.93rem;color:var(--secondary)}.v5actions,.v5chips,.v5links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.v5links a{font-size:.88rem;color:var(--blue);text-decoration:underline;overflow-wrap:anywhere}.v5active{border-color:var(--mint)!important;color:var(--mint)!important}.v5sitegrid{display:grid;gap:9px}.v5region{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}.v5region summary{cursor:pointer;font-weight:650;line-height:1.6}.v5region>p{padding:10px 0;color:var(--secondary)}.v5sitecard{padding:13px;background:var(--bg-elevated);border:1px solid var(--line);border-radius:12px;display:grid;gap:8px;min-width:0;flex:1}.v5sitehead{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}.v5sitehead a{color:var(--mint)}.v5sitecard small,.v5unknown{font-size:.8rem;color:var(--muted);line-height:1.5}.v5sitecard details{padding-top:8px;border-top:1px solid var(--line)}.v5sitecard summary{font-size:.9rem;cursor:pointer;color:var(--blue)}.v5result{display:flex;align-items:flex-start;gap:8px;margin-bottom:9px}.v5section input:not([type=checkbox]),.v5section select{max-width:100%;width:100%;padding:11px;border-radius:9px;background:var(--bg);border:1px solid var(--line-strong);color:var(--text)}.v5warn{color:var(--rose)}.tabs{flex-wrap:wrap!important;white-space:normal!important}.tabs button{font-size:.91rem;min-height:42px}.reading-block p{font-size:1rem!important;line-height:1.7!important}.v5result .btn{flex:none}@media(max-width:500px){.v5result{flex-direction:column}.v5sitecard{width:100%}.v5section{padding:12px}.v5chips .btn{font-size:.85rem;padding:8px}.v5section h2{font-size:1.08rem}}
 </style>
-<link rel="manifest" href="./manifest.webmanifest"></head>
+<link rel="manifest" href="./manifest.webmanifest"><style>:root{font-size:18px;--muted:#aec3ce;font-family:system-ui,"Segoe UI",Tahoma,sans-serif}
+body{line-height:1.65}
+.main :is(.pair-card p,.source-text,.field-pairs dd,.reading-block p,.v5section p,.v5facts dd,.reader-extra-body,.chapter-body p,.tab-panel li,.source-callout p,td,.result-content p,.page-description,.source-entry p,.v5notice){font-size:1rem!important;line-height:1.75!important;overflow-wrap:anywhere}
+.main :is(.result-meta,.source-line,.list-status,.filter-pill,.chip-link,.pair-card h3,.field-pairs dt,.v5facts dt,th,.chapter summary,.tabs button){font-size:.88rem!important;line-height:1.5}
+.main :is(h1,h2,h3){letter-spacing:-.015em;overflow-wrap:anywhere}
+.main :is(.reading-block,.reading6,.raw-entry,.v5section,.chapter-body){max-width:78ch;margin-inline:auto}
+.main :is(.reading6 p,.extract6){font-size:1rem;line-height:1.8;margin:0 0 1em;overflow-wrap:anywhere}
+.reading6 h2,.reading6 h3,.group6{color:var(--mint);margin:1em 0 .55em}
+.reading6 .profile-section{background:transparent;padding:0;border:0}
+.extract6{border-inline-start:3px solid var(--line-strong);padding-inline-start:14px}
+.main .directory{margin:0;border-radius:14px}
+.directory summary span{float:inline-end;color:var(--mint);margin-inline:12px}
+.directory>.result-list{padding:8px}
+.main .result-card{padding:16px;gap:12px;align-items:center}
+.main .result-content h3{font-size:1.1rem;line-height:1.45}
+.main .result-content p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:6px 0 0}
+#searchFilters{gap:8px;display:flex;flex-wrap:wrap}
+#searchFilters button{min-height:42px;padding:7px 13px}
+#searchFilters [aria-pressed=true]{background:var(--mint);color:#092721}
+#searchResults{display:block}
+#searchResults .result-card{margin-bottom:10px}
+.group6{font-size:1rem;font-weight:650}
+.main .catalog-toolbar{margin-block:16px}
+.main input[type=search]{font-size:1rem;min-width:0}
+.main .catalog-filter{min-width:0}
+.main .result-list,.main .profile-section,.main .tab-panel,.main .reading6,.main .result-content{min-width:0}
+.main .chapter summary{padding-block:16px}
+@media(max-width:760px){
+.main{width:100%;padding-inline:15px}
+.main .home-hero{display:block;min-height:0}
+.main .hero-content,[dir=rtl] .main .hero-content{padding:18px 0}
+.main .hero-anatomy,.main .hero-content>p,.main .hero-content>.page-context{display:none}
+.main .home-hero h1,.main h1{font-size:1.65rem;line-height:1.25;margin-bottom:16px}
+.main .home-hero h1 br{display:none}
+.main .destinations{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.main .destination{min-width:0;min-height:0;padding:14px}
+.main .destination strong{font-size:.95rem;line-height:1.45}
+.main .destination p,.main .destination>svg,.main .result-icon{display:none}
+.main .profile-reader .tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.main .profile-reader .tabs button{white-space:normal;min-height:46px;padding:7px;overflow-wrap:anywhere}
+.main .profile-section,.main .v5section,.main .reading-block{padding:14px}
+.main .pairs-grid,.main .field-pairs,.main .v5facts{display:grid;grid-template-columns:minmax(0,1fr)}
+.main .result-card{padding:13px;gap:6px}
+.main .result-content p{font-size:.94rem!important}
+.main .catalog-toolbar{display:flex;flex-wrap:wrap;gap:8px}
+.main .catalog-filter{flex:1 1 230px}
+.main .filter-row{overflow:visible}
+.main .search-box{min-width:0}
+.main .search-form{gap:7px}
+.main .search-form button{padding-inline:12px}
+.mobile-nav .nav-link{font-size:12px;min-width:0;line-height:1.3}
+.mobile-nav{padding-inline:3px;gap:1px}
+.topbar .brand strong{font-size:.91rem}
+.topbar .top-actions{gap:5px}
+.topbar .icon-btn{width:36px;height:38px}
+.app-footer{padding-bottom:110px}
+}
+@media(max-width:380px){.brand-mark{display:none}.mobile-nav .nav-link{font-size:11px}}
+.notice6{color:var(--amber);padding:12px;border-inline-start:3px solid currentColor;background:#f7bc790a}.main .directory summary{font-size:1rem!important}
+</style></head>
 <body>
   <noscript><div class="loading-screen">Enable JavaScript to open Clinical ID Atlas.</div></noscript>
   <div id="loading" class="loading-screen" role="status"><span class="loading-ring"></span><span>Opening Clinical ID Atlas</span></div>
@@ -3778,11 +3837,11 @@ function runSearch(raw,filter){
   const query=textKey(raw);
   const tokens=query.split(' ').filter(w=>w&&!searchFillers.has(w));
   if(!tokens.length)return [];
-  const docs=filter==='entry'?referenceDocuments():state.documents.filter(d=>filter==='all'||d.type===filter);
+  const docs=filter==='entry'?referenceDocuments():state.documents.filter(d=>(filter==='all'||d.type===filter)&&!(d.type==='topic'&&extraCases.has(d.id)));
   const ruleQuery=tokens.filter(word=>!ruleSearchFillers.has(word)).join(' ');
   const ranked=docs.map(doc=>{
     const match=doc.ruleTerms?.find(([,terms])=>terms.includes(query)||(ruleQuery&&terms.includes(ruleQuery)));
-    return {doc,rule:match?.[0],score:searchScore(doc,query,tokens)+(match?2400:0)};
+    return {doc,rule:match?.[0],score:(filter==='entry'?searchScore(doc,query,tokens):nameScore(doc,query,tokens))+(match?2400:0)};
   })
     .filter(row=>row.score>0)
     .sort((a,b)=>b.score-a.score||byTitle(a.doc,b.doc))
@@ -3796,7 +3855,10 @@ function runSearch(raw,filter){
       });
       return context?{...doc,context}:doc;
     });
-  return filter==='entry'?collapseDrugRecords(ranked):ranked;
+  if(filter==='entry')return collapseDrugRecords(ranked);
+  if(tokens.length===1&&query.length>=4&&ranked.some(d=>d.normalizedTitle.startsWith(query)))
+    return ranked.filter(d=>d.normalizedTitle.startsWith(query)||d.terms.includes(query)||d.rule);
+  return ranked;
 }
 
 function searchBox(id,formId,value='',compact=false){
@@ -3815,16 +3877,16 @@ function shortcutLinks(){
 }
 function renderHome(){
   const modules = [
-    ['conditions','conditions',t('الحالات حسب الجهاز','Clinical conditions'),t('التشخيص والعلاج والتعديل حسب الزرع','Diagnosis, empiric choices, and directed therapy'),state.profiles.conditions.length],
+    ['conditions','conditions',t('الحالات حسب الجهاز','Clinical conditions'),t('التشخيص والعلاج والتعديل حسب الزرع','Diagnosis, empiric choices, and directed therapy'),state.profiles.conditions.length+extraCases.size],
     ['drugs','drug',t('دليل الأدوية','Drug index'),t('الجرعات والطيف والاختراق والمراقبة','Dosing, spectrum, tissue exposure, and monitoring'),state.monographs.size],
     ['distribution','atlas',t('أين يعمل المضاد؟','Distribution Lab'),t('بحث حسب العضو ومقارنة الأدوية','Find by site and compare formulations'),anatomyRegions.length],
-    ['updates','tools',t('التحديثات','Update center'),t('تحديث المحتوى من داخل التطبيق','Import, preview and roll back content updates'),V5],
+    ['topics','target',t('الكائنات والفصول','Organisms & chapters'),t('تصفح حسب النوع','Browse by category'),state.documents.filter(d=>d.type==='topic'&&!extraCases.has(d.id)).length],
   ];
   const content=`
     <section class="home-hero">
       <div class="hero-content">
         <div class="page-context">${t('مرجع الصيدلة السريرية','Clinical pharmacy reference')}</div>
-        <h1>${t('موسوعة الأمراض المعدية','Clinical Infectious<br>Diseases Atlas')}</h1>
+        <h1>${t('موسوعة الأمراض المعدية','Clinical ID Atlas')}</h1>
         <p>${t('صفحات كاملة للحالات والمضادات، مع جداول العلاج وأطلس تفاعلي لاختراق الأنسجة.','Full condition profiles, antibiotic monographs, and an interactive atlas for tissue exposure.')}</p>
         ${searchBox('homeSearchInput','homeSearchForm')}
         <div class="shortcut-links" aria-label="${t('اختصارات','Shortcuts')}">${shortcutLinks()}</div>
@@ -3892,6 +3954,11 @@ function resultItem(result){
   if(result.type==='drug')return resultCard({type:'drug',id:value.id,title:value.name,description:drugDescription(value),meta:drugLabel(value)});
   return resultCard({type:'entry',id:value.id,title:value.title,description:value.fields?.find(f=>f.value!==value.title)?.value||value.text,meta:value.sourceTitle+' · p. '+value.page});
 }
+function groupResults(rows,filter){
+ if(filter!=='all')return rows.map(resultCard).join('');
+ const labels={condition:t('الحالات','Conditions'),drug:t('الأدوية','Drugs'),topic:t('الكائنات والفصول','Organisms & chapters')};
+ return unique(rows.map(d=>d.type)).map(type=>'<h2 class="group6">'+labels[type]+'</h2>'+rows.filter(d=>d.type===type).map(resultCard).join('')).join('');
+}
 function renderSearch(){
   let initial=params().get('q')||'';
   if(!initial&&queryString()&&!queryString().includes('=')){
@@ -3900,10 +3967,10 @@ function renderSearch(){
   const options=[
     ['all',t('الكل','All profiles')],['condition',t('الحالات','Conditions')],
     ['drug',t('الأدوية','Drugs')],['topic',t('الكائنات والفصول','Organisms & chapters')],
-    ['entry',t('السجلات المرجعية','Source records')],
+    ['entry',t('داخل المراجع','Full text')],
   ];
   let filter=options.some(([key])=>key===params().get('type'))?params().get('type'):'all';
-  shell(`${pageHeader(t('البحث','Search'),'',t('افتح صفحة الحالة أو الدواء من نتائج البحث.','Search by generic or brand name, syndrome, abbreviation, or organism.'))}
+  shell(`${pageHeader(t('البحث','Search'),'',t('ابحث بالاسم أو الاختصار. اختر «داخل المراجع» للبحث في النصوص.','Search names or abbreviations. Select Full text to search inside references.'))}
     ${searchBox('searchInput','searchForm',initial)}
     <div class="filter-row" id="searchFilters">${options.map(([id,label])=>`<button type="button" class="filter-pill" data-search-filter="${id}" aria-pressed="${filter===id}">${esc(label)}</button>`).join('')}</div>
     <div id="searchStatus" class="list-status" role="status" aria-live="polite"></div>
@@ -3914,6 +3981,7 @@ function renderSearch(){
     if(!document.contains(input))return;
     const query=input.value.trim();
     const matches=runSearch(query,filter);
+    const diseases=filter!=='all'&&filter!=='condition'&&filter!=='entry'&&query?runSearch(query,'condition').filter(d=>d.normalizedTitle.startsWith(textKey(query))||d.terms.includes(textKey(query))):[];
     if(commit){
       const current=new URLSearchParams();
       if(query)current.set('q',query);
@@ -3922,12 +3990,13 @@ function renderSearch(){
     }
     $('#searchStatus').textContent=query?matches.length+' '+t('نتيجة','results'):'';
     $('#searchResults').innerHTML=!query?`<div class="empty search-empty"><h2>${t('جرّب أحد هذه المواضيع','Try a clinical topic')}</h2><div class="shortcut-links">${shortcutLinks()}</div></div>`
-      :matches.length?matches.slice(0,limit).map(resultCard).join('')+(matches.length>limit?`<button class="btn more-results" type="button" id="searchMore">${t('اعرض المزيد','Show more')}</button>`:'')
+      :matches.length?groupResults(matches.slice(0,limit),filter)+(matches.length>limit?`<button class="btn more-results" type="button" id="searchMore">${t('اعرض المزيد','Show more')}</button>`:'')
       :`<div class="empty"><h2>${t('لا توجد نتائج','No matching results')}</h2><p>${t('جرّب الاسم العام أو اختصار الحالة.','Try the generic name or a syndrome abbreviation.')}</p></div>`;
+    if(diseases.length)$('#searchResults').insertAdjacentHTML('afterbegin','<h2 class="group6">'+t('حالات مطابقة خارج الفلتر','Matching conditions outside this filter')+'</h2>'+diseases.slice(0,3).map(resultCard).join('')+'<h2 class="group6">'+esc(options.find(x=>x[0]===filter)[1])+'</h2>');
     $('#searchMore')?.addEventListener('click',()=>{limit+=24;update();});
   }
   $('#searchForm').addEventListener('submit',event=>{event.preventDefault();clearTimeout(timer);limit=24;update(true);});
-  input.addEventListener('input',()=>{clearTimeout(timer);limit=24;timer=setTimeout(update,115);});
+  input.addEventListener('input',()=>{clearTimeout(timer);if(filter!=='all'&&!input.value.trim()){filter='all';for(const b of $$('[data-search-filter]'))b.setAttribute('aria-pressed',String(b.dataset.searchFilter==='all'));}limit=24;timer=setTimeout(()=>update(true),115);});
   $('#searchFilters').addEventListener('click',event=>{
     const button=event.target.closest('[data-search-filter]');
     if(!button)return;
@@ -3948,7 +4017,7 @@ function renderConditions(groupId=''){
     group?t('الحالات السريرية','Clinical conditions'):'',
     group?t(group.descriptionAr,group.descriptionEn):t('تصفح الحالات حسب الجهاز أو ابحث عن الاسم والاختصار.','Browse by system or filter by condition and abbreviation.'),
     '',group?crumbs('conditions',t('كل الحالات','All conditions')):'')}
-    ${!group?`<div class="system-grid catalog-systems">${state.taxonomy.infectionGroups.map(systemCard).join('')}</div>`:''}
+
     <div class="catalog-toolbar">
       <label class="catalog-filter">${glyph('search',18)}<input id="catalogFilter" type="search" autocomplete="off" dir="auto"
         placeholder="${t('تصفية الحالات','Filter conditions')}" aria-label="${t('تصفية الحالات','Filter conditions')}"></label>
@@ -3958,6 +4027,7 @@ function renderConditions(groupId=''){
     ${group&&state.profiles.groupSources[groupId]?.length?`<section class="section-block">
       <h2>${t('فصول مرجعية إضافية','Supplemental source chapters')}</h2>${disclosure(t('عرض الفصول','Open chapters'),chapterList(state.profiles.groupSources[groupId]))}</section>`:''}`,'conditions');
   const list=profiles.map(c=>state.documents.find(doc=>doc.type==='condition'&&doc.id===c.id));
+  if(!group)list.push(...extraCases.values());
   bindCatalog(list);
 }
 
@@ -3990,9 +4060,9 @@ function bindCatalog(docs){
   const input=$('#catalogFilter');
   function draw(){
     const query=textKey(input.value);
-    const matches=query?docs.filter(doc=>doc.terms.some(term=>term.includes(query))||textKey(doc.meta).includes(query)):docs;
+    const matches=query?docs.map(d=>[d,nameScore(d,query,query.split(' '))||Number(textKey(d.meta).includes(query))]).filter(r=>r[1]).sort((a,b)=>b[1]-a[1]||byTitle(a[0],b[0])).map(r=>r[0]):docs;
     $('#catalogCount').textContent=matches.length+' '+t('صفحة','profiles');
-    $('#catalogResults').innerHTML=matches.length?matches.map(resultCard).join(''):`<div class="empty">${t('لا توجد نتائج مطابقة','No matching profiles')}</div>`;
+    $('#catalogResults').innerHTML=matches.length?(!query&&docs.length>15?directory(matches,indexGroup):matches.map(resultCard).join('')):`<div class="empty">${t('لا توجد نتائج مطابقة','No matching profiles')}</div>`;
   }
   input.addEventListener('input',draw);
   draw();
@@ -4137,6 +4207,7 @@ function diagnosticPath(id,care,review){
 }
 
 function renderCondition(id){
+  if(extraCases.has(id))return renderExtra(id);
   const condition=state.conditionById.get(id);
   if(!condition){notFound();return;}
   const group=state.groupById.get(condition.group);
@@ -4233,7 +4304,7 @@ function tissueTable(drug){
     <tbody>${rows.join('')}</tbody></table></div>`;
 }
 function sourceFields(entry){
-  if(!entry.fields?.length)return `<div class="source-text ltr">${nl(entry.text)}</div>`;
+  if(!entry.fields?.length)return sourceReader(entry);
   const seen=new Set();
   const pairs=entry.fields.filter(f=>{
     const key=textKey(f.label+' '+f.value);
@@ -4341,23 +4412,25 @@ function renderDrug(key){
 }
 
 function renderEntry(id){
+  if(extraCases.has(id))return renderExtra(id);
   if(state.recordDrug.has(id)){renderDrug(state.recordDrug.get(id));return;}
   const match=conditionForRecord(id);
   if(match){renderCondition(match.id);return;}
   const entry=state.entryById.get(id);
   if(!entry){notFound();return;}
-  const body=entry.sourceId==='clinical_syndromes_master'?chapterBody(entry):sourceFields(entry);
+  const body=entry.sourceId==='clinical_syndromes_master'?chapterBody(entry):clinicalSource(entry);
   shell(`${pageHeader(entry.title,kindLabel(entry.kind),'',bookmark('entry',id),crumbs('search?type=entry',t('السجلات','Source records')))}
     <section class="profile-section raw-entry">${body}<div class="source-line ltr">${esc(sourceLabel(entry.sourceId,entry.page))}</div></section>`,'tools');
 }
 function renderLibraryTopic(id){
+  if(extraCases.has(id))return renderExtra(id);
   if(state.recordDrug.has(id)){renderDrug(state.recordDrug.get(id));return;}
   const topic=state.libraryById.get(id);
   if(!topic){notFound();return;}
   const ordered=[...topic.rows].sort((a,b)=>Number(Boolean(b.fields?.length))-Number(Boolean(a.fields?.length)));
-  shell(`${pageHeader(topic.title,kindLabel(topic.kind),'',bookmark('topic',id),crumbs('tools',t('المراجع','References')))}
+  shell(`${pageHeader(topic.title,kindLabel(topic.kind),'',bookmark('topic',id),crumbs('topics',t('الكائنات والفصول','Organisms & chapters')))}
     <section class="profile-section raw-entry">
-      ${sourceFields(ordered[0])}<div class="source-line ltr">${esc(sourceLabel(ordered[0].sourceId,ordered[0].page))}</div>
+      ${clinicalSource(ordered[0])}<div class="source-line ltr">${esc(sourceLabel(ordered[0].sourceId,ordered[0].page))}</div>
     </section>
     ${ordered.length>1?`<section class="profile-section"><h2>${t('السجلات المرتبطة','Additional source records')}</h2>${sourceRows(ordered.slice(1))}</section>`:''}`,'tools');
 }
@@ -4472,6 +4545,7 @@ function renderAtlas(initialSite=''){
 
 function renderTools(){
   const tools=[
+    ['topics','target','Organisms & chapters','الكائنات والفصول','Browse by category','تصفح حسب النوع'],
     ['updates','tools','Update center','التحديثات','Import, preview, backup and rollback.','استيراد ومعاينة ونسخ احتياطي ورجوع.'],
     ['atlas','atlas','3D anatomy','الأطلس الثلاثي','Original interactive atlas.','الأطلس التفاعلي.'],
     ['treatment','conditions','Empiric regimen reference','العلاج التجريبي','Explore the original scenario-based regimen examples.','أمثلة العلاج التجريبي حسب المتلازمة.'],
@@ -4623,10 +4697,10 @@ function notFound(){
 }
 
 const navItems=[
-  ['home','home','Overview','الرئيسية'],
-  ['conditions','conditions','Conditions','الحالات'],
+  ['home','home','Home','الرئيسية'],
+  ['conditions','conditions','Diseases','الحالات'],
   ['drugs','drug','Drugs','الأدوية'],
-  ['distribution','atlas','Distribution','الاختراق'],
+  ['distribution','atlas','Tissues','الأنسجة'],
   ['tools','tools','Tools','الأدوات'],
 ];
 
@@ -4652,7 +4726,7 @@ function shell(content,active=''){
     </header>
     <main id="main" class="main">${content}</main>
     <footer class="app-footer">
-      <span>Clinical ID Atlas <span class="foot-version">v5.0.0</span></span>
+      <span>Clinical ID Atlas <span class="foot-version">v6.0.0</span></span>
       <a href="#/sources">${t('المصادر وسجل المراجعة','Sources & review scope')}</a><a href="#/updates">${t('التحديثات','Updates')}</a>
     </footer>
     <nav class="mobile-nav" aria-label="${t('أقسام التطبيق','Main navigation')}">${nav}</nav>`;
@@ -4725,7 +4799,7 @@ function render(resetScroll=true){
   catch { notFound(); return; }
   if(resetScroll) window.scrollTo(0,0);
   const actions={
-    home:renderHome, conditions:renderConditions, 'infection-group':()=>renderConditions(id),
+    topics:renderTopics, home:renderHome, conditions:renderConditions, 'infection-group':()=>renderConditions(id),
     condition:()=>renderCondition(id), drugs:renderDrugs, 'drug-family':()=>renderDrugs(id),
     drug:()=>renderDrug(id), search:renderSearch, atlas:renderAtlas, distribution:renderDistribution, updates:renderUpdates, 'tissue-site':()=>renderAtlas(id),
     entry:()=>renderEntry(id), topic:()=>renderLibraryTopic(id), tools:renderTools,
@@ -4759,7 +4833,7 @@ async function init(){
     for(const group of state.taxonomy.infectionGroups)state.groupById.set(group.id,group);
     if(state.drugById.size!==108 || state.conditionById.size!==state.profiles.conditions.length) throw new Error('Profile index integrity');
     v5Load();
-    initializeSearch();
+    initializeSearch(); upgradeIndex();
     const previous=[...state.saved];
     state.saved=new Set(previous.map(key=>{
       const [type,id]=key.split(':');
@@ -4780,7 +4854,7 @@ async function init(){
       document.body.appendChild(offlineStatus);
       navigator.serviceWorker.register('./service-worker.js').then(async()=>{
         await navigator.serviceWorker.ready;
-        const cache=await caches.open('cid-atlas-v5.0.1-pages');
+        const cache=await caches.open('cid-atlas-v6.0.0-pages');
         const saved=await cache.match(new URL('./index.html',location.href).href);
         if(!saved)throw Error('App cache is incomplete. Reload online.');
         offlineStatus.textContent='Offline ready — the app is saved on this device.';
@@ -4863,6 +4937,92 @@ function v5Load(){try{let a=JSON.parse(localStorage.getItem(v5Store)||'[]');if(!
 function v5Persist(h){localStorage.setItem(v5Store,JSON.stringify(h));v5History=h;}
 function v5Download(obj,name){const url=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
 function renderUpdates(){let pending=null;let revision=v5History.at(-1)?.revision||0;const hosted=/^https?:$/.test(location.protocol);shell(pageHeader(t('مركز التحديثات','Update center'),'Clinical ID Atlas v'+V5,t('استيراد تحديثات علمية داخل التطبيق مع معاينة وحفظ وإمكانية الرجوع.','Import reviewed content overlays, preview changes and roll back without replacing the application.'))+`<div class="v5notice" dir="ltr"><strong>Base ${V5} · Content revision ${revision}</strong><span>${hosted?'Hosted mode: can check a same-origin update manifest.':'Offline HTML: import a JSON update file. Online checking needs HTTPS hosting.'} Updates are never applied automatically. Verify all clinical changes before use.</span></div>${v5StorageError?`<p class="v5warn">${esc(v5StorageError)}</p>`:''}<section class="v5section"><h2>${t('تحديث المحتوى','Content update')}</h2><label for="v5File">JSON package</label><input id="v5File" type="file" accept=".json,application/json"><div class="v5actions"><button class="btn ghost" id="v5Check" ${hosted?'':'disabled'}>Check hosted update</button><button class="btn ghost" id="v5Template">Download template</button></div><div id="v5Message" role="status"></div><div id="v5Preview"></div><button class="btn" id="v5Apply" disabled>Apply previewed update</button></section><section class="v5section"><h2>${t('النسخ الاحتياطي والرجوع','Backup and rollback')}</h2><div class="v5actions"><button class="btn ghost" id="v5Export">Export local changes & saved items</button><button class="btn ghost" id="v5Rollback" ${revision?'':'disabled'}>Undo last content update</button></div><label for="v5Restore">Restore exported backup</label><input type="file" id="v5Restore" accept=".json,application/json"><p class="muted">Restoring replaces current local changes and saved items after confirmation. It does not replace the base clinical library.</p></section><section class="v5section"><h2>Release history</h2><p>5.0.0 · 2026-12-13 · Practical monographs, site comparison and local update engine.</p>${v5History.map(p=>`<p dir="ltr">Revision ${p.revision} · ${esc(p.title)} · ${Object.keys(p.drugs).length} formulations</p>`).join('')}</section><section class="v5section" dir="ltr"><h2>Source keys for future packages</h2>${v5Links(Object.keys(v5Ref))}<p>${esc(Object.keys(v5Ref).join(', '))}</p><p>New packages may override the displayed quick-view fields or individual clinical site notes. Original handbook records remain available. The app does not scrape guidelines or generate unreviewed dosing changes.</p></section>`,'tools');const msg=(x,bad=false)=>{$('#v5Message').textContent=x;$('#v5Message').className=bad?'v5warn':'muted';};function preview(p){pending=null;$('#v5Apply').disabled=true;$('#v5Preview').innerHTML='';v5Validate(p);pending=p;$('#v5Preview').innerHTML=`<h3>${esc(p.title)} · revision ${p.revision}</h3>`+Object.entries(p.drugs).map(([id,fields])=>{const d=state.drugById.get(id),n=v5Note(d),i=v5Info(d);return `<details class="chapter"><summary>${esc(d.name)}</summary>${Object.entries(fields).filter(([k])=>k!=='refs').map(([k,v])=>k==='sites'?Object.entries(v).map(([site,z])=>`<p><strong>${esc(site)}</strong><br>Before: ${esc(v5Site(d,site).clinical?.note||'Unmapped')}<br>After: ${esc(z.status+' · '+z.note+' · '+z.ref)}</p>`).join(''):`<p><strong>${esc(k)}</strong><br>Before: ${esc(n[k]||i[k]||'Unmapped')}<br>After: ${esc(v)}</p>`).join('')}${v5Links(fields.refs)}</details>`;}).join('');$('#v5Apply').disabled=false;msg('Validated structure only. Clinical approval is your responsibility.');}function fail(e){pending=null;$('#v5Apply').disabled=true;$('#v5Preview').innerHTML='';msg(e.message,true);}$('#v5File').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>500000)throw Error('File exceeds 500 KB');preview(JSON.parse(await f.text()));}catch(e){fail(e);}};$('#v5Check').onclick=async()=>{try{msg('Checking manifest…');const r=await fetch('./updates/latest.json',{cache:'no-store'});if(!r.ok)throw Error('No update manifest available');const m=await r.json();if(m.revision===0||m.revision<=revision){msg('No newer content package published.');return;}if(typeof m.package!=='string'||!/^\.\/updates\/[a-zA-Z0-9._-]+\.json$/.test(m.package))throw Error('Invalid package path');const rr=await fetch(m.package,{cache:'no-store'});if(!rr.ok)throw Error('Package unavailable');const raw=await rr.text();if(raw.length>500000)throw Error('Package too large');const p=JSON.parse(raw);if(p.revision!==m.revision)throw Error('Revision mismatch');preview(p);}catch(e){fail(e);}};$('#v5Apply').onclick=()=>{if(!pending)return;try{v5Validate(pending);if(!confirm('Apply this reviewed clinical content overlay?'))return;v5Persist([...v5History,pending]);renderUpdates();}catch(e){fail(e);}};$('#v5Template').onclick=()=>v5Download({schema:'cid-drug-overlay/1',base:V5,revision:revision+1,title:'Example only — replace with reviewed content',drugs:{'drug-047':{caution:v5Note(state.drugById.get('drug-047')).caution,refs:['dapt']}}},'cid-update-template.json');$('#v5Export').onclick=()=>v5Download({schema:'cid-backup/1',base:V5,history:v5History,saved:[...state.saved],lang:state.lang},'cid-atlas-backup.json');$('#v5Rollback').onclick=()=>{try{if(confirm('Undo the most recent content overlay?')){v5Persist(v5History.slice(0,-1));renderUpdates();}}catch(e){msg(e.message,true);}};$('#v5Restore').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>4000000)throw Error('Backup too large');const x=JSON.parse(await f.text());if(x.schema!=='cid-backup/1'||x.base!==V5||!Array.isArray(x.history)||!Array.isArray(x.saved)||x.saved.some(k=>typeof k!=='string')||!['ar','en'].includes(x.lang))throw Error('Invalid backup');let h=[];for(const p of x.history){v5Validate(p,h);h.push(p);}if(!confirm('Replace local update history and saved items?'))return;v5Persist(h);state.saved=new Set(x.saved);state.lang=x.lang;setLocal('cid_saved',JSON.stringify(x.saved));setLocal('cid_lang',x.lang);renderUpdates();}catch(e){msg(e.message,true);}};}
+
+const extraCases=new Map();
+const hatID='parasite-primary-trypanosoma-brucei';
+const brID='drug_handbook-p32-t1-r7';
+function upgradeIndex(){
+ const supplements=state.dataset.entries.filter(e=>/^drug_handbook-p(32|33)-t1-r/.test(e.id)&&!(/p32-t1-r[123]$/.test(e.id)));
+ const tropical=/^(Malaria —|Babesiosis —|Human African Trypanosomiasis|American Trypanosomiasis|Leishmaniasis —|Neurocysticercosis \(|Echinococcosis -|Schistosomiasis$|Scabies -|Pediculosis -|Myiasis -|Strongyloides stercoralis -|Acanthamoeba Keratitis)/;
+ supplements.push(...state.dataset.entries.filter(e=>e.id.startsWith('parasitology_master-outline-')&&tropical.test(e.title)));
+ for(const e of supplements){
+  const br=e.id===brID,hat=e.title.startsWith('Human African');
+  const title=br?'Brucellosis':e.title;
+  const aliases=br?['الحمى المالطية','حمى مالطا','حمى البحر المتوسط المالطية','البروسيلا','البروسيلات','بروسيلا','البروسلوز','الحمى المتموجة','undulant fever','Malta fever','brucella','brucellosis uncomplicated']:hat?['HAT','sleeping sickness','مرض النوم','داء المثقبيات الافريقي','T brucei','Trypanosoma brucei']:title.startsWith('Malaria')?['الملاريا','ملاريا']:[];
+  const doc={type:'condition',id:e.id,title,normalizedTitle:textKey(title),terms:[title,...aliases].map(textKey),meta:br?'Brucella spp.':hat?'Trypanosoma brucei':e.kind==='parasite'?'Parasitology':'Special pathogens',description:br?'الحمى المالطية · Uncomplicated disease':hat?'مرض النوم · Gambiense / Rhodesiense':'',body:'',extra:true};
+  extraCases.set(e.id,doc);state.documents.push(doc);
+ }
+ const synonyms={'adult-cap':['CAP','community acquired pneumonia','ذات الرئة','التهاب رئوي'],'hap-vap':['HAP','VAP'],'diabetic-foot':['DFI','قدم سكري','القدم السكرية','diabetic foot infection'],'c-difficile':['CDI','C diff','clostridium difficile'],'endocarditis':['IE','infective endocarditis','التهاب الشغاف'],'cystitis':['UTI','التهاب المثانة'],'bacterial-meningitis':['التهاب السحايا'],'sepsis':['تعفن الدم']};
+ for(const d of state.documents){
+  if(d.type==='condition')d.terms.push(...(synonyms[d.id]||[]).map(textKey));
+  if(d.type==='topic'&&d.id===hatID)d.description='Human African trypanosomiasis · Sleeping sickness';
+  else if(d.type==='topic'&&!state.libraryById.get(d.id)?.rows[0].fields?.length)d.description='';
+ }
+}
+function nameScore(d,q,tokens){
+ let score=0;
+ for(const term of d.terms){
+  const words=term.split(' ');
+  const rank=term===q?1000:term.startsWith(q)?800:words.includes(q)?650:tokens.every(w=>words.some(x=>x.startsWith(w)))?500:0;
+  if(rank)score=Math.max(score,rank+(term===d.normalizedTitle?50:0));
+ }
+ return score+(score&&d.type==='condition'?25:0);
+}
+function directory(docs,group){
+ const buckets=new Map();
+ for(const d of docs){
+  const key=group(d);if(!buckets.has(key))buckets.set(key,[]);
+  buckets.get(key).push(d);
+ }
+ return [...buckets].map(([key,list])=>`<details class="chapter directory"><summary>${esc(key)} <span>${list.length}</span></summary><div class="result-list">${list.sort(byTitle).map(resultCard).join('')}</div></details>`).join('');
+}
+function indexGroup(d){
+ if(d.extra)return d.meta==='Parasitology'||d.meta==='Trypanosoma brucei'?t('الأمراض الطفيلية','Parasitic diseases'):t('عدوى بمسببات خاصة','Special pathogens');
+ if(d.type==='condition')return titleForGroup(state.groupById.get(state.conditionById.get(d.id).group));
+ if(d.type==='topic')return kindLabel(state.libraryById.get(d.id).kind);
+ return d.title[0].toUpperCase();
+}
+function renderTopics(){
+ shell(pageHeader(t('الكائنات والفصول','Organisms & chapters'))+`<div class="catalog-toolbar"><label class="catalog-filter">${glyph('search',18)}<input type="search" dir="auto" id="catalogFilter" placeholder="${t('ابحث بالاسم','Find by name')}"></label><span id="catalogCount"></span></div><div class="result-list" id="catalogResults"></div>`,'tools');
+ bindCatalog(state.documents.filter(d=>d.type==='topic'&&!extraCases.has(d.id)));
+}
+function clinicalSource(e){
+ if(e.id===hatID||e.title.startsWith('Human African Trypanosomiasis')){
+ const groups=[
+ ['T. b. gambiense',[['First stage','Fexinidazole if age ≥6 years and weight ≥20 kg. For children below either threshold, consult the pentamidine protocol.'],['Second stage','Assess CNS severity and CSF findings. Review eligibility for fexinidazole or nifurtimox–eflornithine combination therapy (NECT) with a specialist.']]],
+ ['T. b. rhodesiense',[['Age ≥6 years and weight ≥20 kg','Fexinidazole is first line for either stage.'],['Age <6 years or weight <20 kg','First stage — suramin. Second stage — melarsoprol. Confirm staging with the specialist team.']]]];
+ return `<div dir="ltr" class="reading6"><h2>Human African trypanosomiasis</h2><p>Sleeping sickness · Trypanosoma brucei</p><p>Identify the subspecies and stage before selecting treatment. Consult a tropical medicine specialist.</p>${groups.map(([title,rows])=>pairsBlock(title,rows)).join('')}<h3>Regimens and monitoring</h3><p>Verify the full weight-based schedule, administration requirements and toxicity monitoring in the clinical guidance. Follow for relapse for up to 24 months.</p><a class="btn" href="https://www.cdc.gov/sleeping-sickness/hcp/clinical-care/index.html" target="_blank" rel="noopener">CDC · Clinical care and dosing ↗</a></div>`;
+ }
+ if(e.id===brID)return `<div class="reading6" dir="ltr"><h2>Recognition</h2><p>Ask about unpasteurized dairy and animal exposure in a patient with fever, sweating, fatigue or joint pain.</p><h2>Confirmation</h2><p>Symptoms alone cannot confirm brucellosis. Select laboratory testing according to the exposure and alert the laboratory if Brucella is suspected.</p><h2>Uncomplicated disease</h2>${sourceFields(e)}<p>Check for focal involvement, pregnancy, age and strain-specific resistance before choosing therapy. This summary does not cover complicated disease.</p><a class="btn" href="https://www.cdc.gov/brucellosis/hcp/clinical-overview/index.html" target="_blank" rel="noopener">CDC · Brucellosis ↗</a></div>`;
+ return sourceFields(e);
+}
+function renderExtra(id){
+ const e=state.entryById.get(id),d=extraCases.get(id);
+ shell(pageHeader(d.title,d.meta,d.description,bookmark('condition',id),crumbs('conditions',t('الحالات','Conditions')))+`<section class="profile-section">${clinicalSource(e)}<div class="source-line ltr">${esc(sourceLabel(e.sourceId,e.page))}</div></section>`,'conditions');
+}
+function sourceReader(e){
+ const lines=String(e.text||'').split(/\n/).map(x=>x.trim()).filter(x=>x&&!/^(Advanced clinical-pharmacy reference|Clinical pharmacist \/ board-level reference|Page \d+$)/i.test(x));
+ const match=lines.findIndex(x=>textKey(x).replace(/^\d+ /,'').startsWith(textKey(e.title)));
+ const start=match<0?0:match+1;
+ let end=lines.findIndex((x,i)=>i>start&&/^\d{1,2}\. [A-Z]/.test(x));
+ if(end<0)end=lines.length;
+ const parts=lines.slice(start,end);
+ const preview=[];
+ for(const line of parts){
+  if(/^[≥≤<>]$/.test(line)||/\d\s*(?:mg|kg|mcg|mL|IU)\b/i.test(line)||line.length<25||preview.length>=5)break;
+  preview.push(line);
+ }
+ const paragraphs=preview.join(' ').split(/(?<=[.!?]) (?=[A-Z])/).map(x=>'<p>'+esc(x)+'</p>').join('');
+ const blocks=[];let block=[];
+ for(const line of parts){
+  if(block.length>=8&&/[.!?]$/.test(block.at(-1))){blocks.push(block);block=[]}
+  block.push(line);
+ }
+ if(block.length)blocks.push(block);
+ const body=blocks.map(lines=>'<div class="extract6">'+lines.map(esc).join('<br>')+'</div>').join('');
+ const note=t('مقتطف من مرجع. قد يكون ترتيب صفوف الجدول وعلامات المقارنة غير دقيق. راجع المصدر قبل استخدام الجرعات.','Source excerpt. Table alignment and comparison signs may be unreliable. Verify doses in the original reference.');
+ return `<div class="reading6" dir="ltr"><p class="source-line">${esc(e.sourceTitle)} · p. ${esc(e.page)}</p>${paragraphs}<p class="notice6" dir="auto">${note}</p>${body?disclosure(t('مقتطف الفصل','Chapter excerpt'),body):''}${disclosure(t('النص الأصلي الكامل','Full source text'),'<div class="extract6">'+nl(e.text)+'</div>')}</div>`;
+}
 
 init();
 </script>
