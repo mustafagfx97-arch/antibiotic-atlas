@@ -1,5 +1,5 @@
 const PREFIX='cid-atlas-';
-const CACHE=PREFIX+'v6.0.0-pages';
+const CACHE=PREFIX+'v7.0.0-pages';
 const SCOPE=new URL(self.registration.scope);
 const shell=new URL('index.html',SCOPE).href;
 const files=['index.html','manifest.webmanifest','icon.png','icon-512.png'].map(p=>new URL(p,SCOPE).href);

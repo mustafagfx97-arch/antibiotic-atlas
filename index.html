@@ -537,7 +537,56 @@ body{line-height:1.65}
 }
 @media(max-width:380px){.brand-mark{display:none}.mobile-nav .nav-link{font-size:11px}}
 .notice6{color:var(--amber);padding:12px;border-inline-start:3px solid currentColor;background:#f7bc790a}.main .directory summary{font-size:1rem!important}
-</style></head>
+</style><style>.case7{padding:clamp(14px,2vw,26px);border-radius:18px;background:#0c1d27;border:1px solid var(--line-strong);min-width:0}
+.case7>header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;color:var(--secondary)}
+.case7>header h2{font-size:1.45rem;line-height:1.26;color:var(--text);margin:0 0 4px;overflow-wrap:anywhere}
+.case7>header .bookmark{flex:none;min-width:0;padding:9px}
+.variants7{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
+.variants7 a{font-size:.87rem;line-height:1.4;padding:9px 13px;border:1px solid var(--line-strong);border-radius:9px;background:#122837;color:var(--secondary);font-weight:550}
+.variants7 [aria-current]{color:#08251e;background:var(--mint);border-color:var(--mint)}
+.therapy7{width:100%;max-width:78ch;min-width:0;margin-inline:auto}
+.reg7,.follow7{padding:16px;margin:12px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}
+.reg7 h3,.follow7 h3{font-size:1.07rem;line-height:1.45;margin:0 0 12px}
+.reg7 p,.follow7 p,.note7,.main .care-options dd,.main .care-options dt{font-size:1rem!important;line-height:1.65!important;margin:10px 0 0;color:var(--secondary)}
+.note7{margin:8px 0 14px}
+.therapy7>.note7:first-child{font-size:.89rem!important;color:var(--muted)}
+.rx7{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#0b1c27;padding:12px 14px;border:1px solid #294852;border-radius:10px;color:var(--mint);overflow-wrap:anywhere}
+.rx7:hover,.rx7:focus-visible{border-color:var(--mint)}
+.rx7 strong,.rx7 b{display:block;font-size:1rem;line-height:1.55}
+.rx7 strong{color:var(--text);font-weight:500;font-variant-numeric:tabular-nums}
+.join7{text-align:center;font-size:.9rem;color:var(--mint);font-weight:700;padding:4px}
+.med7,.src7,.list7 a{color:var(--mint);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#57e3bc82;font-weight:600}
+.src7,.list7 a{display:block;padding:12px 0;overflow-wrap:anywhere}
+.incomplete7{border-inline-start:3px solid var(--amber);color:var(--amber);padding:8px 14px}
+.main .case7 .profile-reader{margin:0}
+#searchResults:has(.case7){max-width:1050px;margin-inline:auto}
+@media(max-width:760px){
+.case7{padding:12px;margin:0 -5px}
+.reg7,.follow7{padding:12px}
+.case7>header h2{font-size:1.2rem}
+.main .case7 .profile-reader .tabs,.main .profile-reader:has(#panel-therapy) .tabs{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.main .case7 .profile-reader .tabs button,.main .profile-reader:has(#panel-therapy) .tabs button{padding:7px 10px;min-height:40px;flex:1 1 auto;font-size:.84rem!important}
+.main .case7 .reading-block{padding:11px}
+.variants7 a{padding:8px 10px}
+.main .case7 .reg7 p,.main .case7 .note7{font-size:.96rem!important}
+#searchFilters{gap:6px}
+#searchFilters button{padding:6px 10px;min-height:38px}
+#searchForm{margin-bottom:12px}
+.main:has(#searchForm) .page-head{margin-bottom:12px}
+.main:has(#searchForm) .page-head h1{font-size:1.35rem;margin-bottom:0}
+}
+.case7 .tab-panel{min-width:0}
+.main .case7 .tab-panel{padding:10px 0 0;background:none;border:0}
+.case7 .profile-reader{grid-template-columns:minmax(150px,215px) minmax(0,1fr)}
+.main .case7 .reg7 p,.main .case7 .note7{font-size:1rem!important}
+.main .case7 .reg7 h3{color:var(--text)}
+.main .case7 .rx7 b{color:var(--mint)}
+.main .case7 .rx7 strong{font-size:1.05rem}
+.case7 .rx7 svg{flex-shrink:0}
+#searchResults:has(.case7),#catalogResults:has(.case7){grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.main .case7 .profile-reader{display:block}.main .case7 .profile-reader .tabs{gap:5px}.main .case7 .profile-reader .tabs button{flex:auto;min-width:0}.case7 .rx7{padding:10px}}
+</style>
+</head>
 <body>
   <noscript><div class="loading-screen">Enable JavaScript to open Clinical ID Atlas.</div></noscript>
   <div id="loading" class="loading-screen" role="status"><span class="loading-ring"></span><span>Opening Clinical ID Atlas</span></div>
@@ -3833,7 +3882,7 @@ function searchScore(document,query,tokens){
 }
 const searchFillers=new Set(['a','an','the','for','in','with','of','and','or','عن','في','على','ما','كيف','مع']);
 const ruleSearchFillers=new Set(['score','criteria','scale','calculator','سكور','السكور','معايير','درجه','درجة','حاسبة','حاسبه']);
-function runSearch(raw,filter){
+function searchBase7(raw,filter){
   const query=textKey(raw);
   const tokens=query.split(' ').filter(w=>w&&!searchFillers.has(w));
   if(!tokens.length)return [];
@@ -3877,7 +3926,7 @@ function shortcutLinks(){
 }
 function renderHome(){
   const modules = [
-    ['conditions','conditions',t('الحالات حسب الجهاز','Clinical conditions'),t('التشخيص والعلاج والتعديل حسب الزرع','Diagnosis, empiric choices, and directed therapy'),state.profiles.conditions.length+extraCases.size],
+    ['conditions','conditions',t('الحالات حسب الجهاز','Clinical conditions'),t('التشخيص والعلاج والتعديل حسب الزرع','Diagnosis, empiric choices, and directed therapy'),folded7(state.documents.filter(x=>x.type==='condition')).length],
     ['drugs','drug',t('دليل الأدوية','Drug index'),t('الجرعات والطيف والاختراق والمراقبة','Dosing, spectrum, tissue exposure, and monitoring'),state.monographs.size],
     ['distribution','atlas',t('أين يعمل المضاد؟','Distribution Lab'),t('بحث حسب العضو ومقارنة الأدوية','Find by site and compare formulations'),anatomyRegions.length],
     ['topics','target',t('الكائنات والفصول','Organisms & chapters'),t('تصفح حسب النوع','Browse by category'),state.documents.filter(d=>d.type==='topic'&&!extraCases.has(d.id)).length],
@@ -3935,6 +3984,7 @@ function systemCard(group){
     <strong>${esc(titleForGroup(group))}</strong><span class="system-count">${count}</span></a>`;
 }
 function resultCard(doc){
+  const family=doc.family7;
   const path=doc.type==='drug'?drugPath(doc.context||doc.id):route(doc.type,doc.id)+(doc.rule?'?tab=diagnosis&rule='+doc.rule:'');
   const ruleName=doc.rule?t(...state.reviews.diagnostics.rules[doc.rule].title):'';
   const label={drug:t('دواء','Drug'),condition:t('حالة','Condition'),topic:doc.meta,entry:t('سجل مرجعي','Source record')}[doc.type];
@@ -3943,8 +3993,8 @@ function resultCard(doc){
   return `<a class="result-card" href="${href(path)}">
     <span class="result-icon">${glyph(icon,20)}</span>
     <div class="result-content"><div class="result-meta">${esc(label)}${doc.meta&&doc.meta!==label?` <span>· ${esc(doc.meta)}</span>`:''}</div>
-      <h3 dir="auto">${esc(localized?.[0]||doc.title)}</h3>
-      ${doc.description?`<p dir="auto">${esc(intro(ruleName||localized?.[1]||doc.description,190))}</p>`:''}
+      <h3 dir="auto">${esc(family?t(family[1],family[0]):localized?.[0]||doc.title)}</h3>
+      ${doc.description?`<p dir="auto">${esc(intro(ruleName||(family?family[state.lang==='ar'?4:3].join(' · '):localized?.[1]||doc.description),190))}</p>`:''}
     </div><span class="result-arrow">${glyph('arrow',18)}</span></a>`;
 }
 function resultItem(result){
@@ -3965,12 +4015,12 @@ function renderSearch(){
     try {initial=decodeURIComponent(queryString());} catch { /* A malformed link opens the empty search. */ }
   }
   const options=[
-    ['all',t('الكل','All profiles')],['condition',t('الحالات','Conditions')],
+    ['all',t('الكل','All')],['condition',t('الحالات','Conditions')],
     ['drug',t('الأدوية','Drugs')],['topic',t('الكائنات والفصول','Organisms & chapters')],
     ['entry',t('داخل المراجع','Full text')],
   ];
   let filter=options.some(([key])=>key===params().get('type'))?params().get('type'):'all';
-  shell(`${pageHeader(t('البحث','Search'),'',t('ابحث بالاسم أو الاختصار. اختر «داخل المراجع» للبحث في النصوص.','Search names or abbreviations. Select Full text to search inside references.'))}
+  shell(`${pageHeader(t('البحث','Search'),'','')}
     ${searchBox('searchInput','searchForm',initial)}
     <div class="filter-row" id="searchFilters">${options.map(([id,label])=>`<button type="button" class="filter-pill" data-search-filter="${id}" aria-pressed="${filter===id}">${esc(label)}</button>`).join('')}</div>
     <div id="searchStatus" class="list-status" role="status" aria-live="polite"></div>
@@ -3981,18 +4031,17 @@ function renderSearch(){
     if(!document.contains(input))return;
     const query=input.value.trim();
     const matches=runSearch(query,filter);
-    const diseases=filter!=='all'&&filter!=='condition'&&filter!=='entry'&&query?runSearch(query,'condition').filter(d=>d.normalizedTitle.startsWith(textKey(query))||d.terms.includes(textKey(query))):[];
     if(commit){
       const current=new URLSearchParams();
       if(query)current.set('q',query);
       if(filter!=='all')current.set('type',filter);
       history.replaceState(null,'','#/search'+(current.toString()?'?'+current.toString():''));
     }
-    $('#searchStatus').textContent=query?matches.length+' '+t('نتيجة','results'):'';
+    $('#searchStatus').textContent=query?matches.length+' '+t('نتيجة',matches.length===1?'result':'results'):'';
     $('#searchResults').innerHTML=!query?`<div class="empty search-empty"><h2>${t('جرّب أحد هذه المواضيع','Try a clinical topic')}</h2><div class="shortcut-links">${shortcutLinks()}</div></div>`
-      :matches.length?groupResults(matches.slice(0,limit),filter)+(matches.length>limit?`<button class="btn more-results" type="button" id="searchMore">${t('اعرض المزيد','Show more')}</button>`:'')
+      :matches.length?(matches.length===1&&matches[0].type==='condition'&&!matches[0].rule?mini7(matches[0]):groupResults(matches.slice(0,limit),filter))+(matches.length>limit?`<button class="btn more-results" type="button" id="searchMore">${t('اعرض المزيد','Show more')}</button>`:'')
       :`<div class="empty"><h2>${t('لا توجد نتائج','No matching results')}</h2><p>${t('جرّب الاسم العام أو اختصار الحالة.','Try the generic name or a syndrome abbreviation.')}</p></div>`;
-    if(diseases.length)$('#searchResults').insertAdjacentHTML('afterbegin','<h2 class="group6">'+t('حالات مطابقة خارج الفلتر','Matching conditions outside this filter')+'</h2>'+diseases.slice(0,3).map(resultCard).join('')+'<h2 class="group6">'+esc(options.find(x=>x[0]===filter)[1])+'</h2>');
+    $('#panel-diagnosis')?.addEventListener('change',updateCapScore);
     $('#searchMore')?.addEventListener('click',()=>{limit+=24;update();});
   }
   $('#searchForm').addEventListener('submit',event=>{event.preventDefault();clearTimeout(timer);limit=24;update(true);});
@@ -4028,7 +4077,7 @@ function renderConditions(groupId=''){
       <h2>${t('فصول مرجعية إضافية','Supplemental source chapters')}</h2>${disclosure(t('عرض الفصول','Open chapters'),chapterList(state.profiles.groupSources[groupId]))}</section>`:''}`,'conditions');
   const list=profiles.map(c=>state.documents.find(doc=>doc.type==='condition'&&doc.id===c.id));
   if(!group)list.push(...extraCases.values());
-  bindCatalog(list);
+  bindCatalog(folded7(list));
 }
 
 function renderDrugs(familyId=''){
@@ -4060,11 +4109,17 @@ function bindCatalog(docs){
   const input=$('#catalogFilter');
   function draw(){
     const query=textKey(input.value);
-    const matches=query?docs.map(d=>[d,nameScore(d,query,query.split(' '))||Number(textKey(d.meta).includes(query))]).filter(r=>r[1]).sort((a,b)=>b[1]-a[1]||byTitle(a[0],b[0])).map(r=>r[0]):docs;
+    let matches=query?docs.map(d=>[d,nameScore(d,query,query.split(' '))||Number(textKey(d.meta).includes(query))]).filter(r=>r[1]).sort((a,b)=>b[1]-a[1]||byTitle(a[0],b[0])).map(r=>r[0]):docs;
+    if(query&&docs.every(d=>d.type==='condition')){
+      const found=runSearch(query,'condition').filter(d=>docs.some(x=>x.id===d.id||x.family7?.[2].includes(d.id)));
+      if(found.length)matches=found;
+    }
+    if(query&&docs.every(d=>d.type==='topic')&&topicsByName7.has(norm7(query)))matches=[topicsByName7.get(norm7(query))];
     $('#catalogCount').textContent=matches.length+' '+t('صفحة','profiles');
-    $('#catalogResults').innerHTML=matches.length?(!query&&docs.length>15?directory(matches,indexGroup):matches.map(resultCard).join('')):`<div class="empty">${t('لا توجد نتائج مطابقة','No matching profiles')}</div>`;
+    $('#catalogResults').innerHTML=matches.length?(query&&matches.length===1&&matches[0].type==='condition'&&!matches[0].rule?mini7(matches[0]):!query&&docs.length>15?directory(matches,indexGroup):matches.map(resultCard).join('')):`<div class="empty">${t('لا توجد نتائج مطابقة','No matching profiles')}</div>`;
   }
-  input.addEventListener('input',draw);
+    input.addEventListener('input',draw);
+  $('#catalogResults').addEventListener('change',e=>{if(e.target.closest('#panel-diagnosis'))updateCapScore(e)});
   draw();
 }
 
@@ -4206,7 +4261,7 @@ function diagnosticPath(id,care,review){
     +disclosure(t('مراجع التشخيص ومكان الرعاية','Sources for assessment and disposition'),referenceLinks(unique([...care.refs,...path.rules.flatMap(key=>catalog.rules[key].refs)])));
 }
 
-function renderCondition(id){
+function renderCondition(id,inline=false,rule7=''){
   if(extraCases.has(id))return renderExtra(id);
   const condition=state.conditionById.get(id);
   if(!condition){notFound();return;}
@@ -4225,11 +4280,8 @@ function renderCondition(id){
     +disclosure(t('الممرضات المحتملة حسب السيناريو','Likely pathogens by scenario'),
       pairsBlock(t('سياق العينة','Clinical setting'),scenarios.map(e=>[e.title,field(e,'Likely pathogens')]).filter(([,v])=>v)));
   const drugs=unique([...(care.drugs||[]),...(review?.drugs||[]),...(state.reviews.reader.treatmentLinks[id]||[])]).map(drugLinkRow).filter(Boolean);
-  const therapy=`<section class="reading-block treatment-first"><h2>${t('العلاج الأول حسب العرض','First-line management')}</h2>${planOptions(care.first)}</section>
-    <section class="reading-block treatment-alt"><h2>${t('البدائل ومتى تتغيّر الخطة','Alternatives and when to change course')}</h2>${planOptions(care.second)}</section>`
-    +disclosure(id==='pediatric-cap'?t('جرعة الأموكسيسيلين حسب العمر · NICE','Amoxicillin dose by age · NICE'):t('أنظمة العلاج المفصّلة','Detailed regimens'),review?.therapy?.length?table(['Clinical setting','Regimen','Duration and reassessment'],review.therapy):'')
-    +disclosure(t('اعتبارات إضافية عند اختيار البديل','Additional selection criteria'),pairsBlock(t('الخيارات','Options'),review?.alternatives))
-    +relatedCards(t('افتح بطاقة الدواء','Drug monographs'),drugs)
+  const therapy=first7(id,care,review)+disclosure(t('اعتبارات إضافية عند اختيار البديل','Additional selection criteria'),review?.alternatives?.length?plan7(review.alternatives,id):'')
+    +disclosure(t('بطاقات الأدوية','Related drug cards'),drugs.length?relatedCards(t('الأدوية','Drug monographs'),drugs):'')
     +((id.startsWith('neonatal-')||id==='nec')?linkButton('nicu',t('جرعات حديثي الولادة','NICU dosing'),'ghost','tools'):'');
   const reassess=readingBlock(t('المدة ومتى تعدّل العلاج','Duration and reassessment'),care.reassess)
     +readingBlock(t('متى يمكن التحويل إلى العلاج الفموي؟','When to switch to oral therapy'),care.oralSwitch)
@@ -4240,16 +4292,18 @@ function renderCondition(id){
   const sources=(updated?readingBlock(t('آخر تحديث لخطة الحالة','Care plan update'),updated):'')+referenceLinks(unique([...care.refs,...(review?.refs||[]),...state.reviews.diagnostics.cases[id].rules.flatMap(key=>state.reviews.diagnostics.rules[key].refs)]))
     +disclosure(t('الفصول المرجعية الكاملة','Full source chapters'),pages.length?chapterList(condition.chapters):'')
     +disclosure(t('أمثلة العلاج من المرجع الأصلي','Original regimen examples'),scenarios.length?scenarioList(condition.scenarios):'');
-  const selected=params().get('tab');
+  const selected=params().get('tab')||(rule7?'diagnosis':'therapy');
   const items=[
+    ['therapy',t('العلاج','Treatment'),therapy],
     ['overview',t('شرح الحالة','Overview'),overview],
     ['diagnosis',t('التشخيص والشدة','Diagnosis & severity'),diagnostic],
-    ['therapy',t('العلاج','Treatment'),therapy],
     ['followup',t('المتابعة','Follow-up'),reassess],
     ['sources',t('المراجع','References'),sources]
   ];
-  shell(pageHeader(t(arTitle,condition.title),titleForGroup(group),'',bookmark('condition',id),crumbs('conditions',t('الحالات','Conditions'))+crumbs('infection-group/'+group.id,titleForGroup(group)))
-    +readerTabs(items,({special:'followup',chapters:'sources'})[selected]||selected),'conditions');
+  const html7=readerTabs(items,({special:'followup',chapters:'sources'})[selected]||selected);
+  if(inline)return html7;
+  const f=fam7.get(id);
+  shell(pageHeader(f?t(f[1],f[0]):t(arTitle,condition.title),titleForGroup(group),'',bookmark('condition',id),crumbs('conditions',t('الحالات','Conditions')))+familyNav7(id,selected)+html7,'conditions');
   const panel=$('#panel-diagnosis');
   panel.addEventListener('change',updateCapScore);
   if(selected==='diagnosis'&&params().get('rule')){
@@ -4412,6 +4466,7 @@ function renderDrug(key){
 }
 
 function renderEntry(id){
+  if(id==='spectrum_distribution-p6-t1-r9')return renderExtra(brID);
   if(extraCases.has(id))return renderExtra(id);
   if(state.recordDrug.has(id)){renderDrug(state.recordDrug.get(id));return;}
   const match=conditionForRecord(id);
@@ -4423,6 +4478,7 @@ function renderEntry(id){
     <section class="profile-section raw-entry">${body}<div class="source-line ltr">${esc(sourceLabel(entry.sourceId,entry.page))}</div></section>`,'tools');
 }
 function renderLibraryTopic(id){
+  if(id==='spectrum_distribution-p6-t1-r9')return renderExtra(brID);
   if(extraCases.has(id))return renderExtra(id);
   if(state.recordDrug.has(id)){renderDrug(state.recordDrug.get(id));return;}
   const topic=state.libraryById.get(id);
@@ -4432,7 +4488,7 @@ function renderLibraryTopic(id){
     <section class="profile-section raw-entry">
       ${clinicalSource(ordered[0])}<div class="source-line ltr">${esc(sourceLabel(ordered[0].sourceId,ordered[0].page))}</div>
     </section>
-    ${ordered.length>1?`<section class="profile-section"><h2>${t('السجلات المرتبطة','Additional source records')}</h2>${sourceRows(ordered.slice(1))}</section>`:''}`,'tools');
+    ${relatedTopic7(id)}${ordered.length>1?`<section class="profile-section"><h2>${t('السجلات المرتبطة','Additional source records')}</h2>${sourceRows(ordered.slice(1))}</section>`:''}`,'tools');
 }
 
 const atlasPathways = {
@@ -4545,6 +4601,7 @@ function renderAtlas(initialSite=''){
 
 function renderTools(){
   const tools=[
+    ['coverage','book','Content coverage','تغطية المحتوى','Check missing dosing data','مراجعة الجرعات الناقصة'],
     ['topics','target','Organisms & chapters','الكائنات والفصول','Browse by category','تصفح حسب النوع'],
     ['updates','tools','Update center','التحديثات','Import, preview, backup and rollback.','استيراد ومعاينة ونسخ احتياطي ورجوع.'],
     ['atlas','atlas','3D anatomy','الأطلس الثلاثي','Original interactive atlas.','الأطلس التفاعلي.'],
@@ -4726,7 +4783,7 @@ function shell(content,active=''){
     </header>
     <main id="main" class="main">${content}</main>
     <footer class="app-footer">
-      <span>Clinical ID Atlas <span class="foot-version">v6.0.0</span></span>
+      <span>Clinical ID Atlas <span class="foot-version">v7.0.0</span></span>
       <a href="#/sources">${t('المصادر وسجل المراجعة','Sources & review scope')}</a><a href="#/updates">${t('التحديثات','Updates')}</a>
     </footer>
     <nav class="mobile-nav" aria-label="${t('أقسام التطبيق','Main navigation')}">${nav}</nav>`;
@@ -4777,6 +4834,7 @@ function chooseTab(button,focus=false){
     $('#'+tab.getAttribute('aria-controls')).hidden=!active;
   }
   const current=params();
+  for(const a of $$('.variants7 a[href*="?tab="]'))if(!a.textContent.includes('PJP'))a.setAttribute('href',a.getAttribute('href').split('?')[0]+'?tab='+button.dataset.tab);
   current.set('tab',button.dataset.tab);
   const base=location.hash.split('?')[0];
   history.replaceState(null,'',base+'?'+current.toString());
@@ -4799,7 +4857,7 @@ function render(resetScroll=true){
   catch { notFound(); return; }
   if(resetScroll) window.scrollTo(0,0);
   const actions={
-    topics:renderTopics, home:renderHome, conditions:renderConditions, 'infection-group':()=>renderConditions(id),
+    coverage:audit7,topics:renderTopics, home:renderHome, conditions:renderConditions, 'infection-group':()=>renderConditions(id),
     condition:()=>renderCondition(id), drugs:renderDrugs, 'drug-family':()=>renderDrugs(id),
     drug:()=>renderDrug(id), search:renderSearch, atlas:renderAtlas, distribution:renderDistribution, updates:renderUpdates, 'tissue-site':()=>renderAtlas(id),
     entry:()=>renderEntry(id), topic:()=>renderLibraryTopic(id), tools:renderTools,
@@ -4833,7 +4891,7 @@ async function init(){
     for(const group of state.taxonomy.infectionGroups)state.groupById.set(group.id,group);
     if(state.drugById.size!==108 || state.conditionById.size!==state.profiles.conditions.length) throw new Error('Profile index integrity');
     v5Load();
-    initializeSearch(); upgradeIndex();
+    initializeSearch(); upgradeIndex(); setup7();
     const previous=[...state.saved];
     state.saved=new Set(previous.map(key=>{
       const [type,id]=key.split(':');
@@ -4854,7 +4912,7 @@ async function init(){
       document.body.appendChild(offlineStatus);
       navigator.serviceWorker.register('./service-worker.js').then(async()=>{
         await navigator.serviceWorker.ready;
-        const cache=await caches.open('cid-atlas-v6.0.0-pages');
+        const cache=await caches.open('cid-atlas-v7.0.0-pages');
         const saved=await cache.match(new URL('./index.html',location.href).href);
         if(!saved)throw Error('App cache is incomplete. Reload online.');
         offlineStatus.textContent='Offline ready — the app is saved on this device.';
@@ -4997,8 +5055,8 @@ function clinicalSource(e){
  return sourceFields(e);
 }
 function renderExtra(id){
- const e=state.entryById.get(id),d=extraCases.get(id);
- shell(pageHeader(d.title,d.meta,d.description,bookmark('condition',id),crumbs('conditions',t('الحالات','Conditions')))+`<section class="profile-section">${clinicalSource(e)}<div class="source-line ltr">${esc(sourceLabel(e.sourceId,e.page))}</div></section>`,'conditions');
+ const d=extraCases.get(id);
+ shell(pageHeader(id===brID?t('الحمى المالطية','Brucellosis'):d.title,d.meta,'',bookmark('condition',id),crumbs('conditions',t('الحالات','Conditions')))+extraPanel7(id),'conditions');
 }
 function sourceReader(e){
  const lines=String(e.text||'').split(/\n/).map(x=>x.trim()).filter(x=>x&&!/^(Advanced clinical-pharmacy reference|Clinical pharmacist \/ board-level reference|Page \d+$)/i.test(x));
@@ -5022,6 +5080,262 @@ function sourceReader(e){
  const body=blocks.map(lines=>'<div class="extract6">'+lines.map(esc).join('<br>')+'</div>').join('');
  const note=t('مقتطف من مرجع. قد يكون ترتيب صفوف الجدول وعلامات المقارنة غير دقيق. راجع المصدر قبل استخدام الجرعات.','Source excerpt. Table alignment and comparison signs may be unreliable. Verify doses in the original reference.');
  return `<div class="reading6" dir="ltr"><p class="source-line">${esc(e.sourceTitle)} · p. ${esc(e.page)}</p>${paragraphs}<p class="notice6" dir="auto">${note}</p>${body?disclosure(t('مقتطف الفصل','Chapter excerpt'),body):''}${disclosure(t('النص الأصلي الكامل','Full source text'),'<div class="extract6">'+nl(e.text)+'</div>')}</div>`;
+}
+
+// One search result per clinical family. Keep original IDs for saved links and dose context.
+const families7=[
+ ['Pneumonia','ذات الرئة',['adult-cap','hap-vap','aspiration','pediatric-cap','pleural-infection'],['Adult CAP','HAP / VAP','Aspiration','Pediatric CAP','Pediatric effusion'],['بالغون • CAP','HAP / VAP','استنشاق','أطفال • CAP','انصباب الأطفال']],
+ ['Urinary tract infection','عدوى المسالك البولية',['cystitis','pyelonephritis','urosepsis','cauti','recurrent-cystitis','resistant-uti','fungal-uti','asymptomatic-bacteriuria','pregnancy-uti','pediatric-uti'],['Cystitis','Pyelonephritis / cUTI','Urosepsis','CAUTI','Recurrent','Resistant','Candida','ASB','Pregnancy','Children'],['المثانة','الكلية / معقدة','إنتان بولي','قسطرة','متكررة','مقاومة','كانديدا','بلا أعراض','حمل','أطفال']],
+ ['Meningitis','التهاب السحايا',['bacterial-meningitis','healthcare-meningitis','pediatric-meningitis','neonatal-meningitis'],['Adult · community','Healthcare / shunt','Children','Neonates'],['بالغون','مستشفى / تحويلة','أطفال','حديثو الولادة']],
+ ['Infective endocarditis','التهاب الشغاف',['endocarditis','prosthetic-valve-ie','culture-negative-ie','cied-infection'],['Native valve','Prosthetic valve','Culture negative','Cardiac device'],['صمام طبيعي','صمام صناعي','زرع سلبي','جهاز قلبي']],
+ ['Diabetic foot infection','عدوى القدم السكرية',['diabetic-foot','diabetic-foot-osteomyelitis'],['Soft tissue','Bone infection'],['أنسجة رخوة','عظم']],
+ ['Osteomyelitis','التهاب العظم والنقي',['osteomyelitis','vertebral-osteomyelitis','pediatric-osteoarticular'],['Adults','Vertebral','Children'],['بالغون','فقرات','أطفال']],
+ ['Sepsis','الإنتان',['sepsis','neonatal-eos','neonatal-los'],['Adults','Neonatal EOS','Neonatal LOS'],['بالغون','وليدي مبكر','وليدي متأخر']],
+ ['Infectious diarrhea','الإسهال المعدي',['infectious-diarrhea','travel-diarrhea'],['Acute diarrhea','Traveler / enteric fever'],['إسهال حاد','مسافر / حمى معوية']]
+];
+const fam7=new Map(),alias7=new Map(),norm7=s=>textKey(s).replace(/ة/g,'ه');
+const caseDoc7=id=>state.documents.find(d=>d.type==='condition'&&d.id===id);
+function setup7(){
+ for(const f of families7)for(const id of f[2])fam7.set(id,f);
+ const shortcuts={
+ 'urethritis':'gonorrhea|gonorrhoea|chlamydia|السيلان|كلاميديا','genital-herpes':'genital herpes|الهربس التناسلي',syphilis:'syphilis|الزهري',
+ 'adult-cap':'pneu|pneum|pneumo|pneumon|pneumoni|pneumonia cap|pneumonia community acquired|نومونيا|ذات الرئة المجتمعية|pneumonia|pneumonia adult|community acquired pneumonia|adult pneumonia|adult CAP|CAP|نيمونيا|نيمونيا الكبار|نيمونيا بالغين|النيمونيا|نيمونيا مجتمعية|ذات الرئة|التهاب الرئة|التهاب رئة|التهاب رئوي|الالتهاب الرئوي|التهاب الرئه|نيمونياا|pnumonia|pnuemonia',
+ 'hap-vap':'HAP|VAP|HAP VAP|hospital acquired pneumonia|nosocomial pneumonia|ventilator associated pneumonia|نيمونيا المستشفى|نيمونيا جهاز التنفس',
+ 'aspiration':'aspiration|aspiration pneumonia|aspiration pneumonitis|ذات الرئة الاستنشاقية',
+ 'pediatric-cap':'pediatric pneumonia|paediatric pneumonia|pediatric CAP|children pneumonia|pneumonia children|نيمونيا اطفال|نيمونيا الأطفال|التهاب رئوي للاطفال',
+ 'pleural-infection':'pediatric empyema|pediatric pleural infection',
+ 'hiv-oi':'PJP|PCP|pneumocystis|pneumocystis pneumonia|pneumocystis jirovecii|hiv pjp',
+ [brID]:'bruc|brucell|brucello|brucellos|brucellosi|البروسيلا|بروسيلا|بروسيلاز|بروسيلا مرض|بروسيلا مالطية|البروسيللا|بروسيلا حمى مالطا|بروسيللا|بروسيله|بروسيلات|brucel|brucella|brucella spp|brucellosis|brucelosis|brucella infection|brucella melitensis|brucellosis uncomplicated|undulant fever|malta fever|بروسيلا|بروسلا|بروسيلا حمى|البروسيلا|البروسلا|بروسيلاز|بروسلوسس|بروسيلوسس|الحمى المالطية|حمى مالطا|حمى مالطية|الحمى المتموجة|داء البروسيلات',
+ cystitis:'UTI|urinary tract infection|urinary tract infections|cystitis|التهاب المثانة|التهاب المسالك البولية|التهاب البول|التهاب مجاري بولية|التهاب المجاري البولية',
+ pyelonephritis:'pyelo|pyelonephritis|complicated uti|cuti|التهاب الكلية|التهاب الحويضة والكلية',
+ 'pediatric-uti':'pediatric UTI|UTI children|uti pediatrics', 'pregnancy-uti':'pregnancy UTI|uti pregnancy|uti in pregnancy',
+ 'bacterial-meningitis':'meningitis|bacterial meningitis|التهاب السحايا|مننجايتس', 'healthcare-meningitis':'shunt infection|ventriculitis|post neurosurgery meningitis',
+ endocarditis:'IE|endocarditis|infective endocarditis|NVE|التهاب الشغاف|اندوكاردايتس', 'prosthetic-valve-ie':'PVE|prosthetic valve endocarditis', 'cied-infection':'CIED|pacemaker|pacemaker infection',
+ 'diabetic-foot':'diabetic foot|diabetic foot infection|DFI|القدم السكري|القدم السكرية|قدم سكري|ديابتك فوت', 'diabetic-foot-osteomyelitis':'DFO|diabetic foot osteomyelitis',
+ osteomyelitis:'osteomyelitis|التهاب العظم والنقي',sepsis:'sepsis|septic shock|تسمم الدم|تعفن الدم|سيفسيس','neonatal-eos':'EOS|early onset sepsis','neonatal-los':'LOS|late onset sepsis',
+ 'c-difficile':'CDI|C diff|C difficile|clostridium difficile|clostridioides difficile','infectious-diarrhea':'diarrhea|infectious diarrhea','travel-diarrhea':'travelers diarrhea|typhoid|enteric fever|التيفوئيد',
+ 'febrile-neutropenia':'febrile neutropenia|neutropenic fever|FN', 'h-pylori':'h pylori|helicobacter pylori|جرثومة المعدة',pid:'PID|pelvic inflammatory disease',candidemia:'candidemia|candidaemia',
+ 'staph-bacteremia':'SAB|staph bacteremia|staphylococcus aureus bacteremia', 'catheter-bsi':'CRBSI|CLABSI', 'otitis-media':'AOM|otitis media', 'purulent-ssti':'skin abscess|purulent ssti'
+ };
+ for(const d of state.documents.filter(x=>x.type==='condition')){
+  const names=[d.title,state.reviews.reader.conditions[d.id]?.[0],...(shortcuts[d.id]||'').split('|')].filter(Boolean);
+  if(d.extra&&d.id!==brID)names.push(d.title.split(/ [—(]| - /)[0]);
+  if(d.title.startsWith('Human African'))names.push('T brucei','trypanosoma brucei','sleeping sickness','HAT','مرض النوم');
+  if(d.title.startsWith('Malaria —'))names.push('ملاريا','الملاريا','malaria');
+  for(const name of names){alias7.set(norm7(name),d.id);d.terms.push(textKey(name))}
+ }
+ for(const [id,names] of Object.entries(shortcuts))for(const name of names.split('|'))alias7.set(norm7(name),id);
+ setupLinks7();setupTopics7();
+}
+function folded7(docs){
+ const seen=new Set(),out=[];
+ for(const d of docs){
+  const f=d.type==='condition'&&fam7.get(d.id);
+  if(!f){out.push(d);continue}
+  if(seen.has(f[2][0]))continue;
+  seen.add(f[2][0]);out.push({...d,family7:f,terms:unique(f[2].flatMap(id=>caseDoc7(id).terms))});
+ }
+ return out;
+}
+function runSearch(raw,filter){
+ const q=norm7(raw);
+ if(!q)return [];
+ if(filter==='entry'||filter==='drug')return searchBase7(raw,filter);
+ const simple=q.replace(/^(?:treatment of |علاج |جرعات |جرعه )/,'').replace(/ (?:treatment|therapy|doses?|regimen|guidelines?)$/,'');
+ const known=alias7.get(simple);
+ if(topicsByName7.has(simple)&&filter!=='condition'&&!known)return [topicsByName7.get(simple)];
+ if(known&&caseDoc7(known)&&filter!=='topic')return folded7([caseDoc7(known)]);
+ if(known&&caseDoc7(known)&&filter==='topic'&&caseDoc7(known))return folded7([caseDoc7(known)]);
+ let rows=searchBase7(raw,filter);
+ if(filter==='topic')return rows;
+ const drug=rows.find(d=>d.type==='drug'&&d.terms.includes(textKey(raw)));
+ if(drug)return [drug];
+ const exact=rows.filter(d=>d.rule||d.normalizedTitle===textKey(raw));
+ if(exact.length)return folded7(exact);
+ const conditions=rows.filter(d=>d.type==='condition');
+ if(conditions.length&&q.length>=3&&!rows.some(d=>d.type==='drug'&&d.terms.includes(textKey(raw))))return folded7(conditions);
+ return folded7(rows);
+}
+function familyNav7(id,selected){
+ const f=fam7.get(id);
+ if(!f)return '';
+ const labels=f[state.lang==='ar'?4:3];
+ return '<nav class="variants7" aria-label="'+t('السياق السريري','Clinical setting')+'">'+f[2].map((key,i)=>'<a '+(key===id?'aria-current="page" ':'')+'href="#/condition/'+key+'?tab='+(['overview','diagnosis','followup','sources'].includes(selected)?selected:'therapy')+'">'+esc(labels[i])+'</a>').join('')+(f===families7[0]?'<a href="#/condition/hiv-oi?tab=therapy">PJP · HIV ↗</a>':'')+'</nav>';
+}
+const names7=new Map();let matcher7;
+function setupLinks7(){
+ for(const g of state.monographs.values()){
+  if(g.title.length>=4)names7.set(g.title.toLowerCase(),g.id);
+ }
+ for(const d of state.dataset.drugs)for(const n of d.name.split(' / '))if(!/ for TB$/.test(n))names7.set(n.toLowerCase(),d.id);
+ for(const [id,words] of Object.entries({1:'aqueous penicillin G|benzylpenicillin|penicillin G',3:'benzathine penicillin G',8:'ampicillin/sulbactam',9:'amoxicillin/clavulanate|co-amoxiclav',10:'piperacillin/tazobactam',41:'vancomycin',79:'TMP-SMX|TMP/SMX|co-trimoxazole|trimethoprim-sulfamethoxazole',83:'nitrofurantoin',87:'rifampicin',91:'colistin'}))
+  for(const w of words.split('|'))names7.set(w.toLowerCase(),'drug-'+id.padStart(3,'0'));
+ const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ matcher7=new RegExp('\\b('+[...names7.keys()].sort((a,b)=>b.length-a.length).map(escape).join('|')+')\\b','gi');
+}
+function linkText7(text,id){
+ const src=String(text||'');let out='',last=0;
+ for(const m of src.matchAll(matcher7)){
+  let key=names7.get(m[0].toLowerCase());
+  if(key==='drug-041'&&id==='c-difficile'&&!/IV $/i.test(src.slice(0,m.index)))key='drug-042';
+  if(key==='drug-041'&&id!=='c-difficile'&&/oral $/i.test(src.slice(0,m.index)))key='drug-042';
+  if(state.reviews.reader.contexts[key]){
+   out+=esc(src.slice(last,m.index))+'<a class="med7" href="'+href(drugPath(key))+'">'+esc(m[0])+'</a>';last=m.index+m[0].length;
+  }
+ }
+ return out+esc(src.slice(last));
+}
+function rx7(key,dose,label){
+ if(typeof key==='number')key='drug-'+String(key).padStart(3,'0');
+ const name=label||state.drugById.get(key)?.name||state.monographs.get(key)?.title;
+ if(!state.reviews.reader.contexts[key]||!name)throw Error('Missing drug context '+key);
+ return '<a class="rx7" dir="ltr" href="'+href(drugPath(key))+'"><span><b>'+esc(name)+'</b><strong>'+esc(dose)+'</strong></span>'+glyph('arrow',19)+'</a>';
+}
+function regimen7(title,list,note='',relation='+'){
+ return '<section class="reg7" dir="ltr"><h3>'+esc(title)+'</h3>'+list.map(x=>rx7(...x)).join('<div class="join7">'+esc(relation)+'</div>')+(note?'<p>'+esc(note)+'</p>':'')+'</section>';
+}
+function caution7(text){return '<p class="note7" dir="ltr">'+esc(text)+'</p>'}
+function external7(label,url){return '<a class="src7" dir="ltr" target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+' ↗</a>'}
+const usual7='Adult examples · usual renal and hepatic function. Check allergy, pregnancy, weight, interactions and local susceptibility. Adjust for AKI, CKD or dialysis before use.';
+const capURL7='https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/cap-clinical-pathway-overview.pdf';
+const brGuide7='https://www.cdc.gov/brucellosis/media/pdfs/2025/02/brucellosi-reference-guide.pdf#page=11';
+const brCDC7='https://www.cdc.gov/brucellosis/hcp/clinical-overview/index.html';
+const brWHO7='https://www.who.int/news-room/fact-sheets/detail/brucellosis';
+const nih7='https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis';
+function caseRx7(id){
+ const r=regimen7,n=caution7,more=disclosure;
+ const cef=[18,'1–2 g IV every 24 h'],azi=[58,'500 mg IV or PO every 24 h'],doxy=[65,'100 mg PO every 12 h'],levo=[73,'750 mg PO or IV every 24 h'];
+ const hap=[22,'2 g IV every 8 h'],pip=[10,'4.5 g IV every 6 h · standard infusion'],mrsa=[48,'600 mg IV every 12 h'];
+ const sti=[18,'500 mg IM once if <150 kg · 1 g IM once if ≥150 kg'];
+ const dose=(v)=>'<h2>'+t('الخطة حسب الحالة','Treatment by setting')+'</h2>'+n(usual7)+v;
+ switch(id){
+ case 'adult-cap':return dose(
+ n('Suspected bacterial CAP in immunocompetent adults without specific MRSA or Pseudomonas risk. Select the care setting first.')+
+ r('Outpatient · no major comorbidity',[[7,'1 g PO every 8 h'],doxy],'Choose one. Assess comorbidities and resistant-pathogen risk before using monotherapy.','OR')+
+ r('Outpatient · comorbidity',[[9,'875/125 mg PO every 12 h'],doxy],'Example for chronic heart, lung, liver or renal disease, diabetes, alcoholism, malignancy or asplenia. Review renal function first.')+
+ r('Inpatient · nonsevere CAP',[cef,azi],'A common combination. Review QT interval and interacting drugs.')+
+ r('Severe CAP · hospital / ICU',[[18,'2 g IV every 24 h'],[58,'500 mg IV every 24 h']],'Assess respiratory and circulatory support immediately. Obtain indicated cultures. Do not use respiratory fluoroquinolone monotherapy in severe CAP.')+
+ more(t('البدائل ومخاطر المقاومة','Alternatives & resistance'),r('Alternative · comorbid outpatient or nonsevere inpatient',[levo],'Use only after checking renal function, QT, tendon, neurologic and vascular risks.')+r('Severe CAP · alternative combination',[cef,levo],'A beta-lactam plus a respiratory fluoroquinolone.')+n('Prior respiratory MRSA or Pseudomonas isolation, or recent hospitalization with IV antibiotics plus locally validated risks, changes testing and coverage by severity. Obtain cultures. Add indicated MRSA coverage or replace the usual beta-lactam with an appropriate antipseudomonal agent while retaining atypical coverage. Narrow at 48 h when supported.'))+
+ n('Duration · assess daily. In selected stable nonsevere adults, ATS 2025 allows <5 days with at least 3 effective days. Severe CAP needs ≥5 days. Complications, certain pathogens and slow response require individualized duration.')+external7('IDSA · CAP pathway',capURL7)+external7('ATS · duration',state.reviews.references['ats-cap'][2]));
+ case 'hap-vap':return dose(n('HAP / VAP · obtain respiratory samples where feasible and select empiric coverage using the unit antibiogram, previous cultures, recent IV therapy and severity.')+
+ r('One antipseudomonal backbone · when monotherapy is sufficient',[hap,pip],'Choose an active agent. Local prolonged-infusion protocols have different schedules. Check cefepime accumulation and neurotoxicity.','OR')+
+ r('Add only when MRSA coverage is indicated',[mrsa],'Example adjunct. Review platelets and serotonergic interactions. This does not cover Gram-negative organisms.')+
+ n('High mortality risk, prior IV antibiotics or high/unknown resistance may require a second antipseudomonal class per HAP/VAP criteria. De-escalate by culture and response. Typical total duration is 7 days when improving.')+external7('ATS / IDSA · HAP and VAP','https://www.idsociety.org/practice-guideline/hap_vap/'));
+ case 'aspiration':return n('Chemical pneumonitis · support oxygenation and reassess. No routine antibiotic for isolated chemical injury.')+
+ n('Bacterial aspiration pneumonia · use the appropriate CAP or HAP regimen above. Extra anaerobic therapy is generally reserved for abscess or empyema.')+
+ dose(r('Community-acquired abscess or empyema · example component',[[8,'3 g IV every 6 h']],'Evaluate drainage and other source control. Adapt coverage to the full syndrome and cultures. Duration depends on complications.'));
+ case 'pediatric-cap':return n('NICE NG250 · nonsevere bacterial CAP in average-sized children without underlying disease or complications. Use corrected age in infants. Verify weight and local pediatric guidance. These doses do not apply to neonates, severe illness or complicated pneumonia.')+
+ r('3–11 months',[[7,'125 mg PO per dose · 3 times daily for 3 days']])+r('1–4 years',[[7,'250 mg PO per dose · 3 times daily for 3 days']])+r('5–11 years',[[7,'500 mg PO per dose · 3 times daily for 3 days']])+r('12–17 years',[[7,'500 mg PO per dose · 3 times daily for 5 days']])+
+ n('Reassess earlier if deteriorating. Respiratory distress, persistent hypoxemia or poor intake require clinical review. Extend treatment if unstable or microbiology requires it.')+external7('NICE NG250 · Table 2','https://www.nice.org.uk/guidance/ng250/chapter/recommendations');
+ case 'hiv-oi':return dose(n('Treatment of Pneumocystis pneumonia in adults with HIV. These are treatment doses, not prophylaxis.')+
+ r('Mild to moderate PJP',[[79,'2 DS tablets PO every 8 h × 21 days']],'Each DS tablet contains TMP 160 mg + SMX 800 mg.')+
+ r('Moderate to severe PJP',[[79,'TMP 15–20 mg/kg/day + SMX 75–100 mg/kg/day IV, divided every 6–8 h · 21 days total']],'Switch to oral treatment when improved. Adjust for renal function. Monitor K, kidney function and CBC.')+
+ n('Room-air PaO₂ <70 mmHg or A–a gradient ≥35 mmHg: add prednisone as early as possible, ideally within 72 h. PO 40 mg twice daily days 1–5, 40 mg daily days 6–10, then 20 mg daily days 11–21. Plan secondary prophylaxis.')+external7('NIH · HIV-associated PJP',nih7));
+ case brID:return dose(n('Confirmed uncomplicated brucellosis in a nonpregnant adult. Check for focal disease first. Avoid rifampin for B. abortus RB51.')+
+ r('First-line oral combination · at least 6 weeks',[[65,'100 mg PO every 12 h · ≥6 weeks'],[87,'600–900 mg PO every 24 h · ≥6 weeks']],'Use both together. Check interactions, hepatic function and adherence. Separate doxycycline from iron and calcium.')+
+ more(t('بديل بإشراف اختصاصي','Specialist-directed alternative'),r('WHO · uncomplicated adult disease',[[65,'100 mg PO every 12 h for 45 days'],[56,'1 g IM every 24 h for the first 15 days']],'Check renal function, hearing, vestibular toxicity and local availability. Avoid streptomycin in pregnancy.'))+
+ n('Suspected endocarditis, CNS disease, vertebral infection, relapse, pregnancy or childhood requires a separate specialist plan. Do not apply the uncomplicated course.')+external7('CDC · treatment table',brGuide7)+external7('WHO · regimens',brWHO7));
+ case 'cystitis':return dose(n('Acute uncomplicated lower UTI in a nonpregnant adult woman without fever, flank pain or systemic illness. Choose one suitable option.')+
+ r('First-line options',[[83,'100 mg PO every 12 h × 5 days','Nitrofurantoin · monohydrate/macrocrystals'],[79,'160/800 mg PO every 12 h × 3 days'],[84,'3 g PO once','Fosfomycin tromethamine']],'Check renal eligibility. TMP-SMX requires known susceptibility or local resistance ≤20%. Reserve oral fosfomycin for appropriate organisms such as susceptible E. coli. Avoid bladder-only agents in pyelonephritis.','OR'));
+ case 'pyelonephritis':return dose(r('Hospitalized · low resistance risk, no shock',[cef],'Obtain urine culture. Review risk of ESBL or Pseudomonas and exclude obstruction.')+r('Oral options · susceptible isolate, stable adult',[[73,'750 mg PO every 24 h × 5 days'],[72,'500 mg PO every 12 h × 7 days']],'Examples for eligible nonpregnant adults without complicating factors requiring longer therapy. Count effective days from first active therapy, including IV days. Review FQ safety.','OR')+external7('IDSA · complicated UTI','https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/'));
+ case 'c-difficile':return dose(r('Initial nonfulminant episode · preferred',[[62,'200 mg PO every 12 h × 10 days']])+r('Initial nonfulminant episode · alternative',[[42,'125 mg PO every 6 h × 10 days','Vancomycin · oral']])+r('Fulminant CDI · urgent escalation',[[42,'500 mg PO or via NG tube every 6 h','Vancomycin · enteral'],[80,'500 mg IV every 8 h']],'Urgent surgical and ID review. Consider additional rectal vancomycin for ileus. IV vancomycin does not replace enteral therapy.'));
+ case 'epididymitis':return dose(r('Likely gonorrhea or chlamydia',[sti,[65,'100 mg PO every 12 h × 10 days']],'Exclude testicular torsion urgently when suspected.')+r('STI plus enteric risk',[sti,[73,'500 mg PO every 24 h × 10 days']],'Use the regimen appropriate for exposure and microbiology.')+external7('CDC · epididymitis','https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm'));
+ case 'pid':return dose(r('Mild to moderate PID · outpatient',[[18,'500 mg IM once · 1 g if ≥150 kg and documented gonorrhea'],[65,'100 mg PO every 12 h × 14 days'],[80,'500 mg PO every 12 h × 14 days']],'Reassess within 72 h. Pregnancy, tubo-ovarian abscess, severe illness or inability to take oral therapy warrants inpatient assessment.')+external7('CDC · PID','https://www.cdc.gov/std/treatment-guidelines/pid.htm'));
+ case 'proctitis':return dose(r('Presumptive acute sexually acquired proctitis',[sti,[65,'100 mg PO every 12 h × 7 days']],'Extend doxycycline to 21 days for compatible LGV features with positive rectal chlamydia. Evaluate ulcers for HSV.')+external7('CDC · proctitis','https://www.cdc.gov/std/treatment-guidelines/proctitis.htm'));
+ case 'urethritis':return dose(r('Uncomplicated gonococcal urethritis or cervicitis',[sti],'Treat for chlamydia as well if it has not been excluded.')+r('Add only if chlamydia is present or not excluded · nonpregnant adult',[[65,'100 mg PO every 12 h for 7 days']],'Use a pregnancy-specific regimen when relevant.')+external7('CDC · gonorrhea','https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm'));
+ case 'genital-herpes':return dose(r('First episode · choose one oral option',[['antiviral-valacyclovir','1 g PO every 12 h for 7–10 days'],['antiviral-acyclovir','400 mg PO 3 times daily for 7–10 days'],['antiviral-famciclovir','250 mg PO 3 times daily for 7–10 days']],'Consider extension if healing is incomplete after 10 days. Severe or disseminated disease requires a different pathway.','OR')+external7('CDC · herpes','https://www.cdc.gov/std/treatment-guidelines/herpes.htm'));
+ case 'encephalitis':return dose(r('Suspected HSV encephalitis · start promptly',[['antiviral-acyclovir','10 mg/kg IV every 8 h']],'Review dosing weight, hydrate appropriately and adjust for renal function. Evaluate bacterial meningitis concurrently. In confirmed adult HSV encephalitis, a usual course is 14–21 days. An early negative PCR may require repeat testing if suspicion remains high.')+external7('Clinical Infectious Diseases · Table 12','https://doi.org/10.1093/cid/ciad306'));
+ case 'candidemia':return dose(r('Initial echinocandin · nonneutropenic adult',[['antifungal-drug-micafungin','100 mg IV every 24 h']],'Repeat blood cultures until clearance. Address the source and assess central line removal.')+r('Selected step-down · stable, cleared cultures, fluconazole-susceptible C. albicans',[['antifungal-drug-fluconazole','400 mg (6 mg/kg) PO every 24 h']],'Check renal dosing and interactions. Uncomplicated course: at least 14 days after bloodstream clearance and resolution of attributable symptoms. Deep foci need longer therapy.')+external7('IDSA · candidemia','https://www.idsociety.org/practice-guideline/candidiasis/'));
+ case 'cellulitis':return dose(r('Mild nonpurulent cellulitis · no systemic instability or MRSA risk',[[13,'500 mg PO every 6 h · 5 days if improving']],'Reassess if progression, purulence, deep infection or slow response. Check renal function.')+external7('IDSA · skin and soft tissue','https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/'));
+ case 'febrile-neutropenia':return dose(r('High-risk febrile neutropenia · empiric inpatient example',[hap],'For CrCl >60 mL/min and likely susceptibility. Start urgently. Reassess the source, resistance history, need for additional coverage and neurologic status.'));
+ case 'endocarditis':return dose(n('Native valve · the examples below require a confirmed susceptible organism. Obtain blood cultures promptly and individualize empiric therapy with the endocarditis team.')+
+ r('MSSA · directed therapy',[[12,'2 g IV every 8 h'],[4,'2 g IV every 4 h','Oxacillin']],'Choose one. Typically 4–6 weeks depending on site and complications.','OR')+
+ r('Susceptible E. faecalis · dual beta-lactam regimen',[[6,'2 g IV every 4 h'],[18,'2 g IV every 12 h']],'Typically 6 weeks. Confirm organism, susceptibility, source control and surgical indications.')+external7('ESC · endocarditis','https://doi.org/10.1093/eurheartj/ehad193'));
+ case 'syphilis':return dose(r('Primary, secondary or early latent',[[3,'2.4 million units IM once','Benzathine penicillin G']])+r('Late latent or unknown duration',[[3,'2.4 million units IM weekly × 3 doses','Benzathine penicillin G']],'Not appropriate for neurologic, ocular or otic disease. Pregnancy requires specific timing and specialist follow-up.')+external7('CDC · syphilis','https://www.cdc.gov/std/treatment-guidelines/syphilis.htm'));
+
+ default:return '';
+ }
+}
+function plan7(options,id){
+ return '<dl class="care-options ltr" lang="en">'+options.map(([k,v])=>'<div><dt>'+linkText7(k,id)+'</dt><dd>'+linkText7(v,id)+'</dd></div>').join('')+'</dl>';
+}
+function first7(id,care,review){
+ const custom=caseRx7(id);
+ const rows=review?.therapy||[];
+ const detail=rows.map(([setting,therapy,note])=>'<article class="reg7" dir="ltr"><h3>'+linkText7(setting,id)+'</h3><p>'+linkText7(therapy,id)+'</p><p>'+linkText7(note,id)+'</p></article>').join('');
+ const base='<section class="reading-block treatment-first"><h2>'+t('التدبير الأول حسب الحالة','Initial management')+'</h2>'+plan7(care.first,id)+'</section>';
+ const alt='<section class="reading-block treatment-alt"><h2>'+t('متى تتغير الخطة؟','When to change course')+'</h2>'+plan7(care.second,id)+'</section>';
+ const noDose=!dosePattern7.test(JSON.stringify([care.first,care.second,rows]))&&!custom;
+ const missing=noDose?'<p class="incomplete7">'+t('لا تتضمن هذه الخطة جرعة رقمية خاصة بالحالة. عند الحاجة لدواء، تحقّق من جرعته حسب الاستطباب والفئة العمرية ووظائف الأعضاء.','No numeric dose is specified in this plan. If medication is indicated, confirm the regimen for the indication, age and organ function.')+'</p>':'';
+ return '<div class="therapy7">'+(custom?custom+disclosure(t('تفاصيل الخطة والبدائل','Clinical details & alternatives'),base+alt+detail):base+detail+missing+alt)+
+ '<section class="follow7"><h3>'+t('المدة وإعادة التقييم','Duration & reassessment')+'</h3><p dir="ltr">'+linkText7(care.reassess,id)+'</p></section></div>';
+}
+const dosePattern7=/\d\s*(?:mg|mcg|g\b|µg|million units|units?\b|IU\b)/i;
+function brPanel7(){
+ const b=state.entryById.get('spectrum_distribution-p6-t1-r9');
+ return readerTabs([
+ ['therapy',t('العلاج','Treatment'),'<div class="therapy7">'+caseRx7(brID)+'</div>'],
+ ['diagnosis',t('التشخيص','Diagnosis'),readingBlock('Clinical clues','Fever, sweats, joint pain or fatigue after unpasteurized dairy or livestock exposure should prompt assessment. Ask about persistent back pain, neurologic symptoms and cardiac findings.')+readingBlock('Confirmation','Symptoms are nonspecific. Select serology or culture with the laboratory according to exposure. Alert the laboratory when brucellosis is suspected. Routine serology can miss B. canis and B. abortus RB51.')],
+ ['organism',t('الجرثومة','Organism'),'<h2 dir="ltr">Brucella spp.</h2>'+sourceFields(b)],
+ ['followup',t('المتابعة','Follow-up'),readingBlock('Review during treatment','Check tolerance, interactions and adherence. Reassess persistent fever or new focal symptoms. Evaluate recurrent symptoms for relapse or unrecognized focal infection.')],
+ ['sources',t('المصادر','Sources'),external7('CDC · clinical overview',brCDC7)+external7('CDC · treatment table',brGuide7)+external7('WHO · Brucellosis',brWHO7)]
+ ],params().get('tab')||'therapy');
+}
+function extraPanel7(id){
+ if(id===brID)return brPanel7();
+ const e=state.entryById.get(id);
+ const body=e.fields?.length?plan7(e.fields.filter(f=>f.value!==e.title).map(f=>[f.label,f.value]),id):clinicalSource(e);
+ return '<section class="profile-section">'+body+'<div class="source-line ltr">'+esc(sourceLabel(e.sourceId,e.page))+'</div></section>';
+}
+function mini7(doc){
+ const f=fam7.get(doc.id);
+ const name=f?t(f[1],f[0]):doc.id===brID?t('الحمى المالطية','Brucellosis'):t(state.reviews.reader.conditions[doc.id]?.[0]||doc.title,doc.title);
+ const inner=doc.extra?extraPanel7(doc.id):renderCondition(doc.id,true,doc.rule);
+ const secondary=doc.id===brID?'Brucella spp.':f?f[3][f[2].indexOf(doc.id)]:state.lang==='ar'&&name!==doc.title?doc.title:'';
+ return '<article class="case7"><header><div><h2 dir="auto"><a href="#/condition/'+doc.id+'">'+esc(name)+'</a></h2><div dir="auto">'+esc(secondary)+'</div></div>'+bookmark('condition',doc.id)+'</header>'+familyNav7(doc.id,params().get('tab')||'therapy')+inner+'</article>';
+}
+function auditRows7(){
+ return state.documents.filter(d=>d.type==='condition').map(d=>{
+  const p=state.reviews.conditionPlans[d.id],r=state.reviews.conditions[d.id],e=state.entryById.get(d.id);
+  const custom=caseRx7(d.id);
+  const hasDose=Boolean(custom)||dosePattern7.test(JSON.stringify(p?[p.first,p.second,r?.therapy]:e?.fields||[]));
+  return {d,custom:!!custom,hasDose,plan:!!p,detail:!!r?.therapy?.length,score:!!state.reviews.diagnostics.cases[d.id]?.rules.length};
+ });
+}
+function audit7(){
+ const rows=auditRows7();
+ const sections=[
+  [t('جرعات مهيكلة مرتبطة ببطاقات الدواء','Structured, linked dosing examples'),r=>r.custom],
+  [t('جرعة مذكورة في نص الخطة أو الجدول فقط','Numeric dose in plan or table only'),r=>!r.custom&&r.hasDose],
+  [t('لا جرعة رقمية في الخطة أو الحقول المهيكلة','No numeric dose in plan or structured fields'),r=>!r.hasDose],
+  [t('مواضيع إضافية خارج قالب الحالات الأصلي','Supplemental topics outside the original template'),r=>!r.plan]
+ ];
+ shell(pageHeader(t('تغطية المحتوى','Content coverage'),'',
+ t('فحص آلي لكل سياق على حدة. لا يشمل الجرعات المدفونة في النصوص الأصلية. بعض الحالات لا تحتاج إلى مضاد. وجود رقم لا يثبت اكتمال الجرعة أو صحتها.','Automated check of individual scenarios, excluding raw chapter text. Some conditions need no antibiotic. A numeric dose does not establish accuracy or completeness.'))+
+ sections.map(([title,fn])=>{let subset=rows.filter(fn);return disclosure(title+' · '+subset.length,'<div class="list7">'+subset.map(({d})=>'<a dir="auto" href="#/condition/'+d.id+'">'+esc(d.title)+'</a>').join('')+'</div>')}).join(''),'tools');
+}
+const topicSets7=[
+ ['flu|influenza|influenza a|influenza b|الانفلونزا|انفلونزا','Influenza A / B',/^(?:influenza |renal adjustment - influenza)/i],
+ ['covid|covid 19|sars cov 2|كورونا|كوفيد','SARS-CoV-2',/^(?:SARS-CoV-2|COVID antiviral)/i],
+ ['hbv|hepatitis b|التهاب الكبد ب','Hepatitis B virus (HBV)',/^Hepatitis B /],
+ ['hcv|hepatitis c|التهاب الكبد سي','Hepatitis C virus (HCV)',/^Hepatitis C /],
+ ['MRSA','Staphylococcus aureus - MRSA'],['MSSA','Staphylococcus aureus - MSSA'],
+ ['TB|tuberculosis|pulmonary tb|سل|السل|التدرن','Mycobacterium tuberculosis complex'],
+ ['pseudomonas','Pseudomonas aeruginosa'],['acinetobacter','Acinetobacter baumannii complex'],['candida','Candida spp.']
+];
+const topicsByName7=new Map(),related7=new Map();
+function setupTopics7(){
+ const pool=state.documents.filter(d=>d.type==='topic');
+ for(const [aliases,title,re] of topicSets7){
+  const doc=pool.find(d=>d.title===title);
+  if(!doc)continue;
+  for(const word of aliases.split('|'))topicsByName7.set(norm7(word),doc);
+  if(re)related7.set(doc.id,pool.filter(d=>d.id!==doc.id&&re.test(d.title)).flatMap(d=>state.libraryById.get(d.id).rows));
+ }
+}
+function relatedTopic7(id){
+ const rows=related7.get(id);
+ return rows?.length?'<section class="profile-section"><h2>'+t('العلاج والمواضيع المرتبطة','Treatment & related chapters')+'</h2>'+sourceRows(rows)+'</section>':'';
 }
 
 init();
