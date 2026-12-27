@@ -1,2 +1,20 @@
-Clinical ID Atlas v5.0.0
-Deploy this folder to the root of an HTTPS static website. Open index.html; install via browser menu. The first successful online visit caches the application. Update center checks updates/latest.json; publish a reviewed JSON package matching the in-app template, then change manifest to {"revision":1,"package":"./updates/reviewed-1.json"}. Updates require confirmation. Local data stays on the same origin; export backup before migrating origins or browser profiles. No live medical content publisher is connected. Original 108 antibacterial records, 88 conditions, 3007 reference entries preserved. New notes are educational summaries, not a complete clinical validation.
+Clinical ID Atlas v8.0 RC1 — public release candidate
+====================================================
+Installable static PWA bundle. Serve index.html, manifest.webmanifest,
+icons and service-worker.js from the same HTTPS directory. No external data
+fetch is needed for the embedded clinical content; external guideline links
+require internet access. Published via GitHub Pages when deployment completes.
+
+Clinical content: 97 core condition pathways + Brucellosis, 108 antibiotic
+profiles, 17 reorganized organism cards, 8 resistance cards, 42 specimen
+pathways, 150 reviewed clinical drug/site relationships. This is a clinical
+reference, not a validated prescribing system. Check patient factors,
+institutional antibiogram, labeling, pediatric/renal dosing, and local policy.
+Selected specialist regimens remain intentionally incomplete.
+
+Validation: JavaScript VM smoke tests for all 97 core conditions and 108
+antibiotics, search, organism, tissue, resistance and specimen cards passed.
+Service worker install/cache/reload behavior was simulated with network
+disabled, with zero network calls during the offline test. No actual browser
+or physical phone offline test was possible because Chromium was not available.
+A real device test on GitHub Pages is required before declaring offline ready.

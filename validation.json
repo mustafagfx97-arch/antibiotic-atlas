@@ -1,0 +1,126 @@
+{
+  "docs": 730,
+  "conditions": 97,
+  "preview": 98,
+  "search": {
+    "pneumonia": [
+      "adult-cap"
+    ],
+    "Bruc": [
+      "drug_handbook-p32-t1-r7"
+    ],
+    "UTI": [
+      "cystitis"
+    ],
+    "sepsis": [
+      "sepsis"
+    ],
+    "bronchiectasis": [
+      "bronchiectasis-exacerbation"
+    ],
+    "empyema": [
+      "adult-pleural-infection"
+    ],
+    "otitis media": [
+      "otitis-media"
+    ],
+    "meningitis": [
+      "bacterial-meningitis"
+    ],
+    "endocarditis": [
+      "endocarditis"
+    ],
+    "cellulitis": [
+      "cellulitis"
+    ],
+    "diabetic foot": [
+      "diabetic-foot"
+    ],
+    "osteomyelitis": [
+      "osteomyelitis"
+    ],
+    "brain abscess": [
+      "brain-abscess"
+    ],
+    "septic arthritis": [
+      "septic-arthritis"
+    ],
+    "typhoid": [
+      "enteric-fever"
+    ],
+    "cholera": [
+      "cholera"
+    ],
+    "pancreatitis infection": [
+      "infected-pancreatic-necrosis"
+    ],
+    "C diff": [
+      "c-difficile"
+    ],
+    "H pylori": [
+      "h-pylori"
+    ],
+    "Brucella": [
+      "drug_handbook-p32-t1-r7"
+    ],
+    "PD peritonitis": [
+      "pd-peritonitis"
+    ],
+    "candidemia": [
+      "candidemia"
+    ],
+    "prostatitis": [
+      "prostatitis"
+    ],
+    "BV": [
+      "bacterial-vaginosis"
+    ],
+    "trichomoniasis": [
+      "trichomoniasis"
+    ],
+    "vulvovaginal candidiasis": [
+      "vulvovaginal-candidiasis"
+    ],
+    "mycoplasma genitalium": [
+      "mycoplasma-genitalium"
+    ],
+    "PID": [
+      "pid"
+    ],
+    "febrile neutropenia": [
+      "febrile-neutropenia"
+    ],
+    "pediatric UTI": [
+      "pediatric-uti"
+    ],
+    "NEC": [
+      "nec"
+    ],
+    "mastoiditis": [
+      "mastoiditis"
+    ],
+    "dental abscess": [
+      "dental-abscess"
+    ],
+    "pressure wound": [
+      "pressure-wound"
+    ],
+    "malignant otitis": [
+      "malignant-otitis"
+    ]
+  },
+  "organisms": 17,
+  "organismRows": 44,
+  "organismDrugs": 124,
+  "tissueReviewedDrugs": 50,
+  "tissuePairs": 150,
+  "tissueNewPairs": 56,
+  "tissueReworkedPairs": 94,
+  "resistanceCards": 8,
+  "resistancePaths": 23,
+  "resistanceLinks": 77,
+  "cultureCards": 42,
+  "cultureSites": 11,
+  "cultureLinkedConditions": 98,
+  "errors": []
+}
