@@ -3933,7 +3933,7 @@ function shortcutLinks(){
 
 const fungalGroups17 = [["Skin, hair & nails", "الجلد والشعر والأظافر", ["tinea-skin", "tinea-capitis", "onychomycosis", "pityriasis-versicolor", "cutaneous-candidiasis"]], ["Mucosa & local organ infection", "الأغشية المخاطية والعدوى الموضعية", ["oral-esophageal-candidiasis", "vulvovaginal-candidiasis", "otomycosis", "fungal-keratitis", "fungal-uti"]], ["Deep, invasive & life-threatening", "العدوى العميقة والغازية والخطيرة", ["candidemia", "aspergillosis", "mucormycosis", "cryptococcosis", "pneumocystis-pneumonia", "histoplasmosis", "sporotrichosis"]]];
 const fungalIds17 = new Set(fungalGroups17.flatMap(g=>g[2]));
-function fungalBack17(id){return fungalIds17.has(id)?'<div class="inline-links">'+linkButton('fungal',t('كل الالتهابات الفطرية','All fungal infections'),'ghost','arrow')+'</div>':'';}
+function fungalBack17(id){const all=fungalIds17.has(id),prev=['candidemia','aspergillosis','cryptococcosis','pneumocystis-pneumonia','pd-peritonitis','febrile-neutropenia','hiv-oi','hiv'].includes(id);return all||prev?'<div class="inline-links">'+(all?linkButton('fungal',t('كل الالتهابات الفطرية','All fungal infections'),'ghost','arrow'):'')+(prev?linkButton('fungal-prevention',t('الوقاية الفطرية','Antifungal prevention'),'ghost','target'):'')+'</div>':'';}
 function fungalCompare18(){
  const F='antifungal-drug-';
  const drug=(key)=>{const id=key.startsWith('drug-')?key:F+key;const c=state.reviews.reader.contexts[id];return c?'<a class="chip-link" href="'+href(drugPath(id))+'">'+esc(c.label)+'</a>':'';};
@@ -3976,6 +3976,139 @@ function fungalCompare18(){
  disclosure(t('المصادر العلمية','Clinical references'),'<div class="inline-links">'+sources.map(([name,url])=>'<a class="chip-link" target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(name)+'</a>').join('')+'</div>')+'</section>';
 }
 
+function fungalProph19(){
+ const F='antifungal-drug-';
+ const src={
+  ec:['ECIL 2025 · Hematology','https://www.nature.com/articles/s41375-025-02586-7'],
+  ca:['ECMM / ISHAM / ASM 2025 · Candidiasis','https://www.sciencedirect.com/science/article/pii/S1473309924007497'],
+  id:['IDSA · Candidiasis','https://www.idsociety.org/practice-guideline/candidiasis/'],
+  as:['IDSA · Aspergillosis','https://www.idsociety.org/practice-guideline/aspergillosis/'],
+  tx:['IDSA 2026 · Solid organ transplant','https://www.idsociety.org/practice-guideline/2026-idsa-clinical-practice-guidelines-on-prevention-of-invasive-aspergillosis-in-adult-solid-organ-transplant-recipients/'],
+  ped:['Pediatric FN guideline 2023 · JCO','https://ascopubs.org/doi/10.1200/JCO.22.02224'],
+  pd:['ISPD 2022 · PD peritonitis','https://journals.sagepub.com/doi/10.1177/08968608221080586'],
+  pjp:['NIH 2026 · HIV PJP','https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis'],
+  cr:['NIH · Cryptococcosis','https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis'],
+  onc:['ASCO/IDSA · Antimicrobial prophylaxis','https://www.idsociety.org/practice-guideline/antimicrobial-prophylaxis-for-adult-patients-with-cancer-related-immunosuppression'],
+  sot:['AST 2026 · Pre/peritransplant infection','https://www.sciencedirect.com/science/article/pii/S1600613526028546']
+ };
+ const d=(id)=>{const key=id.startsWith('drug-')||id.startsWith('antiparasitic-')?id:F+id;const q=state.reviews.reader.contexts[key];return q?'<a class="chip-link" href="'+href(drugPath(key))+'">'+esc(q.label)+'</a>':'';};
+ const c=(id)=>{const q=state.conditionById.get(id);return q?'<a class="chip-link" href="'+href('condition/'+id+'?tab=therapy')+'">'+esc(q.title)+'</a>':'';};
+ const ref=(id)=>'<a class="chip-link" href="'+esc(src[id][1])+'" target="_blank" rel="noopener">'+esc(src[id][0])+'</a>';
+ const field=(ar,en,a,b)=>'<div><dt>'+esc(t(ar,en))+'</dt><dd>'+esc(t(a,b))+'</dd></div>';
+ const card=(title,arTitle,who,choice,end,pearl,drugs,conds,refs)=>'<article class="reg7 fungal-compare18"><h3>'+esc(t(arTitle,title))+'</h3><dl class="care-options">'+field('لمن؟','Who?',...who)+field('الاختيار والجرعة','Choice & dose',...choice)+field('متى نوقف؟','When to stop?',...end)+field('نقطة مهمة','Clinical pearl',...pearl)+'</dl><div class="inline-links">'+drugs.map(d).join('')+conds.map(c).join('')+'</div><div class="source-line">'+refs.map(ref).join(' ')+'</div></article>';
+ const group=(ar,en,rows)=>disclosure(t(ar,en),rows.join(''));
+ const strategy='<article class="reg7"><h3>'+t('أربع استراتيجيات مختلفة','Four distinct strategies')+'</h3><dl class="care-options">'+[
+ ['Prophylaxis','لا يوجد مرض مثبت؛ خطورة محددة تستدعي دواء وقائي بجرعته ومدته الخاصة.','No documented infection; defined risk warrants a preventive regimen.'],
+ ['Empiric','اشتباه سريري في مريض عالي الخطورة بدون تأكيد مخبري بعد.','High-risk clinical suspicion without microbiologic confirmation yet.'],
+ ['Pre-emptive','إشارة من CT أو فحص مناسب في مريض معرض؛ نعالج مبكراً قبل إثبات الغزو الكامل.','Compatible imaging or selected mycologic signal in an at-risk host triggers early directed treatment.'],
+ ['Definitive / targeted','تحدد الفطر والموقع والحساسية فنضيق العلاج حسبها.','Known organism/site and susceptibility guide targeted treatment.']
+ ].map(([a,b,e])=>'<div><dt>'+a+'</dt><dd>'+esc(t(b,e))+'</dd></div>').join('')+'</dl></article>';
+ return '<section class="section-block fungal-guide18"><h2>'+t('الوقاية الفطرية ومتى نبدأ العلاج','Antifungal prophylaxis & when to initiate therapy')+'</h2><p>'+t('الجرعات التالية للوقاية عند تحديد استطبابها وليست جرعات علاج العدوى المثبتة. عدّل حسب الكلى والعمر والوزن والتداخلات وبروتوكول المركز.','Regimens below are preventive when indicated, not treatment doses for established infection. Individualize for renal function, age, weight, interactions and local protocol.')+'</p>'+disclosure(t('ابدأ هنا: Prophylaxis vs empiric vs pre-emptive','Start here: prophylaxis vs empiric vs pre-emptive'),strategy)+
+ group('1. أمراض الدم والأورام وزراعة النخاع','1. Hematology, oncology & stem cell transplant',[
+ card('AML / high-risk MDS — intensive induction','AML / MDS عالي الخطورة — علاج induction',
+ ['نقص عدلات متوقع ≥7 أيام خلال induction/reinduction المكثف؛ نحتاج تغطية العفن لا الخمائر فقط.','Anticipated neutropenia ≥7 days with intensive induction/reinduction; protect against molds as well as yeasts.'],
+ ['First line: posaconazole delayed-release 300 mg PO q12h يوم 1 ثم 300 mg يومياً. البديل micafungin 50 mg IV daily إذا تعذر azole؛ isavuconazole خيار انتقائي off-label أو caspofungin وفق الفريق. Fluconazole فقط إذا خطر العفن منخفض مع مسار تشخيصي جاهز.','First line: posaconazole DR 300 mg PO q12h day 1 then 300 mg daily. Micafungin 50 mg IV daily if an azole is unsuitable; selected off-label isavuconazole or caspofungin per team. Fluconazole only with low mold incidence plus mold-directed diagnostics.'],
+ ['حتى زوال فترة خطر نقص العدلات والمناعة؛ أعد التقييم في كل دورة.','Through the period of neutropenia/immunosuppression risk; reassess each cycle.'],
+ ['راجع تداخل venetoclax وتعديل جرعته حسب نظام الأورام، وTDM والـLFT وQT. لا تتبادل أشكال posaconazole.','Check venetoclax interaction and protocol-specific dose reduction, TDM, liver tests and QT. Posaconazole formulations are not interchangeable.'],
+ ['posaconazole','micafungin','isavuconazole','caspofungin','fluconazole'],['febrile-neutropenia','aspergillosis'],['ec','ca']),
+ card('ALL / vincristine — avoid hazardous azoles','ALL / Vincristine — خطر التداخل',
+ ['ليست وقاية anti-mold روتينية لكل بالغ ALL. خطر عالٍ محدد، نقص عدلات مطول أو بروتوكولات أطفال عالية الخطورة يحتاج فريق الأورام.','Not routine mold prophylaxis for every adult with ALL. Selected high-risk disease, prolonged neutropenia and high-risk pediatric protocols merit oncology review.'],
+ ['تجنب posaconazole أو voriconazole مع vincristine بسبب سمية عصبية؛ قد يختار الفريق echinocandin أو liposomal amphotericin B في خطر عالٍ. الجرعة للأطفال بحسب BSA/الوزن والبروتوكول.','Avoid posaconazole or voriconazole with vincristine due to neurotoxicity. Echinocandin or liposomal amphotericin B may be selected for high-risk patients. Pediatric dosing is BSA/weight and protocol specific.'],
+ ['حتى انتهاء خطر العلاج أو تعافي العدلات حسب البروتوكول.','Until chemotherapy-associated risk resolves or neutrophils recover per protocol.'],
+ ['Fluconazole ليس خالياً من التداخل؛ لا تنتقل إليه تلقائياً. ECIL 2025 رفع تقدير خطر IFD عند أطفال ALL الأكبر من 12 سنة أو ذوي استجابة induction غير كافية.','Fluconazole still interacts; do not substitute automatically. ECIL 2025 identifies pediatric ALL age >12 years or insufficient induction response as higher risk.'],
+ ['micafungin','caspofungin','liposomal-amphotericin-b'],['febrile-neutropenia'],['ec']),
+ card('Allogeneic HSCT / GVHD','Allogeneic HSCT / GVHD',
+ ['قبل engraftment حسب خطر العفن، وبعد engraftment خصوصاً GVHD مع immunosuppression كبير.','Pre-engraftment according to mold risk; post-engraftment especially with GVHD requiring substantial immunosuppression.'],
+ ['خطر عفن منخفض: fluconazole 400 mg PO/IV daily (renal adjustment) وفق مسار تشخيص العفن. خطر عالٍ أو GVHD: posaconazole DR 300 mg q12h يوم 1 ثم daily؛ راجع البدائل مع فريق الزرع.','Low mold risk: fluconazole 400 mg PO/IV daily (renal adjustment), paired with mold diagnostic strategy. High risk or GVHD: posaconazole DR 300 mg q12h day 1 then daily; transplant team selects alternatives.'],
+ ['قبل engraftment إلى التعافي؛ GVHD إلى انخفاض كبت المناعة والخطر، حسب الفريق.','Pre-engraftment through recovery; GVHD until immunosuppression/risk resolves, per transplant team.'],
+ ['لا تعتمد مدة ثابتة في GVHD؛ راقب tacrolimus/cyclosporine وTDM.','No fixed stopping date in GVHD; monitor calcineurin inhibitor levels and azole exposure.'],
+ ['fluconazole','posaconazole','voriconazole','micafungin'],['aspergillosis'],['ec']),
+ card('Other hematology / CAR-T','بقية أمراض الدم / CAR-T',
+ ['لا وقاية فطرية جهازية روتينية لمعظم lymphoma، CLL، myeloma، auto-HSCT، أو MPN في غياب عوامل خطر إضافية. CAR-T خطر متغير.','No routine systemic antifungal prophylaxis for most lymphoma, CLL, myeloma, auto-HSCT or MPN without additional risk. CAR-T risk varies.'],
+ ['CAR-T عالي الخطورة (مثل نقص عدلات مطول أو كبت مناعي شديد): فكر في mold-active prophylaxis؛ منخفض الخطورة قد يستفيد من anti-yeast حسب بروتوكول المركز.','High-risk CAR-T (e.g., prolonged neutropenia or major immunosuppression): consider mold-active prophylaxis; lower-risk may receive anti-yeast protection per center.'],
+ ['راجع إعادة تكوين المناعة، العدلات والستيرويد بدلاً من مدة موحدة.','Reassess immune recovery, neutrophils and steroid exposure rather than fixed duration.'],
+ ['PJP prophylaxis موضوع منفصل؛ عدم الحاجة لـazole لا يعني عدم الحاجة لـTMP-SMX.','PJP prevention is separate; no azole indication does not mean no TMP-SMX indication.'],
+ ['posaconazole','fluconazole','drug-079'],['pneumocystis-pneumonia'],['ec','onc'])
+ ])+
+ group('2. العناية المركزة، NICU والغسيل البريتوني','2. ICU, NICU & peritoneal dialysis',[
+ card('ICU / postoperative Candida prevention','ICU / الوقاية من Candida بعد الجراحة',
+ ['اختيار انتقائي: جراحة بطن حديثة مع انثقابات متكررة أو تسرب anastomosis (ECMM 2025)؛ IDSA يسمح لبعض عاليي الخطر في ICU مع معدل invasive candidiasis >5%.','Targeted: recent abdominal surgery with recurrent GI perforation or anastomotic leakage (ECMM 2025). IDSA allows selected high-risk adults in ICUs with invasive candidiasis rates >5%.'],
+ ['Fluconazole IV/PO 12 mg/kg loading ثم 6 mg/kg daily (عادة 800 mg ثم 400 mg للبالغ). بديل echinocandin إذا تعرض azole سابق أو مقاومة محلية مرتفعة.','Fluconazole IV/PO 12 mg/kg loading then 6 mg/kg daily (commonly 800 then 400 mg adult). Consider echinocandin with prior azole exposure or high local azole resistance.'],
+ ['حتى زوال الخطر وفق بروتوكول ICU/جراحة؛ لا توجد مدة ثابتة لجميع المرضى.','Through the defined high-risk period per ICU/surgical protocol; no universal duration.'],
+ ['TPN أو line أو حرارة وحدها لا تبرر prophylaxis؛ إذا علامات عدوى/صدمة فهذا مسار empiric treatment وsource control لا prophylaxis.','TPN, line or fever alone does not justify prophylaxis. Clinical infection or shock calls for empiric treatment evaluation and source control, not prophylaxis.'],
+ ['fluconazole','micafungin','caspofungin'],['candidemia'],['ca','id']),
+ card('NICU — ELBW neonates','NICU — الخدج أقل من 1000 g',
+ ['في وحدات ذات معدل invasive candidiasis >10%: neonates birth weight <1000 g. يعتمد القرار على وبائيات الوحدة وسياسة NICU.','High-incidence NICU (>10% invasive candidiasis): neonates with birth weight <1000 g. Use unit epidemiology and NICU protocol.'],
+ ['Fluconazole 3–6 mg/kg IV/PO مرتين أسبوعياً لمدة 6 أسابيع. إذا تعذر بسبب توفر أو مقاومة: nystatin 100,000 units PO TID لمدة 6 أسابيع في وزن الولادة <1500 g (بديل أضعف الدليل) إذا الطريق المعوي مناسب.','Fluconazole 3–6 mg/kg IV/PO twice weekly for 6 weeks. If unavailable/resistance precludes it, nystatin 100,000 units PO TID for 6 weeks in birth weight <1500 g (weaker evidence) if enteral route appropriate.'],
+ ['6 أسابيع حسب البروتوكول وإعادة تقييم الوظائف والأهلية؛ ليس لجميع مواليد NICU.','6 weeks per protocol with ongoing eligibility and organ function review; not for all NICU admissions.'],
+ ['الوقاية لا تعالج candidemia؛ عند الاشتباه بعدوى غازية يلزم مسار neonatal invasive candidiasis، وليس نفس الجرعة أو الفاصل.','Prophylaxis does not treat candidemia; suspected invasive infection requires neonatal invasive candidiasis pathway, not the preventive dose/interval.'],
+ ['fluconazole','nystatin'],['candidemia'],['id']),
+ card('Peritoneal dialysis — antibiotic-associated fungal peritonitis','PD — الوقاية من fungal peritonitis',
+ ['مريض PD يتلقى كورس antibiotic لأي استطباب، بما فيه UTI أو peritonitis بكتيري، حسب ISPD 2022 (1B).','PD patient receiving an antibiotic course for any indication, including UTI or bacterial peritonitis (ISPD 2022, 1B).'],
+ ['Nystatin 500,000 units PO QID أو fluconazole 200 mg PO q48h (regimens studied; PD service confirms patient-specific choice).','Nystatin 500,000 units PO QID or fluconazole 200 mg PO q48h (studied regimens; PD service confirms patient-specific choice).'],
+ ['طوال فترة المضاد البكتيري؛ لا تمدد روتينياً دون سبب.','During the antibiotic course; do not routinely extend without indication.'],
+ ['هذا للـPD لا hemodialysis. Nystatin قليل الامتصاص؛ fluconazole قد يسبب QT/DDIs ومقاومة. إذا ظهر فطر في effluent فهذه عدوى وليست وقاية: تقييم عاجل لإزالة القثطار والعلاج الجهازي.','PD-specific, not hemodialysis. Nystatin is minimally absorbed; fluconazole adds QT/DDI and resistance risk. Fungi in effluent signify a treatment pathway: urgent catheter-removal assessment and systemic therapy.'],
+ ['nystatin','fluconazole'],['pd-peritonitis'],['pd'])
+ ])+
+ group('3. زراعة الأعضاء — تحديث IDSA 2026','3. Solid organ transplant — IDSA 2026',[
+ card('Liver transplant — targeted anti-Aspergillus','زراعة الكبد — وقاية انتقائية من Aspergillus',
+ ['لا وقاية universal ضد Aspergillus روتينياً. عوامل خطورة في IDSA 2026: dialysis حول الزرع، إعادة زرع، أو fulminant hepatic failure.','No routine universal anti-Aspergillus prophylaxis. IDSA 2026 identifies peri-transplant renal replacement therapy, retransplantation and fulminant hepatic failure as risk factors.'],
+ ['عند وجود استطباب: echinocandin أو newer mold-active triazole (voriconazole/posaconazole/isavuconazole) بدلاً من amphotericin أو itraconazole وفق الفريق. لا توجد جرعة موحدة لكل transplant; ارجع لبروتوكول المركز.','When indicated: echinocandin or newer mold-active triazole (voriconazole/posaconazole/isavuconazole) favored over amphotericin formulations or itraconazole. No universal transplant dose; use center protocol.'],
+ ['مدة حسب مرحلة وعوامل خطورة ما بعد الزرع، وقرارات الفريق.','Duration depends on post-transplant risk and team protocol.'],
+ ['التوصية conditional بيقين منخفض جداً؛ راقب CNI levels عند بدء وإيقاف azole. الوقاية من Candida قرار مستقل.','Conditional recommendation with very low certainty. Monitor calcineurin inhibitor levels when starting/stopping azole. Candida prevention is a separate decision.'],
+ ['micafungin','voriconazole','posaconazole','isavuconazole'],['aspergillosis','candidemia'],['tx']),
+ card('Lung / heart / kidney / pancreas','زراعة الرئة والقلب والكلى والبنكرياس',
+ ['Lung transplant: IDSA 2026 لم يرجح universal أو targeted أو pre-emptive لقصور الأدلة؛ القرار محلي. القلب والكلى والبنكرياس: لا تدعم الأدلة universal anti-Aspergillus روتينياً.','Lung: IDSA 2026 makes no recommendation favoring universal, targeted or preemptive strategy due to evidence gaps. Heart, kidney and pancreas: evidence does not support routine universal anti-Aspergillus prophylaxis.'],
+ ['إذا استدعت الخطورة وقاية ضد العفن يختار الفريق الدواء/الشكل والجرعة حسب التداخلات والتحمل والوبائيات.','If mold prevention is selected, the transplant team individualizes agent/formulation/dose by interactions, tolerability and epidemiology.'],
+ ['حسب بروتوكول الزرع، وليس كل المرضى بالمدة نفسها.','Per transplant protocol, not one duration for all recipients.'],
+ ['PJP prevention منفصل ويشيع بعد solid organ transplantation؛ لا تستبدل TMP-SMX بـazole.','PJP prophylaxis is separate and commonly indicated after solid organ transplant; an azole does not replace TMP-SMX.'],
+ ['voriconazole','posaconazole','isavuconazole','drug-079'],['aspergillosis','pneumocystis-pneumonia'],['tx','sot'])
+ ])+
+ group('4. PJP وHIV — الوقاية الخاصة','4. PJP & HIV — specific prophylaxis',[
+ card('PJP — HIV primary prophylaxis','HIV — الوقاية الأولية من PJP',
+ ['بدون ART أو عند بدئه: CD4 <200. إذا على ART: CD4 <100 بغض النظر عن viral load أو 100–200 مع HIV RNA detectable باستمرار.','Not on or starting ART: CD4 <200. On ART: CD4 <100 regardless of viral load or 100–200 with persistently detectable HIV RNA.'],
+ ['TMP-SMX DS (160/800 mg) PO daily أو SS (80/400 mg) daily؛ بديل DS ثلاث مرات أسبوعياً أو atovaquone 1500 mg daily مع الطعام. Dapsone بعد G6PD، أو inhaled pentamidine حسب Toxo serology.','TMP-SMX DS (160/800 mg) PO daily or SS (80/400 mg) daily; alternative DS three times weekly or atovaquone 1500 mg daily with food. Dapsone after G6PD testing or inhaled pentamidine depending on Toxo serology.'],
+ ['CD4 ≥200 لمدة ≥3 أشهر مع ART؛ يمكن التفكير في 100–200 إذا HIV RNA undetectable لمدة 3–6 أشهر. أعد الوقاية حسب thresholds أعلاه.','CD4 ≥200 for ≥3 months on ART; consider stopping at 100–200 if HIV RNA suppressed 3–6 months. Restart by above thresholds.'],
+ ['TMP-SMX راقب K، Cr، CBC والكلية؛ DS daily يحمي من Toxoplasma أيضاً. Dapsone وحده أو inhaled pentamidine لا يغطي Toxoplasma.','TMP-SMX: monitor K, creatinine, CBC and renal function; DS daily also protects against toxoplasmosis. Dapsone alone or aerosolized pentamidine does not cover toxoplasmosis.'],
+ ['drug-079','antiparasitic-atovaquone','antiparasitic-pentamidine'],['pneumocystis-pneumonia','hiv-oi'],['pjp']),
+ card('PJP — non-HIV immunosuppression','PJP — نقص المناعة بدون HIV',
+ ['بعض نظم الأورام/زرع الأعضاء/HSCT، أو prednisone equivalent ≥20 mg/day نحو ≥4 أسابيع مع تقييم خطر المرض والعلاج المرافق (ASCO/IDSA).','Selected oncology, SOT/HSCT regimens or prednisone-equivalent ≥20 mg/day for about ≥4 weeks, considering underlying disease and other immunosuppression (ASCO/IDSA).'],
+ ['TMP-SMX DS يومياً أو ثلاث مرات أسبوعياً أو SS يومياً وفق بروتوكول المريض؛ البدائل عند عدم التحمل حسب PJP card.','TMP-SMX DS daily or three times weekly, or SS daily per patient protocol; alternatives for intolerance in PJP card.'],
+ ['حتى زوال الخطر المناعي؛ بعد kidney transplant توجيه AST 2026 يشير إلى ≥6 أشهر؛ مدّد وفق الرفض أو زيادة كبت المناعة وبروتوكول الزرع.','Until immunosuppression-associated risk resolves; AST 2026 supports ≥6 months after kidney transplant; extend for rejection/augmented immunosuppression or transplant protocol.'],
+ ['لا تطبق CD4 thresholds الخاصة بـHIV آلياً على non-HIV. أعد تقييم K وCr وCBC والتداخلات.','Do not apply HIV CD4 thresholds automatically in non-HIV. Reassess K, creatinine, CBC and interactions.'],
+ ['drug-079','antiparasitic-atovaquone'],['pneumocystis-pneumonia'],['onc','sot']),
+ card('Cryptococcus — screening before prophylaxis','Cryptococcus — التحري قبل الوقاية',
+ ['HIV حديث التشخيص: NIH يوصي CrAg serum عند CD4 ≤200 خصوصاً ≤50؛ الإيجابية تستدعي تقييم CNS غالباً مع LP (حسب العيار والأعراض).','Newly diagnosed HIV: NIH recommends serum CrAg at CD4 ≤200 especially ≤50; positive results generally prompt CNS evaluation including LP as indicated by titer/symptoms.'],
+ ['لا fluconazole primary prophylaxis روتينياً إذا CrAg سلبي وفق NIH الأمريكي؛ الإيجابية تحتاج pre-emptive regimen أو induction إذا CNS، لا جرعة وقائية عشوائية.','No routine primary fluconazole with negative CrAg per US NIH. Positive antigen requires a preemptive or CNS induction pathway, not an arbitrary prophylactic dose.'],
+ ['العلاج/secondary suppression حسب المرحلة وتعافي المناعة؛ ارجع إلى بطاقة Cryptococcus.','Treatment/secondary suppression according to disease stage and immune recovery; see Cryptococcus card.'],
+ ['تختلف سياسة التحري والوقاية بحسب انتشار المرض وإمكانية CrAg؛ لا تفوّت meningitis.','Screening and prevention policies vary with endemicity and test access; do not miss meningitis.'],
+ ['fluconazole','flucytosine','liposomal-amphotericin-b'],['cryptococcosis','hiv-oi'],['cr'])
+ ])+
+ group('5. الحرارة المستمرة أو breakthrough — متى أغيّر المسار؟','5. Persistent fever or breakthrough — when to change strategy',[
+ card('Adult high-risk febrile neutropenia','Febrile neutropenia — البالغ عالي الخطورة',
+ ['حرارة غير مفسرة تستمر رغم broad-spectrum antibacterial نحو 4–7 أيام مع neutropenia مطول؛ لا تنتظر هذا الحد إذا صدمة أو دلائل عدوى فطرية واضحة.','Unexplained fever persisting about 4–7 days despite broad-spectrum antibacterial therapy with prolonged neutropenia. Do not wait for threshold with shock or clear fungal suspicion.'],
+ ['أعد تقييم المصدر والزرع وCT chest، واختر empiric mold coverage مثل L-AmB أو caspofungin حسب السابق والموقع؛ pre-emptive strategy بديل لدى مستقرين مختارين مع وصول سريع للتشخيص.','Reassess source, cultures, chest CT; empiric mold-active choice such as L-AmB or caspofungin guided by prior exposure/site. Preemptive diagnostics are an alternative in selected stable patients with rapid access.'],
+ ['إذا ثبت المرض انتقل إلى targeted treatment ومدته الخاصة؛ إذا الاستقصاء سلبي والمريض يتحسن أعد تقييم ضرورة الاستمرار مع الفريق.','If infection established, switch to targeted duration. If workup negative and improving, reassess continuation with team.'],
+ ['سوء الاستجابة أثناء mold-active azole: افحص level/absorption/DDI/species، فكر بتغيير class بدلاً من تبديل azole عشوائياً.','Breakthrough on mold-active azole: check levels, absorption, interactions, species; consider class switch rather than indiscriminate azole substitution.'],
+ ['liposomal-amphotericin-b','caspofungin','voriconazole'],['febrile-neutropenia','aspergillosis','mucormycosis'],['as','ca']),
+ card('Pediatric FN — 96 hours','Febrile neutropenia — الأطفال بعد 96 ساعة',
+ ['أطفال oncology/HCT عاليي خطر IFD مع FN ≥96 ساعة رغم antibacterials. الخطر المنخفض قد لا يحتاج empiric antifungal.','Pediatric oncology/HCT patients at high IFD risk with FN ≥96 h despite antibacterials. Low-risk patients may avoid empiric antifungal therapy.'],
+ ['CT lungs؛ فكر في abdominal imaging. Empiric caspofungin أو L-AmB وفق الوزن/BSA والبروتوكول؛ selected stable non-HCT high-risk not on antimold prophylaxis may use pre-emptive strategy.','CT lungs; consider abdominal imaging. Empiric caspofungin or L-AmB dosed by weight/BSA per protocol. Selected stable non-HCT high-risk patients not on antimold prophylaxis may use preemptive strategy.'],
+ ['اختيار مدة empiric بحسب نتائج الاستقصاء، زوال الحرارة وتعافي المناعة؛ إن ثبت المرض اتبع بطاقته.','Empiric duration guided by workup, fever resolution and immune recovery; confirmed disease follows its card.'],
+ ['قاعدة مهمة JCO 2023: لا تستخدم BDG أو blood fungal PCR روتينياً لتوجيه prolonged pediatric FN؛ consider not using serum GM. لا تسقط منهج البالغين على الطفل.','JCO 2023: do not use BDG or blood fungal PCR routinely to guide prolonged pediatric FN; consider not using serum GM. Avoid extrapolating adult algorithms.'],
+ ['caspofungin','liposomal-amphotericin-b'],['febrile-neutropenia','aspergillosis'],['ped']),
+ card('Non-neutropenic ICU — fever alone','ICU بدون neutropenia — الحرارة وحدها',
+ ['اشتباه Candida invasive يعتمد على sepsis/shock ونوع الجراحة والمصدر والوبائيات؛ persistent fever alone غير كاف.','Suspected invasive Candida depends on sepsis/shock, surgery, source and epidemiology; persistent fever alone is insufficient.'],
+ ['إذا septic shock مع خطر Candida مرتفع، قيّم وابدأ empiric echinocandin سريعاً مع cultures وsource control؛ إن كان مستقراً وخطره منخفضاً ابحث عن أسباب أخرى.','Septic shock with high Candida risk warrants prompt empiric echinocandin evaluation, cultures and source control. Stable low-risk patients need evaluation for other causes.'],
+ ['إذا لا استجابة بعد 4–5 أيام ولا دليل لاحق للعدوى أو اختبار موثوق سلبي عالي NPV، فكر بإيقاف empiric antifungal (IDSA) حسب الفريق.','If no response after 4–5 days and no subsequent evidence of invasive candidiasis or reliable high-NPV negative test, consider stopping empiric antifungal (IDSA) with team.'],
+ ['لا تعالج Candida في sputum أو urine بدون استطباب؛ source control أهم من إضافة مضاد ثان عشوائياً.','Do not treat Candida in sputum/urine without indication; source control matters more than indiscriminate combination.'],
+ ['micafungin','caspofungin','anidulafungin'],['candidemia','fungal-uti'],['id','ca'])
+ ])+'</section>';
+}
+
+function renderFungalPrevention19(){
+ shell(pageHeader(t('الوقاية من العدوى الفطرية','Fungal prevention'),'',t('اختيار الوقاية بحسب المريض ودرجة الخطر؛ ثم تحديد العلاج المبكر عند الاشتباه.','Risk-based prophylaxis and early treatment when infection is suspected.'),'',crumbs('fungal',t('الالتهابات الفطرية','Fungal infections')))+linkButton('fungal',t('رجوع إلى قسم الفطريات','Back to fungal infections'),'ghost','arrow')+fungalProph19(),'conditions');
+}
 function renderFungal17(){
  const card=(id)=>{const c=state.conditionById.get(id);if(!c)return '';const title=t(state.reviews.reader.conditions[id]?.[0]||c.title,c.title);
  return '<article class="reg7 fungal-card17"><h3><a href="'+href('condition/'+id+'?tab=overview')+'">'+esc(title)+'</a></h3><div class="inline-links">'+linkButton('condition/'+id+'?tab=diagnosis',t('التشخيص','Diagnosis'),'ghost','search')+linkButton('condition/'+id+'?tab=therapy',t('العلاج والجرعات','Treatment & doses'),'ghost','drug')+'</div></article>';};
@@ -3992,6 +4125,7 @@ function renderFungal17(){
  ['Aspergillus / Mucorales',t('Voriconazole للـAspergillus الغازي؛ liposomal amphotericin B للـMucorales مع الجراحة؛ voriconazole لا يغطي Mucorales.','Voriconazole for invasive Aspergillus; liposomal amphotericin B and surgery for Mucorales; voriconazole does not cover Mucorales.')],
  ['Cryptococcus / Pneumocystis',t('Cryptococcus: amphotericin + flucytosine عند التهاب السحايا؛ PJP: TMP-SMX وليس azole.','Cryptococcal meningitis: amphotericin + flucytosine; PJP: TMP-SMX, not an azole.')]
  ].map(([a,b])=>'<article class="reg7"><h3>'+esc(a)+'</h3><p>'+esc(b)+'</p></article>').join('')+'</section>'+
+ '<section class="reading-block"><h2>'+t('الوقاية حسب نوع المريض','Prevention by patient group')+'</h2><p>'+t('الأورام، NICU، ICU، الزرع، PD وHIV — متى نبدأ ونوقف؟','Oncology, NICU, ICU, transplant, PD and HIV — when to start and stop?')+'</p>'+linkButton('fungal-prevention',t('افتح دليل الوقاية والعلاج المبكر','Open prophylaxis & early therapy guide'),'primary','target')+'</section>'+
  fungalCompare18()+
  fungalGroups17.map(([en,ar,ids])=>'<section class="section-block"><h2>'+esc(t(ar,en))+'</h2><div class="fungal-grid17">'+ids.map(card).join('')+'</div></section>').join('')+
  '<section class="section-block"><h2>'+t('دليل الأدوية حسب طريقة الاستعمال','Antifungal drug index by route')+'</h2>'+drugGroups.map(([a,ids])=>relatedCards(a,ids.map(pick).filter(Boolean))).join('')+linkButton('drug-family/antifungal',t('كل بطاقات مضادات الفطريات','All antifungal monographs'),'ghost','drug')+'</section>','conditions');
@@ -4904,7 +5038,7 @@ function shell(content,active=''){
     </header>
     <main id="main" class="main">${content}</main>
     <footer class="app-footer">
-      <span>Clinical ID Atlas <span class="foot-version">v8.16.0</span></span>
+      <span>Clinical ID Atlas <span class="foot-version">v8.17.0</span></span>
       <a href="#/sources">${t('المصادر وسجل المراجعة','Sources & review scope')}</a><a href="#/updates">${t('التحديثات','Updates')}</a>
     </footer>
     <nav class="mobile-nav" aria-label="${t('أقسام التطبيق','Main navigation')}">${nav}</nav>`;
@@ -4978,7 +5112,7 @@ function render(resetScroll=true){
   catch { notFound(); return; }
   if(resetScroll) window.scrollTo(0,0);
   const actions={
-    fungal:renderFungal17,culture:()=>renderCulture12(id),coverage:audit7,resistance:()=>renderResistance11(id),topics:renderTopics, home:renderHome, conditions:renderConditions, 'infection-group':()=>renderConditions(id),
+    fungal:renderFungal17,'fungal-prevention':renderFungalPrevention19,culture:()=>renderCulture12(id),coverage:audit7,resistance:()=>renderResistance11(id),topics:renderTopics, home:renderHome, conditions:renderConditions, 'infection-group':()=>renderConditions(id),
     condition:()=>renderCondition(id), drugs:renderDrugs, 'drug-family':()=>renderDrugs(id),
     drug:()=>renderDrug(id), search:renderSearch, atlas:renderAtlas, distribution:renderDistribution, updates:renderUpdates, 'tissue-site':()=>renderAtlas(id),
     entry:()=>renderEntry(id), topic:()=>renderLibraryTopic(id), tools:renderTools,
@@ -5033,7 +5167,7 @@ async function init(){
       document.body.appendChild(offlineStatus);
       navigator.serviceWorker.register('./service-worker.js').then(async()=>{
         await navigator.serviceWorker.ready;
-        const cache=await caches.open('cid-atlas-v8.16.0-pages');
+        const cache=await caches.open('cid-atlas-v8.17.0-pages');
         const saved=await cache.match(new URL('./index.html',location.href).href);
         if(!saved)throw Error('App cache is incomplete. Reload online.');
         offlineStatus.textContent='Offline ready — the app is saved on this device.';
