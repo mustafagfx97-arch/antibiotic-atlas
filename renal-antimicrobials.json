@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "module": "shared-renal-antimicrobials",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "updated": "2026-12-28",
   "source": "Dialysis Atlas 09 Anti-infectives v1.1 (2026-12-27)",
   "clinical_ready": false,
@@ -621,7 +621,46 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Oxford eGFR ≥5 mL/min/1.73 m²",
+          "Oxford eGFR <5 mL/min/1.73 m²",
+          "IHD (Oxford)",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Oxford adult standard IV",
+            "1 g q8–12h",
+            "1 g initial, then 500 mg at same interval",
+            "As eGFR <5; give after HD on HD days",
+            "No verified fixed regimen"
+          ],
+          [
+            "Oxford adult severe infection IV",
+            "2 g q6h",
+            "1 g initial, then 1 g q6h",
+            "As eGFR <5; give after HD on HD days",
+            "Consult ID pharmacy"
+          ]
+        ],
+        "notes": "Oxford 2026 protocol uses eGFR; US CLAFORAN label instead suggests halving dose at estimated CrCl <20 mL/min/1.73 m². Do not mix these thresholds. Use local product guidance; adjust by site, severity, organism and renal trajectory. Severe CNS infection requires separate review. Monitor CNS toxicity and CBC on prolonged courses.",
+        "refs": [
+          {
+            "label": "US prescribing information — CLAFORAN",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=434fb630-c8d6-4583-b3ee-8e4ba6552c3d"
+          },
+          {
+            "label": "Oxford University Hospitals — Cefotaxime, adult renal guidance (2026)",
+            "url": "https://ouh.quris.com/hospital-guidelines/adult-antimicrobial-guide/adult-antimicrobial-drug-monographs/cefotaxime/"
+          }
+        ],
+        "clinical_role": "Third-generation cephalosporin for selected susceptible infections; not a reliable antipseudomonal, ESBL or CRE agent.",
+        "pd_sled": "Oxford systemic PD guidance: use eGFR <5 regimen; not intraperitoneal treatment of PD peritonitis. SLED: no independently verified regimen."
+      }
     },
     "drug-041": {
       "name": "Vancomycin",
@@ -1970,7 +2009,61 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">50",
+          "41–50",
+          "31–40",
+          "21–30",
+          "11–20",
+          "≤10, no HD",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "CONTEPO IV initial dose (1 hour)",
+            "6 g",
+            "6 g once",
+            "6 g once",
+            "6 g once",
+            "6 g once",
+            "No verified regimen",
+            "4 g once (UCSF)",
+            "No distinct loading dose in UCSF table"
+          ],
+          [
+            "Maintenance IV (1 hour for label regimens)",
+            "6 g q8h",
+            "4 g q8h",
+            "3 g q8h",
+            "5 g q24h",
+            "3 g q24h",
+            "No verified regimen",
+            "4 g after each HD only (UCSF)",
+            "8 g q12h (UCSF)"
+          ]
+        ],
+        "notes": "US CONTEPO fosfomycin disodium is a product-specific IV regimen for susceptible complicated UTI including pyelonephritis. The HD and CVVHD schedules are institutional; verify formulation, sodium load, electrolytes (especially potassium), fluid balance, actual renal clearance and dialysis plan. Do not apply this table to oral fosfomycin or another IV product automatically. No routine oral stepdown for invasive infection.",
+        "refs": [
+          {
+            "label": "US prescribing information — CONTEPO",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855574f2-39f8-43bc-a3d2-79dbb578cb94"
+          },
+          {
+            "label": "UCSF IDMP — fosfomycin IV (CONTEPO) (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/fosfomycin-iv-contepo"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "For invasive MDR infections, IV fosfomycin may be considered as part of individualized salvage therapy; susceptibility, site, product availability and specialist review are essential."
+      }
     },
     "drug-035": {
       "name": "Aztreonam",
@@ -2080,7 +2173,54 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥120",
+          "60–119",
+          "30–59",
+          "15–29",
+          "<15",
+          "IHD",
+          "CRRT: ≤2 L/h effluent",
+          "CRRT: 2.1–3 L/h",
+          "CRRT: 3.1–4 L/h",
+          "CRRT: ≥4.1 L/h"
+        ],
+        "rows": [
+          [
+            "US label: IV over 3 hours",
+            "2 g q6h",
+            "2 g q8h",
+            "1.5 g q8h",
+            "1 g q8h",
+            "750 mg q12h",
+            "750 mg q12h; after HD",
+            "1.5 g q12h",
+            "2 g q12h",
+            "1.5 g q8h",
+            "2 g q8h"
+          ]
+        ],
+        "notes": "Augmented renal clearance requires shorter intervals. Label CRRT recommendations apply to CVVH, CVVHD and CVVHDF using the corresponding effluent calculation (CVVH ultrafiltrate; CVVHD dialysate; CVVHDF sum). Initial guide only; reassess residual clearance, interruptions, actual flow and organism MIC. For flows between printed bands, verify with specialist. Monitor for CNS effects and clinical failure; label warns of increased mortality in a trial of carbapenem-resistant infections.",
+        "refs": [
+          {
+            "label": "US prescribing information — FETROJA",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75c0c785-38e0-4049-a6fb-b77581f5b35c"
+          },
+          {
+            "label": "UCSF IDMP — cefiderocol (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/cefiderocol"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: preferred option for invasive NDM-producing Enterobacterales alongside aztreonam/avibactam. DTR non-urinary Pseudomonas: alternative when preferred beta-lactams not suitable, except MBL-producing isolates where specific guidance applies. CRAB: reserve for refractory/resistant situations with specialist combination strategy. Do not assume susceptibility from resistance class alone."
+      }
     },
     "drug-036": {
       "name": "Aztreonam/avibactam",
@@ -2129,7 +2269,55 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">50",
+          ">30 to ≤50",
+          ">15 to ≤30",
+          "≤15",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "US label: initial loading dose IV over 3 hours",
+            "2.67 g once",
+            "2.67 g once",
+            "1.8 g once",
+            "1.33 g once",
+            "1.33 g once; after HD",
+            "Insufficient data"
+          ],
+          [
+            "US label: maintenance IV over 3 hours",
+            "2 g q6h",
+            "1 g q6h",
+            "900 mg q8h",
+            "900 mg q12h",
+            "900 mg q12h; after HD on HD days",
+            "Insufficient data"
+          ]
+        ],
+        "notes": "Fixed aztreonam:avibactam ratio 3:1. Maintenance begins at the next dosing interval, measured from start of previous infusion. 2.67 g load = 2 g aztreonam + about 0.67 g avibactam; 2 g = 1.5 g + 0.5 g. cIAI US indication requires metronidazole; other applications depend on local authorization and ID guidance. This is not a dosing schedule for separate aztreonam plus ceftazidime/avibactam. Monitor renal function and hepatic tests.",
+        "refs": [
+          {
+            "label": "US prescribing information — EMBLAVEO",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be1a6c99-d4b3-46d7-9e99-6e5f9fab556a"
+          },
+          {
+            "label": "UCSF IDMP — aztreonam/avibactam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/aztreonam-avibactam"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: preferred alongside cefiderocol for invasive NDM-producing Enterobacterales; aztreonam resists MBL hydrolysis while avibactam inhibits many concurrent serine beta-lactamases. PBP3 changes can confer resistance. If fixed combination unavailable, ceftazidime/avibactam plus aztreonam is a reasonable alternative. For S. maltophilia, specialist combination strategy pending clinical response and AST."
+      }
     },
     "drug-040": {
       "name": "Sulbactam/durlobactam",
@@ -2182,7 +2370,58 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥130",
+          "45–129",
+          "30–44",
+          "15–29",
+          "<15",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "US label IV over 3 hours (new start)",
+            "2 g q4h",
+            "2 g q6h",
+            "2 g q8h",
+            "2 g q12h",
+            "2 g q12h for first 3 doses (0, 12, 24 h), then q24h",
+            "2 g q12h for first 3 doses, then q24h; start after HD",
+            "Insufficient data"
+          ],
+          [
+            "Already receiving therapy, renal function declines",
+            "2 g q4h",
+            "2 g q6h",
+            "2 g q8h",
+            "2 g q12h",
+            "2 g q24h",
+            "Coordinate 2 g q24h after HD; specialist if new RRT",
+            "Insufficient data"
+          ]
+        ],
+        "notes": "2 g total = sulbactam 1 g + durlobactam 1 g. Distinguish new start from reduction during treatment. Reassess clearance frequently; dose interval shortens in ARC. IDSA combination carbapenem is prescribed and adjusted separately, not included in this dose. CRRT not established in these sources.",
+        "refs": [
+          {
+            "label": "US prescribing information — XACDURO",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0167aec-a89d-4e96-afe5-2ccf3e89fe72"
+          },
+          {
+            "label": "UCSF IDMP — sulbactam/durlobactam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/sulbactam-durlobactam"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: preferred for invasive carbapenem-resistant A. baumannii complex (CRAB) in combination with imipenem or meropenem. Distinguish colonization from infection, particularly respiratory/wound isolates. MBL genes such as NDM or confirmed resistance can make this unsuitable; use AST and specialist alternatives."
+      }
     },
     "drug-033": {
       "name": "Meropenem/vaborbactam",
@@ -2227,7 +2466,46 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Label eGFR ≥50 mL/min/1.73 m²",
+          "Label eGFR 30–49 mL/min/1.73 m²",
+          "Label eGFR 15–29 mL/min/1.73 m²",
+          "Label eGFR <15 mL/min/1.73 m²",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "IV over 3 hours (label eGFR; UCSF dialysis)",
+            "4 g q8h",
+            "2 g q8h",
+            "2 g q12h",
+            "1 g q12h",
+            "1 g q12h; one dose after HD on HD days",
+            "2 g q8h (UCSF)"
+          ]
+        ],
+        "notes": "Dose is total combination (4 g = 2 g meropenem + 2 g vaborbactam). US label renal table uses MDRD eGFR, not Cockcroft-Gault CrCl. Use the label-specific metric and institution-approved estimator; do not substitute an unindexed value without review. Dynamic AKI: reassess daily; carbapenem-valproate interaction and seizure risk. CVVHD is an institutional reference, not a label schedule.",
+        "refs": [
+          {
+            "label": "US prescribing information — VABOMERE",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e237fd0f-3050-42a3-b43e-b6fb4824e93d"
+          },
+          {
+            "label": "UCSF IDMP — meropenem/vaborbactam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/meropenem-vaborbactam"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: slightly favored among preferred treatments for invasive KPC-E based on available observational data and resistance emergence. Vaborbactam does not reliably inhibit OXA-48 or MBL; do not extrapolate to these mechanisms."
+      }
     },
     "drug-034": {
       "name": "Imipenem/cilastatin/relebactam",
@@ -2276,7 +2554,48 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥90",
+          "60–89",
+          "30–59",
+          "15–29",
+          "<15, no HD",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "US label IV over 30 min",
+            "1.25 g q6h",
+            "1 g q6h",
+            "750 mg q6h",
+            "500 mg q6h",
+            "Not recommended",
+            "500 mg q6h; time from end of HD",
+            "Insufficient data"
+          ]
+        ],
+        "notes": "Total combination mass (1.25 g = 500 mg imipenem + 500 mg cilastatin + 250 mg relebactam). Label prohibits use at CrCl <15 unless HD is instituted within 48 hours after dose. Verify actual HD timing; not plain imipenem dosing. Monitor CNS toxicity, avoid valproate interaction.",
+        "refs": [
+          {
+            "label": "US prescribing information — RECARBRIO",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be32f468-738b-40df-a425-591e12f65159"
+          },
+          {
+            "label": "UCSF IDMP — imipenem/cilastatin/relebactam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/imipenem-cilastatin-relebactam"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: preferred option for susceptible KPC-producing Enterobacterales and selected DTR Pseudomonas. Relebactam inhibits class A/C beta-lactamases, not OXA-48 or MBL; confirm AST rather than treating all CRE alike."
+      }
     },
     "drug-025": {
       "name": "Ceftolozane/tazobactam",
@@ -2321,7 +2640,64 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">50",
+          "30–50",
+          "15–29",
+          "<15, not on HD",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "US label cUTI / cIAI IV, 1 hour",
+            "1.5 g q8h",
+            "750 mg q8h",
+            "375 mg q8h",
+            "Insufficient data",
+            "750 mg once, then 150 mg q8h",
+            "Insufficient data"
+          ],
+          [
+            "US label HABP/VABP IV, 1 hour",
+            "3 g q8h",
+            "1.5 g q8h",
+            "750 mg q8h",
+            "Insufficient data",
+            "2.25 g once, then 450 mg q8h",
+            "Insufficient data"
+          ],
+          [
+            "UCSF selected severe infection IV, 3 hours",
+            "3 g q8h",
+            "1.5 g q8h",
+            "750 mg q8h",
+            "Consult",
+            "2.25 g once, then 450 mg q8h",
+            "Insufficient data"
+          ]
+        ],
+        "notes": "Total combination dose: 3 g = 2 g ceftolozane + 1 g tazobactam. Give scheduled dose after IHD on HD days as soon as feasible. cIAI requires metronidazole. Monitor CrCl daily with changing function. No fixed CRRT regimen in these sources; contact ID pharmacy.",
+        "refs": [
+          {
+            "label": "US prescribing information — ZERBAXA",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70ac1d90-eff3-4f0b-9f46-5846c571b32f"
+          },
+          {
+            "label": "UCSF IDMP — ceftolozane/tazobactam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/ceftolozane-tazobactam-zerbaxa"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: one of preferred options for susceptible DTR Pseudomonas outside urinary tract; specifically favored for pneumonia. Not a reliable KPC or MBL agent. Confirm AST, especially after prior exposure; narrow therapy when possible."
+      }
     },
     "drug-069": {
       "name": "Eravacycline",
@@ -2423,7 +2799,49 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable normal renal function",
+          "Renal impairment",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Standard IV/PO institutional reference",
+            "200 mg initial, then 100 mg q12h",
+            "100 mg q12h maintenance; review initial dose and product label",
+            "100 mg q12h maintenance; review initial dose and product label",
+            "Consult ID pharmacy; verify dose and formulation"
+          ],
+          [
+            "Selected CRAB / S. maltophilia (UCSF high-dose)",
+            "200 mg q12h",
+            "Specialist only: UCSF 200 mg q12h conflicts with label maximum",
+            "Specialist only; label conflict",
+            "Specialist only; label conflict"
+          ]
+        ],
+        "notes": "MINOCIN IV US label limits total daily dose during renal impairment to 200 mg in 24 h; UCSF high-dose 400 mg/day regimen is a distinct off-label protocol. Do not automatically use 400 mg/day in CKD or dialysis; specialist risk-benefit decision. Monitor BUN, creatinine, magnesium (IV formulation), hepatic tests and vestibular effects.",
+        "refs": [
+          {
+            "label": "US prescribing information — MINOCIN IV",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e415c323-8219-464b-9e3e-72c5a796cdaa"
+          },
+          {
+            "label": "UCSF IDMP — minocycline (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/minocycline"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "High-dose minocycline is a specialist option in selected susceptible CRAB and S. maltophilia regimens. Do not rely on it alone for severe infection, particularly bloodstream infection, or for urinary infection."
+      }
     },
     "drug-039": {
       "name": "Ceftazidime/avibactam",
@@ -2468,7 +2886,58 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">50",
+          "31–50",
+          "16–30",
+          "6–15",
+          "≤5",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "US label: maintenance IV (2-hour infusion)",
+            "2.5 g q8h",
+            "1.25 g q8h",
+            "0.94 g q12h",
+            "0.94 g q24h",
+            "0.94 g q48h",
+            "Renal-band regimen; administer after HD on HD days",
+            "Not specified in label"
+          ],
+          [
+            "UCSF: selected extended infusion IV (3 hours)",
+            "2.5 g q8h",
+            "1.25 g q8h",
+            "0.94 g q12h",
+            "0.94 g q24h",
+            "0.94 g q48h",
+            "0.94 g once now, then every evening; selected less severe/minimal residual kidney function: q48h",
+            "2.5 g q8h"
+          ]
+        ],
+        "notes": "All doses are total combination mass (2.5 g = 2 g ceftazidime + 0.5 g avibactam). Coordinate after HD. Reassess CrCl at least daily during renal recovery; monitor CNS toxicity. For intra-abdominal infection add metronidazole. Do not use either HD schedule interchangeably without checking severity and local protocol.",
+        "refs": [
+          {
+            "label": "US prescribing information — AVYCAZ",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9c2803f-dc9c-4b19-b4a3-8303bc8c15fd"
+          },
+          {
+            "label": "UCSF IDMP — ceftazidime/avibactam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/ceftazidime-avibactam-avycaz"
+          },
+          {
+            "label": "IDSA 2026 AMR guidance — organism and mechanism-specific treatment",
+            "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+          }
+        ],
+        "clinical_role": "IDSA 2026: preferred for invasive KPC-E, OXA-48-like E and selected susceptible DTR Pseudomonas (not preferred over ceftolozane/tazobactam for DTR pneumonia). No reliable activity against MBL alone; paired with aztreonam is an alternative for NDM-E when fixed aztreonam/avibactam unavailable. Repeat AST if relapse; definitive choice depends on susceptibility and site."
+      }
     },
     "antifungal-drug-fluconazole": {
       "name": "Fluconazole",
