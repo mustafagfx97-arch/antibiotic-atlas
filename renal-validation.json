@@ -1,13 +1,27 @@
 {
-  "mapped": 52,
-  "reviewed": 16,
-  "pending_review": 36,
-  "source_unlinked": [
-    "Sofosbuvir/Velpatasvir",
-    "Glecaprevir/Pibrentasvir"
+  "version": "1.1.0",
+  "total": 52,
+  "source_checked": 31,
+  "pending": 21,
+  "new_reviewed": [
+    "drug-030",
+    "drug-031",
+    "drug-020",
+    "drug-047",
+    "drug-052",
+    "drug-054",
+    "drug-068",
+    "drug-074",
+    "drug-091",
+    "drug-092",
+    "drug-087",
+    "drug-083",
+    "drug-084",
+    "drug-035",
+    "drug-069"
   ],
-  "syntax": "passed",
-  "offline_service_worker_simulation": "passed",
-  "browser_test": "not run: Chromium executable missing",
-  "clinical_validation": "not a prescribing system"
+  "prior_records_preserved": true,
+  "source_draft_not_embedded": true,
+  "clinical_ready": false,
+  "prescribing_enabled": false
 }

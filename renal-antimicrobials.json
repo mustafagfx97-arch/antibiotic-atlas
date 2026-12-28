@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "module": "shared-renal-antimicrobials",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updated": "2026-12-28",
   "source": "Dialysis Atlas 09 Anti-infectives v1.1 (2026-12-27)",
   "clinical_ready": false,
@@ -120,7 +120,55 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">60",
+          "30–60",
+          "15–<30",
+          "<15",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "GNR / Nocardia IV",
+            "500 mg q6h",
+            "250 mg q6h",
+            "250 mg q8h",
+            "Consult / alternative",
+            "500 mg q12h",
+            "1 g once, then 250 mg q6h"
+          ],
+          [
+            "CRAB combination with sulbactam/durlobactam",
+            "1 g q6h",
+            "500 mg q6h",
+            "250 mg q6h",
+            "Consult / alternative",
+            "500 mg q12h",
+            "1 g once, then 500 mg q6h"
+          ],
+          [
+            "NTM specialist regimen",
+            "1 g q12h",
+            "500 mg q12h",
+            "250 mg q12h",
+            "Consult / alternative",
+            "500 mg q12h",
+            "1 g once, then 250 mg q12h"
+          ]
+        ],
+        "notes": "Doses are imipenem component. Confirm exact renal boundaries and HD timing with pharmacy; seizure risk, avoid valproate interaction. Not a meningitis regimen.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Imipenem/cilastatin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/imipenem-cilastatin"
+          }
+        ]
+      }
     },
     "drug-031": {
       "name": "Ertapenem",
@@ -157,7 +205,37 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Label CrCl >30 mL/min/1.73 m²",
+          "Label CrCl ≤30 mL/min/1.73 m²",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected adult IV indication",
+            "1 g q24h",
+            "500 mg q24h",
+            "500 mg q24h; coordinate after HD",
+            "1 g q24h"
+          ]
+        ],
+        "notes": "US label: if daily dose is given within 6 h before HD, give 150 mg supplemental dose after HD; if at least 6 h beforehand, no supplement. CVVHD is institutional, not label. Consider alternative in critical illness/hypoalbuminemia; monitor neurotoxicity. No Pseudomonas coverage.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Ertapenem (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/ertapenem"
+          },
+          {
+            "label": "US labeling — ertapenem",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=657855f2-7c92-4aa8-9c3d-51d08e56a09a"
+          }
+        ]
+      }
     },
     "drug-010": {
       "name": "Piperacillin/tazobactam",
@@ -412,7 +490,37 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">50",
+          "31–50",
+          "15–30",
+          "<15",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Standard IV",
+            "2 g q8h",
+            "2 g q12h",
+            "2 g q24h",
+            "1 g q24h",
+            "1 g now and after HD",
+            "2 g q12h"
+          ]
+        ],
+        "notes": "Short infusion reference. For CNS infection, resistant isolates or extended infusion, use specialist regimen; monitor neurotoxicity.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Ceftazidime (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/ceftazidime"
+          }
+        ]
+      }
     },
     "drug-012": {
       "name": "Cefazolin",
@@ -684,7 +792,52 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥30",
+          "<30",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "US label: cSSSI IV",
+            "4 mg/kg q24h",
+            "4 mg/kg q48h",
+            "4 mg/kg q48h; after HD on HD day",
+            "See specialist protocol"
+          ],
+          [
+            "US label: S. aureus bloodstream infection IV",
+            "6 mg/kg q24h",
+            "6 mg/kg q48h",
+            "6 mg/kg q48h; after HD on HD day",
+            "See specialist protocol"
+          ],
+          [
+            "UCSF selected severe infection (specialist)",
+            "8–10 mg/kg q24h",
+            "8–10 mg/kg q48h",
+            "8–10 mg/kg now and after HD",
+            "6–8 mg/kg q24h"
+          ]
+        ],
+        "notes": "High-dose institutional regimen is off-label and indication-specific. CVVHD flow >2.5 L/h may require adjustment. Measure CK at baseline and at least weekly; more often in renal impairment. Not for pneumonia.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Daptomycin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/daptomycin"
+          },
+          {
+            "label": "US labeling — daptomycin",
+            "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1569dbe-7876-481e-bc1c-9c9dd85c4973"
+          }
+        ],
+        "pd_sled": "Label systemic dosing in CAPD: cSSSI 4 mg/kg q48h; S. aureus bloodstream infection 6 mg/kg q48h. Not intraperitoneal PD-peritonitis dosing. SLED: no fixed verified regimen."
+      }
     },
     "drug-052": {
       "name": "Gentamicin",
@@ -721,7 +874,37 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥60",
+          "40–59",
+          "21–39",
+          "≤20",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected non-CF extended interval IV",
+            "7 mg/kg q24h",
+            "7 mg/kg q36h",
+            "7 mg/kg q48h",
+            "Conventional individualized dosing + TDM",
+            "Individualized dosing + TDM",
+            "Individualized dosing + TDM"
+          ]
+        ],
+        "notes": "Use Hartford nomogram with appropriate level timing and dosing weight; reassess before re-dosing. Exclusions include unstable renal function, pregnancy, CF, ascites, major burns, spinal cord injury and prolonged half-life. Synergy is a separate regimen. Monitor renal function, ototoxicity and levels; no automatic dialysis dose.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Gentamicin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/gentamicin"
+          }
+        ]
+      }
     },
     "drug-054": {
       "name": "Amikacin",
@@ -749,7 +932,37 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥60",
+          "40–59",
+          "21–39",
+          "≤20",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected non-CF extended interval IV",
+            "15 mg/kg q24h",
+            "15 mg/kg q36h",
+            "15 mg/kg q48h",
+            "Conventional individualized dosing + TDM",
+            "Individualized dosing + TDM",
+            "Individualized dosing + TDM"
+          ]
+        ],
+        "notes": "Use Barnes-Jewish nomogram with appropriate level timing and dosing weight; reassess before re-dosing. Exclusions include unstable renal function, pregnancy, CF, ascites, major burns, spinal cord injury and prolonged half-life. Synergy is a separate regimen. Monitor renal function, ototoxicity and levels; no automatic dialysis dose.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Amikacin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/amikacin"
+          }
+        ]
+      }
     },
     "drug-068": {
       "name": "Tigecycline",
@@ -786,7 +999,31 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable renal function (all bands)",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Standard IV",
+            "100 mg loading, then 50 mg q12h",
+            "Same",
+            "Same"
+          ]
+        ],
+        "notes": "Severe hepatic impairment: 100 mg loading, then 25 mg q12h. Not routine for bacteremia or UTI; higher-dose regimens are specialist/MDR-specific. Mortality warning.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Tigecycline (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/tigecycline"
+          }
+        ]
+      }
     },
     "drug-072": {
       "name": "Ciprofloxacin",
@@ -969,7 +1206,36 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable renal function (all bands)",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected IV/PO indication",
+            "400 mg q24h",
+            "400 mg q24h",
+            "400 mg q24h"
+          ]
+        ],
+        "notes": "QT prolongation; check electrolytes and interacting agents. Not a routine UTI agent.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Moxifloxacin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/moxifloxacin"
+          },
+          {
+            "label": "US oral labeling — moxifloxacin",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=182ecd0f-714f-42f0-9b16-fb604cf15786"
+          }
+        ],
+        "pd_sled": "CAPD: US oral label does not require renal dose adjustment. SLED: no independently verified fixed regimen."
+      }
     },
     "drug-079": {
       "name": "Trimethoprim/sulfamethoxazole",
@@ -1156,7 +1422,36 @@
           "PD / SLED",
           "2019 consensus R13: for SLED add 10% of baseline CMS daily dose per hour of SLED; specialist verification of regimen, units and dialysis duration required. No PD dosing established here."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable renal function / impairment",
+          "IHD",
+          "CRRT (2019 consensus)"
+        ],
+        "rows": [
+          [
+            "IV colistimethate sodium (CMS), specialist only",
+            "Loading and maintenance dose require CBA/IU verification; maintenance by CrCl and TDM",
+            "Consensus: baseline 130 mg CBA/day; add 40 mg CBA after 3 h HD or 50 mg CBA after 4 h HD with next dose",
+            "Consensus: 440 mg CBA/day (220 mg CBA q12h); specialist verification"
+          ]
+        ],
+        "notes": "2019 consensus examples target average plasma colistin 2 mg/L; do not use these as automatic prescriptions. Confirm exact product and units: mg colistin base activity (CBA) ≠ mg CMS. Never interchange polymyxin B and CMS. Verify loading, timing, residual clearance, modality and TDM with ID/pharmacy; nephrotoxicity and neurotoxicity. Prefer effective safer alternatives.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Colistin (colistimethate sodium) (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/colistin-iv"
+          },
+          {
+            "label": "International consensus polymyxin guideline (2019)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7437259/"
+          }
+        ],
+        "pd_sled": "SLED: 2019 consensus suggests adding 10% of baseline daily CMS dose per hour of SLED; limited evidence, specialist/TDM only. No verified PD regimen."
+      }
     },
     "drug-092": {
       "name": "Polymyxin B",
@@ -1201,7 +1496,31 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable renal function (all bands)",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected IV systemic infection, specialist only",
+            "2.5 mg/kg load, then 1.5 mg/kg q12h",
+            "Same",
+            "Same"
+          ]
+        ],
+        "notes": "UCSF institutional regimen uses total body weight unless >120% IBW (adjusted weight). No routine renal adjustment; monitor renal/neurotoxicity. Do not substitute CMS units. Poor urinary exposure: not a routine UTI agent. Prefer safer active alternatives.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Polymyxin B (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/polymyxin-b"
+          }
+        ]
+      }
     },
     "drug-087": {
       "name": "Rifampin",
@@ -1238,7 +1557,43 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable renal function (all bands)",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Non-CNS mycobacterial infection IV/PO",
+            "600 mg q24h",
+            "Same",
+            "Same"
+          ],
+          [
+            "Selected prosthetic device infection adjunct",
+            "300 mg q12h or 600 mg q24h",
+            "Same",
+            "Same"
+          ],
+          [
+            "Selected infective endocarditis adjunct",
+            "300 mg q8h",
+            "Same",
+            "Same"
+          ]
+        ],
+        "notes": "Only use adjunctive rifampin where indication supports it; never monotherapy for active TB or staphylococcal infection. Major drug interactions and hepatotoxicity; check LFTs.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Rifampin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/rifampin"
+          }
+        ]
+      }
     },
     "drug-061": {
       "name": "Clindamycin",
@@ -1481,7 +1836,37 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">30",
+          "<30",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "UCSF: selected uncomplicated cystitis, monohydrate/macrocrystals PO",
+            "100 mg q12h",
+            "Use alternative",
+            "Use alternative",
+            "Use alternative"
+          ]
+        ],
+        "notes": "US product labeling contraindicates CrCl <60 mL/min, anuria or oliguria; institutional criteria differ. At 30–59 verify local approved protocol and label; at exactly 30 verify source boundary. Not pyelonephritis, prostatitis or sepsis.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Nitrofurantoin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/nitrofurantoin-macrobid"
+          },
+          {
+            "label": "US labeling — Macrobid",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4afd48b-003f-4ffa-9ca0-9432b8b0e22b"
+          }
+        ]
+      }
     },
     "drug-084": {
       "name": "Fosfomycin",
@@ -1518,7 +1903,37 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">50",
+          "<50",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected uncomplicated cystitis, oral formulation",
+            "3 g once",
+            "3 g once",
+            "3 g once after HD",
+            "Insufficient data; consult"
+          ]
+        ],
+        "notes": "US oral label: uncomplicated cystitis in women caused by susceptible E. coli or E. faecalis. Verify exact CrCl boundary, residual urine output and local applicability. Not pyelonephritis or systemic infection; multidose complicated cases are off-label specialist decisions. Not IV fosfomycin.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Fosfomycin (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/fosfomycin-po"
+          },
+          {
+            "label": "US oral labeling — fosfomycin",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36bca22f-49ea-42ce-926b-035c42eb6038"
+          }
+        ]
+      }
     },
     "drug-085": {
       "name": "Fosfomycin",
@@ -1592,7 +2007,35 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">30",
+          "10–30",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected adult IV regimen",
+            "2 g q8h",
+            "2 g q12h",
+            "2 g q24h",
+            "2 g now, then every evening",
+            "2 g q12h"
+          ]
+        ],
+        "notes": "Coordinate evening dose after HD on dialysis days. CNS or resistant infection combination regimens require specialist review. Shared side chain with ceftazidime is relevant to allergy.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Aztreonam (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/aztreonam"
+          }
+        ]
+      }
     },
     "drug-026": {
       "name": "Cefiderocol",
@@ -1915,7 +2358,31 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable renal function (all bands)",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Complicated intra-abdominal infection IV",
+            "1 mg/kg q12h",
+            "Same",
+            "Same"
+          ]
+        ],
+        "notes": "Strong CYP3A4 inducer: 1.5 mg/kg q12h. Severe hepatic impairment: 1 mg/kg q12h for two doses, then q24h. Not a routine UTI or bloodstream infection regimen.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Eravacycline (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/eravacycline"
+          }
+        ]
+      }
     },
     "drug-066": {
       "name": "Minocycline",
