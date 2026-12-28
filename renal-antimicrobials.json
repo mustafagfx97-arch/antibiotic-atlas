@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "module": "shared-renal-antimicrobials",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "updated": "2026-12-28",
   "source": "Dialysis Atlas 09 Anti-infectives v1.1 (2026-12-27)",
   "clinical_ready": false,
@@ -3049,7 +3049,50 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥30",
+          "<30",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "PO: selected systemic histoplasmosis regimen (NIH)",
+            "200 mg q8h for 3 days, then 200 mg q12h",
+            "Same starting reference; limited PK data, use TDM",
+            "Same starting reference; limited data, use TDM",
+            "No verified fixed regimen; TDM/ID pharmacy"
+          ],
+          [
+            "IV cyclodextrin-containing formulation (UK SmPC)",
+            "200 mg q12h on days 1–2, then 200 mg q24h; use cautiously with impairment",
+            "Contraindicated (UK SmPC)",
+            "Avoid; seek alternative formulation",
+            "No verified regimen; seek alternative"
+          ]
+        ],
+        "notes": "Oral formulation and exposure matter: conventional capsules with food and adequate gastric acid; oral solution fasting. Do not exchange capsule, solution or SUBA products milligram-for-milligram without checking. Limited long-term renal data; dialysis does not significantly clear itraconazole. Measure itraconazole plus hydroxyitraconazole (NIH histoplasmosis target 1–2 mcg/mL around 2 weeks); review CYP3A4 interactions, LFTs and heart failure risk. IV carrier accumulates in severe renal impairment; label is formulation and jurisdiction specific.",
+        "refs": [
+          {
+            "label": "US prescribing information — SPORANOX capsules",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0"
+          },
+          {
+            "label": "UK SmPC — itraconazole IV",
+            "url": "https://www.medicines.org.uk/emc/product/14180/smpc"
+          },
+          {
+            "label": "NIH OI guideline — histoplasmosis",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis"
+          }
+        ],
+        "clinical_role": "For mild/moderate disseminated histoplasmosis and step-down after induction in selected severe cases. Not a universal azole regimen. Severe disease may require liposomal amphotericin B initially.",
+        "pd_sled": "CAPD: limited single-dose oral PK data suggest no major removal; use indication-specific oral regimen with TDM. No fixed SLED schedule."
+      }
     },
     "antifungal-drug-voriconazole": {
       "name": "Voriconazole",
@@ -3094,7 +3137,52 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥50",
+          "<50",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "UCSF selected invasive fungal treatment PO",
+            "6 mg/kg q12h for 2 doses, then 4 mg/kg q12h",
+            "Same; TDM",
+            "Same; TDM",
+            "Same institutional reference; TDM"
+          ],
+          [
+            "UCSF treatment IV",
+            "6 mg/kg q12h for 2 doses, then 4 mg/kg q12h",
+            "Prefer PO; IV only if benefit outweighs SBECD risk",
+            "Prefer PO; IV only with specialist risk-benefit",
+            "Individualize IV use and monitor; do not reduce active drug solely for renal impairment"
+          ],
+          [
+            "Selected heme/BMT prophylaxis PO",
+            "200 mg q12h",
+            "Same",
+            "Same",
+            "Same institutional reference"
+          ]
+        ],
+        "notes": "UCSF 2025 treatment regimen uses weight-based PO/IV dose (not identical to all label PO schedules). Adjusted weight if >120% IBW per UCSF; verify obesity and hepatic function. IV SBECD excipient accumulates at CrCl <50; oral route has no renal adjustment. IHD does not remove sufficient active voriconazole for supplemental dose. TDM for efficacy/toxicity; check QT, LFTs, vision/CNS effects and major interactions. IV only if clinically justified.",
+        "refs": [
+          {
+            "label": "US prescribing information — Voriconazole",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bda70104-d84b-4d3f-9ca0-5f4f1ca816ad"
+          },
+          {
+            "label": "UCSF IDMP — voriconazole (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/voriconazole"
+          }
+        ],
+        "clinical_role": "Major mold-active azole for selected invasive aspergillosis; not a suitable Mucorales treatment. Individualize loading, step-down and prophylaxis by indication, organism and interactions."
+      }
     },
     "antifungal-drug-amphotericin-b-deoxycholate": {
       "name": "Amphotericin B deoxycholate",
@@ -3131,7 +3219,49 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable normal renal function",
+          "Renal impairment",
+          "IHD",
+          "CKRT"
+        ],
+        "rows": [
+          [
+            "Selected cryptococcal meningitis alternative IV (NIH)",
+            "1 mg/kg q24h with flucytosine",
+            "No routine PK reduction; specialist toxicity review",
+            "Same PK reference; specialist toxicity review",
+            "Same PK reference; specialist toxicity review"
+          ],
+          [
+            "Selected Histoplasma meningitis alternative IV (NIH)",
+            "0.7–1 mg/kg q24h",
+            "No routine PK reduction; specialist toxicity review",
+            "Same PK reference; specialist toxicity review",
+            "Same PK reference; specialist toxicity review"
+          ]
+        ],
+        "notes": "Conventional deoxycholate is substantially more nephrotoxic than liposomal formulation. No automatic PK adjustment by renal clearance does not mean continue in worsening AKI: consider switch, hold or modify under specialist guidance. Check SCr, urine output, K, Mg, CBC, infusion reactions; avoid other nephrotoxins and use individualized saline if tolerated. Flucytosine and fluconazole doses require separate renal review. Never interchange formulations mg-for-mg.",
+        "refs": [
+          {
+            "label": "NIH OI guideline — cryptococcosis",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
+          },
+          {
+            "label": "NIH OI guideline — histoplasmosis",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis"
+          },
+          {
+            "label": "2025 review — antimicrobial dosing in AKI/CKRT",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476711/"
+          }
+        ],
+        "clinical_role": "Reserve conventional formulation when preferred liposomal option is unavailable or another indication specifically favors deoxycholate. Cryptococcal induction is combination treatment, not amphotericin alone."
+      }
     },
     "antifungal-drug-liposomal-amphotericin-b": {
       "name": "Liposomal Amphotericin B",
@@ -3176,7 +3306,67 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "Stable normal renal function",
+          "Renal impairment",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "NIH cryptococcal meningitis induction (with flucytosine)",
+            "3–4 mg/kg IV q24h",
+            "Same",
+            "Same",
+            "Same"
+          ],
+          [
+            "NIH severe disseminated histoplasmosis induction",
+            "3 mg/kg IV q24h",
+            "Same",
+            "Same",
+            "Same"
+          ],
+          [
+            "UCSF selected invasive fungal infections",
+            "5 mg/kg IV q24h",
+            "Same",
+            "Same",
+            "Same"
+          ],
+          [
+            "UCSF selected heme/BMT mold prophylaxis",
+            "3 mg/kg IV q24h",
+            "Same",
+            "Same",
+            "Same"
+          ]
+        ],
+        "notes": "No routine renal or dialysis dose adjustment for liposomal formulation. Use disease-specific regimen; CNS and mucormycosis may require different doses. Monitor kidney function, K, Mg, CBC and infusion reactions; tailor saline hydration to euvolemia (particularly HF/dialysis). UCSF dosing weight uses adjusted body weight when >120% IBW; follow local protocol. Not interchangeable with conventional or lipid complex amphotericin. Companion flucytosine needs renal dose/TDM.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — AmBisome (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/ambisome-liposomal-amphotericin-b"
+          },
+          {
+            "label": "NIH OI guideline — cryptococcosis",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
+          },
+          {
+            "label": "NIH OI guideline — histoplasmosis",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis"
+          },
+          {
+            "label": "2025 review — antimicrobial dosing in AKI/CKRT",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476711/"
+          }
+        ],
+        "clinical_role": "Preferred amphotericin formulation in many invasive infections because of lower kidney toxicity. Regimen depends on site and pathogen; do not apply generic 5 mg/kg to every indication."
+      }
     },
     "antiviral-acyclovir": {
       "name": "Acyclovir",
@@ -3297,7 +3487,87 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥50",
+          "30–49",
+          "10–29",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Genital HSV initial episode PO (label)",
+            "1 g q12h",
+            "1 g q12h",
+            "1 g q24h",
+            "500 mg q24h",
+            "500 mg q24h; after HD on HD days",
+            "Insufficient data"
+          ],
+          [
+            "Genital HSV recurrence PO (label)",
+            "500 mg q12h",
+            "500 mg q12h",
+            "500 mg q24h",
+            "500 mg q24h",
+            "500 mg q24h; after HD on HD days",
+            "Insufficient data"
+          ],
+          [
+            "Genital HSV immunocompetent suppression PO (label)",
+            "1 g q24h",
+            "1 g q24h",
+            "500 mg q24h",
+            "500 mg q24h",
+            "500 mg q24h; after HD on HD days",
+            "Insufficient data"
+          ],
+          [
+            "Herpes zoster PO (label)",
+            "1 g q8h",
+            "1 g q12h",
+            "1 g q24h",
+            "500 mg q24h",
+            "500 mg q24h; after HD on HD days",
+            "Insufficient data"
+          ],
+          [
+            "Herpes labialis PO (1-day label regimen)",
+            "2 g q12h for 2 doses",
+            "1 g q12h for 2 doses",
+            "500 mg q12h for 2 doses",
+            "500 mg once",
+            "500 mg once; coordinate after HD",
+            "Insufficient data"
+          ],
+          [
+            "Selected immunocompromised prophylaxis PO (UCSF)",
+            "500 mg q12h",
+            "500 mg q12h",
+            "500 mg q24h",
+            "500 mg q24h",
+            "500 mg every evening; coordinate after HD",
+            "Insufficient data"
+          ]
+        ],
+        "notes": "Avoid confusing episodic treatment, suppression and immunocompromised prophylaxis. Monitor mental status and renal function: acyclovir accumulation can cause neurotoxicity/crystal injury. Maintain appropriate hydration, adapted to HF/ESRD; adjust promptly in AKI. IV acyclovir is a different regimen for CNS/disseminated disease.",
+        "refs": [
+          {
+            "label": "US prescribing information — VALTREX",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56a62c21-bead-4f3b-a24e-c3fd0b4a732f"
+          },
+          {
+            "label": "UCSF IDMP — valacyclovir (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/valacyclovir"
+          }
+        ],
+        "clinical_role": "Oral antiviral for susceptible HSV/VZV; not a substitute for IV acyclovir in suspected HSV encephalitis or severe disseminated VZV."
+      }
     },
     "antiviral-ganciclovir": {
       "name": "Ganciclovir",
@@ -3342,7 +3612,58 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥70",
+          "50–69",
+          "25–49",
+          "10–24",
+          "<10, not on HD",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "CMV treatment/induction IV (label; UCSF CVVHD)",
+            "5 mg/kg q12h",
+            "2.5 mg/kg q12h",
+            "2.5 mg/kg q24h",
+            "1.25 mg/kg q24h",
+            "Consult; no fixed verified regimen",
+            "1.25 mg/kg after each HD, up to 3 times/week (label)",
+            "2.5 mg/kg q12h (UCSF)"
+          ],
+          [
+            "Maintenance/prevention IV (label; UCSF CVVHD)",
+            "5 mg/kg q24h",
+            "2.5 mg/kg q24h",
+            "1.25 mg/kg q24h",
+            "0.625 mg/kg q24h",
+            "Consult; no fixed verified regimen",
+            "0.625 mg/kg after each HD, up to 3 times/week (label)",
+            "2.5 mg/kg q24h (UCSF)"
+          ]
+        ],
+        "notes": "IV over 1 hour. UCSF may administer an initial dose now and then after HD; verify timing with pharmacy, especially when initiating between sessions. CVVHD dose depends on delivered flow and residual kidney function. UCSF adjusted weight if >120% IBW. Monitor CBC/differential, platelets, renal function and CMV response; NIH HIV-CMV guidance checks CBC and renal function twice weekly during induction and at least weekly during maintenance (more often if indicated). Do not extrapolate to congenital CMV.",
+        "refs": [
+          {
+            "label": "US prescribing information — Ganciclovir IV",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87afd103-6e64-444f-971d-0e732e9ae995"
+          },
+          {
+            "label": "UCSF IDMP — ganciclovir (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/ganciclovir"
+          },
+          {
+            "label": "NIH OI guideline — CMV disease",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus"
+          }
+        ],
+        "clinical_role": "IV therapy for severe CMV disease, uncertain PO absorption or unstable renal function. Induction, maintenance and prophylaxis are distinct; use host-specific protocols and reduce dose when renal clearance falls."
+      }
     },
     "antiviral-valganciclovir": {
       "name": "Valganciclovir",
@@ -3387,7 +3708,58 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥60",
+          "40–59",
+          "25–39",
+          "10–24",
+          "<10, not on HD",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "CMV induction/treatment PO",
+            "900 mg q12h",
+            "450 mg q12h",
+            "450 mg q24h",
+            "450 mg q48h",
+            "No label regimen",
+            "Label: tablets not recommended; use IV ganciclovir",
+            "450 mg q24h (UCSF off-label)"
+          ],
+          [
+            "CMV maintenance/prevention PO",
+            "900 mg q24h",
+            "450 mg q24h",
+            "450 mg q48h",
+            "450 mg twice weekly",
+            "No label regimen",
+            "Label: tablets not recommended; use IV ganciclovir",
+            "450 mg q48h (UCSF off-label)"
+          ]
+        ],
+        "notes": "Take with food. US label does not recommend 450 mg tablets in HD; selected institutional off-label protocols exist but require transplant/ID approval and monitoring, not automatic substitution. UCSF HD examples: 450 mg once now and after HD for treatment; 450 mg twice weekly for prophylaxis. Prefer IV induction for unstable renal function or dialysis. Do not crush tablets; hazardous handling. Myelosuppression: check CBC/differential, platelets, renal function and CMV response.",
+        "refs": [
+          {
+            "label": "US prescribing information — VALCYTE",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c517a39-2ded-4c5a-8d56-276853414b31"
+          },
+          {
+            "label": "UCSF IDMP — valganciclovir (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/valganciclovir-valcyte"
+          },
+          {
+            "label": "NIH OI guideline — CMV disease",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus"
+          }
+        ],
+        "clinical_role": "Oral prodrug of ganciclovir, suitable in selected clinically stable CMV patients with reliable absorption. Prevention depends on transplant risk/serostatus, not simply a positive CMV PCR."
+      }
     },
     "antiviral-oseltamivir": {
       "name": "Oseltamivir",
@@ -3436,7 +3808,56 @@
           "PD / SLED",
           "CAPD regimen explicitly above; do not extrapolate to APD."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          ">60",
+          ">30 to ≤60",
+          ">10 to ≤30",
+          "≤10, not on dialysis",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Influenza treatment PO (label; UCSF CVVHD)",
+            "75 mg q12h",
+            "30 mg q12h",
+            "30 mg q24h",
+            "Not recommended",
+            "30 mg now, then 30 mg after every HD cycle (usual course ≤5 days)",
+            "75 mg q12h (UCSF)"
+          ],
+          [
+            "Influenza prophylaxis PO (label; UCSF CVVHD)",
+            "75 mg q24h",
+            "30 mg q24h",
+            "30 mg q48h",
+            "Not recommended",
+            "30 mg now, then 30 mg after alternate HD cycles",
+            "30 mg q24h (UCSF)"
+          ]
+        ],
+        "notes": "Start treatment promptly in hospitalized/high-risk patients even if symptoms began >48 h earlier. Usual uncomplicated treatment 5 days; severe or prolonged disease needs reassessment. CDC postexposure prophylaxis 7 days after last exposure; US label at least 10 days, institutional outbreak protocols differ. Do not extend HD treatment or use a weekly prophylaxis schedule without checking guidance. Monitor renal function and GI effects.",
+        "refs": [
+          {
+            "label": "US prescribing information — TAMIFLU",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=247fb507-b3a1-4005-abb9-d17774fa2996"
+          },
+          {
+            "label": "CDC — Influenza antiviral clinician summary",
+            "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
+          },
+          {
+            "label": "UCSF IDMP — oseltamivir (institutional protocol)",
+            "url": "https://idmp.ucsf.edu/content/oseltamivir"
+          }
+        ],
+        "clinical_role": "Treatment and prophylaxis of influenza A/B. Viral syndrome, timing, severity and exposure determine which regimen applies.",
+        "pd_sled": "CAPD (label/CDC): treatment 30 mg once immediately after exchange; prophylaxis 30 mg immediately then 30 mg once weekly for indicated duration. APD/SLED: no fixed regimen verified."
+      }
     },
     "antiviral-entecavir": {
       "name": "Entecavir",
@@ -3473,7 +3894,52 @@
           "PD / SLED",
           "CAPD: label same interval as HD, no HD timing requirement."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥50",
+          "30 to <50",
+          "10 to <30",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Chronic HBV: nucleoside-naive compensated disease PO",
+            "0.5 mg q24h",
+            "0.25 mg q24h OR 0.5 mg q48h",
+            "0.15 mg q24h OR 0.5 mg q72h",
+            "0.05 mg q24h OR 0.5 mg q7 days",
+            "0.05 mg q24h OR 0.5 mg q7 days; after HD on HD days",
+            "No verified regimen"
+          ],
+          [
+            "HBV: label 1 mg indication, decompensated disease or lamivudine-refractory PO",
+            "1 mg q24h",
+            "0.5 mg q24h OR 1 mg q48h",
+            "0.3 mg q24h OR 1 mg q72h",
+            "0.1 mg q24h OR 1 mg q7 days",
+            "0.1 mg q24h OR 1 mg q7 days; after HD on HD days",
+            "No verified regimen"
+          ]
+        ],
+        "notes": "Daily reduced doses preferred where feasible; use oral solution for doses below 0.5 mg, verify concentration. Empty stomach (at least 2 h before/after meals). Test for HIV before HBV monotherapy. Monitor HBV DNA, ALT and renal function; abrupt interruption can trigger HBV flare. Prior lamivudine resistance reduces susceptibility to entecavir: despite the label 1 mg indication, HIV/HBV guidance advises against entecavir in 3TC-resistant HBV.",
+        "refs": [
+          {
+            "label": "US prescribing information — BARACLUDE",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20"
+          },
+          {
+            "label": "NIH OI guideline — HBV and HIV coinfection",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/hepatitis-b-virus"
+          }
+        ],
+        "clinical_role": "HBV treatment option when tenofovir is unsuitable; in HIV/HBV coinfection use only with fully suppressive ART, not as standalone therapy.",
+        "pd_sled": "CAPD: same label dosing as CrCl <10 (both 0.5 mg and 1 mg indication rows). No independently verified SLED regimen."
+      }
     },
     "antiviral-tenofovir-df-tdf": {
       "name": "Tenofovir disoproxil fumarate (TDF)",
@@ -3510,7 +3976,46 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥50",
+          "30–49",
+          "10–29",
+          "<10, not on HD",
+          "Chronic IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "VIREAD single-agent TDF 300 mg PO (HBV or component of HIV ART)",
+            "300 mg q24h",
+            "300 mg q48h",
+            "300 mg q72–96h",
+            "No recommended regimen",
+            "300 mg every 7 days or after ~12 h cumulative HD; after session",
+            "No verified regimen"
+          ]
+        ],
+        "notes": "TDF (not TAF) interval adjustment. HIV guidelines advise avoiding TDF if possible at CrCl <60 or with progressively declining function. Label HD example assumes three ~4 h sessions/week; not daily and not after every HD session. Monitor creatinine, CrCl, urine glucose/protein, phosphate in CKD and proximal tubulopathy/bone effects. Do not extrapolate to fixed combinations or PrEP, which have separate rules. HBV flare risk if abruptly stopped.",
+        "refs": [
+          {
+            "label": "US prescribing information — VIREAD",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418"
+          },
+          {
+            "label": "NIH adult HIV guideline — renal and hepatic dosing appendix",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/drug-characteristics-tables-renal-hepatic-insufficiency-full"
+          },
+          {
+            "label": "NIH OI guideline — HBV and HIV coinfection",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/hepatitis-b-virus"
+          }
+        ],
+        "clinical_role": "HBV and HIV-active nucleotide analog. For HIV/HBV coinfection use fully suppressive combination ART with an HBV-active backbone, not TDF alone; evaluate TAF when kidney toxicity risk is high."
+      }
     },
     "antiviral-tenofovir-af-taf": {
       "name": "Tenofovir alafenamide (TAF)",
@@ -3547,7 +4052,52 @@
           "PD / SLED",
           "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
         ]
-      ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected reference regimens; not patient-specific prescribing",
+        "bands": [
+          "≥30",
+          "15–29",
+          "<15, not on HD",
+          "Chronic IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "VEMLIDY 25 mg PO (HBV, compensated liver disease)",
+            "25 mg q24h with food",
+            "25 mg q24h with food",
+            "Not recommended",
+            "25 mg q24h with food; after HD on HD days",
+            "No verified regimen"
+          ],
+          [
+            "TAF/FTC as component of HIV combination ART (NIH)",
+            "Use specific approved FDC dose",
+            "Generally not recommended for FDC; expert exceptions with FTC strategy",
+            "Not recommended",
+            "Selected FDC: no adjustment; after HD on HD days; verify exact product indication",
+            "No verified regimen"
+          ]
+        ],
+        "notes": "VEMLIDY is HBV monotherapy only for HBV without untreated HIV; not an HIV regimen. HIV TAF dose varies by coformulation (10 or 25 mg), companion agents and HIV status, so use product-specific instructions. Do not substitute TDF intervals or assume every fixed-dose product is approved for HD. VEMLIDY not recommended in decompensated Child-Pugh B/C liver disease. Monitor renal function, urine glucose/protein, phosphate in CKD; risk of HBV flare on interruption.",
+        "refs": [
+          {
+            "label": "US prescribing information — VEMLIDY",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2"
+          },
+          {
+            "label": "NIH adult HIV guideline — renal and hepatic dosing appendix",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/drug-characteristics-tables-renal-hepatic-insufficiency-full"
+          },
+          {
+            "label": "NIH OI guideline — HBV and HIV coinfection",
+            "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/hepatitis-b-virus"
+          }
+        ],
+        "clinical_role": "TAF has a different renal and bone safety profile than TDF. A preferred option in many HBV/HIV regimens when clinically appropriate. Do not extrapolate HBV product instructions to HIV/PrEP."
+      }
     }
   },
   "unlinked_source_records": [

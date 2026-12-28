@@ -1,4 +1,4 @@
-const CACHE = 'cid-atlas-v8.1.3-pages';
+const CACHE = 'cid-atlas-v8.1.4-pages';
 const FILES = ['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const indexURL = new URL('./index.html', self.registration.scope).href;
 self.addEventListener('install', e => {
