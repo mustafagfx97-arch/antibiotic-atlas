@@ -1,0 +1,13 @@
+{
+  "mapped": 52,
+  "reviewed": 16,
+  "pending_review": 36,
+  "source_unlinked": [
+    "Sofosbuvir/Velpatasvir",
+    "Glecaprevir/Pibrentasvir"
+  ],
+  "syntax": "passed",
+  "offline_service_worker_simulation": "passed",
+  "browser_test": "not run: Chromium executable missing",
+  "clinical_validation": "not a prescribing system"
+}

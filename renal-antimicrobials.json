@@ -1,0 +1,2717 @@
+{
+  "schema_version": 1,
+  "module": "shared-renal-antimicrobials",
+  "version": "1.0.0",
+  "updated": "2026-12-28",
+  "source": "Dialysis Atlas 09 Anti-infectives v1.1 (2026-12-27)",
+  "clinical_ready": false,
+  "prescribing_enabled": false,
+  "scope": "Adults only. Source draft retained for audit. Reviewed rows are selected reference examples, not validated patient-specific dosing.",
+  "dialysis_assumptions": "High-flux intermittent HD (IHD); UCSF CVVHD reference approximately 2 L/h effluent and residual native GFR <10 mL/min. Except when explicitly stated, do not extrapolate to CVVH, CVVHDF, SLED or PD.",
+  "records": {
+    "drug-029": {
+      "name": "Meropenem",
+      "source_entry": 1,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1 g q8h; meningitis 2 g q8h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500 mg IV daily; on HD days after HD; meningitis 1 g daily in UCSF protocol"
+        ],
+        [
+          "CRRT",
+          "1 g IV q8h; extended infusion may be appropriate; CNS/flow-specific specialist dosing"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">50",
+          "26–50",
+          "10–25",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Standard IV",
+            "1 g q8h",
+            "1 g q12h",
+            "500 mg q12h",
+            "500 mg q24h",
+            "500 mg now, then every evening",
+            "1 g q8h"
+          ],
+          [
+            "Meningitis IV",
+            "2 g q8h",
+            "2 g q12h",
+            "1 g q12h",
+            "1 g q24h",
+            "1 g now, then every evening",
+            "2 g q12h"
+          ]
+        ],
+        "notes": "Short infusion reference; on HD days coordinate evening dose after dialysis. Extended infusion requires a separate validated protocol; reassess renal recovery. Check drug interactions, especially valproate.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Meropenem",
+            "url": "https://idmp.ucsf.edu/content/meropenem"
+          }
+        ]
+      }
+    },
+    "drug-030": {
+      "name": "Imipenem/cilastatin",
+      "source_entry": 2,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "500 mg (imipenem component) q6h in appropriate renal function"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500 mg IV q12h, align after HD"
+        ],
+        [
+          "CRRT",
+          "Selected GNR regimen: 1 g initial then 250 mg q6h; CRAB combination protocol differs (500 mg q6h after initial 1 g)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-031": {
+      "name": "Ertapenem",
+      "source_entry": 3,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1 g q24h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500 mg IV daily, after HD on HD days; alternative post-HD-only schedule requires specialist review"
+        ],
+        [
+          "CRRT",
+          "1 g IV q24h (UCSF CVVHD)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-010": {
+      "name": "Piperacillin/tazobactam",
+      "source_entry": 4,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "4.5 g q6–8h depending on site and infusion strategy"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "UCSF 2026 examples: 2.25 g q8h short infusion for non-Pseudomonas; 4.5 g q12h extended infusion for suspected/documented Pseudomonas. US label uses separate indication-based dose + post-HD supplement; do not combine protocols."
+        ],
+        [
+          "CRRT",
+          "4.5 g initial over 30 min then 4.5 g q8h over 4 h (UCSF)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          "Renal function / no dialysis",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Non-Pseudomonas, short infusion IV",
+            "CrCl >50: 3.375 g q6h; 10–50: 3.375 g q8h; <10: 2.25 g q8h",
+            "2.25 g q8h over 30 min",
+            "4.5 g q8h over 30 min (ZSFG)"
+          ],
+          [
+            "Suspected/confirmed Pseudomonas, short infusion IV",
+            "CrCl >20: 4.5 g q6h; <20: 3.375 g q8h",
+            "4.5 g q12h over 30 min (ZSFG, Nov 2026)",
+            "4.5 g q8h over 30 min (ZSFG)"
+          ],
+          [
+            "UCSF extended infusion IV (eligible patients)",
+            "CrCl >20: 4.5 g over 30 min once, then 4.5 g q8h over 4 h; <20: use short infusion",
+            "Pseudomonas: 4.5 g q12h over 4 h; non-Pseudomonas: use short infusion",
+            "4.5 g over 30 min once, then 4.5 g q8h over 4 h"
+          ]
+        ],
+        "notes": "Total combination grams. Protocols differ by institution. Exclusions to extended infusion include inadequate IV access, cystic fibrosis, resistant/intermediate isolates or peri-procedural setting. Do not mix strategies; verify boundaries and local label.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Piperacillin/tazobactam",
+            "url": "https://idmp.ucsf.edu/content/piperacillin-tazobactam-zosyn"
+          }
+        ]
+      }
+    },
+    "drug-018": {
+      "name": "Ceftriaxone",
+      "source_entry": 5,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2 g q24h; meningitis 2 g q12h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Usual indication-specific dose; no routine HD supplement"
+        ],
+        [
+          "CRRT",
+          "Usual indication-specific dose; reassess in severe hypoalbuminemia"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          "No dialysis",
+          "IHD / CVVHD"
+        ],
+        "rows": [
+          [
+            "Standard IV",
+            "2 g q24h; no renal adjustment",
+            "2 g q24h"
+          ],
+          [
+            "UTI IV",
+            "1 g q24h; no renal adjustment",
+            "1 g q24h"
+          ],
+          [
+            "Meningitis or enterococcal endocarditis with ampicillin",
+            "2 g q12h",
+            "2 g q12h"
+          ]
+        ],
+        "notes": "Combined severe renal and hepatic dysfunction, obesity and deep infection require individualized review. Ceftriaxone is not universally appropriate for all UTI.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Ceftriaxone",
+            "url": "https://idmp.ucsf.edu/content/ceftriaxone"
+          }
+        ]
+      }
+    },
+    "drug-022": {
+      "name": "Cefepime",
+      "source_entry": 6,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2 g q8h for serious infection; lower regimen for less severe infection"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "UCSF: 2 g initial and after each stable HD session; irregular schedule: 1 g initial then daily in evening. Label daily regimens differ; use one validated protocol."
+        ],
+        [
+          "CRRT",
+          "1 g q8h with consideration of extended infusion"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">60",
+          "30–60",
+          "10–29",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Less severe / cystitis IV",
+            "2 g q12h",
+            "2 g q24h",
+            "1 g q24h",
+            "500 mg q24h",
+            "2 g now, then after HD",
+            "1 g q8h"
+          ],
+          [
+            "Severe / Pseudomonas / meningitis IV",
+            "2 g q8h",
+            "2 g q12h",
+            "2 g q24h",
+            "1 g q24h",
+            "2 g now, then after HD",
+            "1 g q8h"
+          ]
+        ],
+        "notes": "IHD alternative for irregular schedule: 1 g now, then every evening. CNS infection and high MIC require specialist review; monitor mental status and neurotoxicity. Do not combine alternative schedules.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Cefepime",
+            "url": "https://idmp.ucsf.edu/content/cefepime"
+          }
+        ]
+      }
+    },
+    "drug-020": {
+      "name": "Ceftazidime",
+      "source_entry": 7,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2 g q8h in severe infection"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "UCSF 1 g initial and after each HD; severe deep infection may require individualized higher dose"
+        ],
+        [
+          "CRRT",
+          "2 g q12h; extended infusion may be used"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-012": {
+      "name": "Cefazolin",
+      "source_entry": 8,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2 g q8h for serious infection"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "2 g after HD; susceptible infection with stable thrice-weekly HD: 2/2/3 g, 3 g before 72-h gap (institution-specific)"
+        ],
+        [
+          "CRRT",
+          "2 g q12h"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">30",
+          "10–29",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Uncomplicated Gram-positive IV",
+            "1 g q8h",
+            "1 g q12h",
+            "1 g q24h",
+            "2 g now and after HD",
+            "2 g q12h"
+          ],
+          [
+            "Complicated Gram-positive / susceptible Gram-negative IV",
+            "2 g q8h",
+            "2 g q12h",
+            "1 g q24h",
+            "2 g now and after HD",
+            "2 g q12h"
+          ]
+        ],
+        "notes": "Stable thrice-weekly HD alternative: 2 g / 2 g / 3 g after sessions, with 3 g before the 72-hour gap. Deep MSSA infection or instability warrants specialist dosing.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Cefazolin",
+            "url": "https://idmp.ucsf.edu/content/cefazolin"
+          }
+        ]
+      }
+    },
+    "drug-019": {
+      "name": "Cefotaxime",
+      "source_entry": 9,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1 g q8h moderate; 2 g q6h severe (Renal Drug Handbook 2018 p180)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Handbook p180: 50% of usual dose at GFR <5, same interval; high-flux removal. Confirm current product/local protocol and post-HD timing before use."
+        ],
+        [
+          "CRRT",
+          "Handbook lists 2 g q12h for CVVHD/HDF; older source; not universal across flow rates."
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-041": {
+      "name": "Vancomycin",
+      "source_entry": 10,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/",
+          "label": "ASHP/IDSA/PIDS/SIDP 2020 vancomycin consensus"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8676380/",
+          "label": "Lewis & Nolin 2021 – high-flux HD dosing model and caveats"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Individualize IV AUC; oral nonfulminant CDI 125 mg q6h (alternative guideline regimen)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "For serious MRSA: 25 mg/kg actual body weight load (max 3 g in obesity), modeled 10 mg/kg after each thrice-weekly high-flux session; redose by predialysis level 15–20 mg/L, not fixed automatically"
+        ],
+        [
+          "CRRT",
+          "At delivered effluent 20–25 mL/kg/h guideline example: load 20–25 mg/kg, initial 7.5–10 mg/kg q12h; measure within first 24 h and individualize"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          "Non-dialysis / AKI",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Serious invasive MRSA, IV",
+            "Individualized AUC-guided dosing; AUC24 400–600 mg·h/L at MIC 1 mg/L",
+            "Loading and subsequent doses guided by body weight, HD schedule and levels; pre-HD levels not ordinary trough",
+            "Loading then exposure-guided maintenance; account for effluent, residual function and interruptions"
+          ]
+        ],
+        "notes": "No fixed maintenance dose is safe across dialysis schedules. Use AUC/levels and local protocol; actual body weight-based loading per consensus when indicated. Oral vancomycin is a separate formulation.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Vancomycin",
+            "url": "https://idmp.ucsf.edu/content/vancomycin-initial-dosing-nomogram"
+          },
+          {
+            "label": "ASHP/IDSA/PIDS/SIDP consensus: therapeutic monitoring",
+            "url": "https://www.idsociety.org/practice-guideline/vancomycin"
+          }
+        ]
+      }
+    },
+    "drug-048": {
+      "name": "Linezolid",
+      "source_entry": 11,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "600 mg q12h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "600 mg q12h; dose after HD on HD days; labeling no adjustment; TDM-guided reduction only with specialist"
+        ],
+        [
+          "CRRT",
+          "600 mg q12h initially; consider TDM in high flow/critical illness"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          "No dialysis",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Systemic bacterial infection IV or PO",
+            "600 mg q12h; no routine renal adjustment",
+            "600 mg q12h",
+            "600 mg q12h"
+          ]
+        ],
+        "notes": "CBC/platelets; consider TDM and expert review with severe renal impairment or prolonged course. Do not automatically reduce dose or apply this to TB protocols.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Linezolid",
+            "url": "https://idmp.ucsf.edu/content/linezolid"
+          }
+        ]
+      }
+    },
+    "drug-047": {
+      "name": "Daptomycin",
+      "source_entry": 12,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "4 mg/kg daily cSSSI; 6 mg/kg daily bacteremia; higher specialist regimens"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Label q48h for severe renal impairment; UCSF serious-infection protocol 8–10 mg/kg after HD, or q48h if unstable HD; specialist determines 72-h gap strategy"
+        ],
+        [
+          "CRRT",
+          "6–8 mg/kg q24h (CVVHD); >2.5 L/h may need higher individualized dose"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-052": {
+      "name": "Gentamicin",
+      "source_entry": 13,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Indication-specific extended interval or synergy protocol; do not mix"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Individualize conventional/pre- or post-HD regimen using levels, weight and dialysis schedule; no fixed dose in this draft"
+        ],
+        [
+          "CRRT",
+          "Individualized initial dose and TDM; high flow alters exposure"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-054": {
+      "name": "Amikacin",
+      "source_entry": 14,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Weight-based indication-specific regimen; TDM"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "TDM-based specialist dosing only; give/redose relative to HD according to selected protocol"
+        ],
+        [
+          "CRRT",
+          "Specialist loading and TDM; no fixed maintenance without delivered effluent and levels"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-068": {
+      "name": "Tigecycline",
+      "source_entry": 15,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "100 mg load then 50 mg q12h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same dose; no HD supplement"
+        ],
+        [
+          "CRRT",
+          "Same routine dose; specialist for high-dose AMR"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-072": {
+      "name": "Ciprofloxacin",
+      "source_entry": 16,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "400 mg IV q8–12h or 500–750 mg PO q12h depending on site"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "400 mg IV or 500 mg PO daily in evening, after HD"
+        ],
+        [
+          "CRRT",
+          "400 mg IV q8h or 500 mg PO q12h in UCSF CVVHD"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">50",
+          "30–50",
+          "<30",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Standard",
+            "400 mg IV q12h or 500 mg PO q12h",
+            "400 mg IV q12h or 500 mg PO q12h",
+            "400 mg IV q24h or 500 mg PO q24h",
+            "400 mg IV or 500 mg PO every evening",
+            "400 mg IV q8h or 500 mg PO q12h"
+          ],
+          [
+            "Pseudomonas / Gram-negative bloodstream infection",
+            "400 mg IV q8h or 750 mg PO q12h",
+            "400 mg IV q12h or 500 mg PO q12h",
+            "400 mg IV q24h or 500 mg PO q24h",
+            "Same IHD reference",
+            "Same CVVHD reference"
+          ]
+        ],
+        "notes": "Separate PO from phosphate binders and polyvalent cations using product instructions; check QT, CNS, tendon and vascular risk. Oral step-down requires susceptibility and clinical stability.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Ciprofloxacin",
+            "url": "https://idmp.ucsf.edu/content/ciprofloxacin"
+          }
+        ]
+      }
+    },
+    "drug-073": {
+      "name": "Levofloxacin",
+      "source_entry": 17,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "500 or 750 mg daily depending on indication"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500 mg load then 250 mg q48h for standard; 750 mg then 500 mg q48h for pneumonia/severe GNR"
+        ],
+        [
+          "CRRT",
+          "750 mg load then 250 mg daily standard or 500 mg daily severe (UCSF)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">50",
+          "20–49",
+          "<20",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "UTI / standard IV or PO",
+            "500 mg q24h",
+            "500 mg once then 250 mg q24h",
+            "500 mg once then 250 mg q48h",
+            "500 mg once then 250 mg q48h",
+            "750 mg once then 250 mg q24h"
+          ],
+          [
+            "Pneumonia / Gram-negative bloodstream infection / Pseudomonas",
+            "750 mg q24h",
+            "750 mg q48h",
+            "750 mg once then 500 mg q48h",
+            "750 mg once then 500 mg q48h",
+            "750 mg once then 500 mg IV q24h"
+          ]
+        ],
+        "notes": "These are institutional selected regimens, not interchangeable with every label indication (including uncomplicated cystitis). Review QT, cations, CNS and tendon risk.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Levofloxacin",
+            "url": "https://idmp.ucsf.edu/content/levofloxacin"
+          }
+        ]
+      }
+    },
+    "drug-074": {
+      "name": "Moxifloxacin",
+      "source_entry": 18,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "400 mg daily"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "400 mg daily; no supplement"
+        ],
+        [
+          "CRRT",
+          "400 mg daily; review critical illness"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-079": {
+      "name": "Trimethoprim/sulfamethoxazole",
+      "source_entry": 19,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Cystitis/skin 160/800 mg q12h; PJP 15–20 mg TMP/kg/day divided"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Simple UTI/skin 80/400 mg daily after HD; severe GNR 2.5 mg TMP/kg daily; PJP 5 mg TMP/kg daily (UCSF protocol)"
+        ],
+        [
+          "CRRT",
+          "Simple infection 160/800 mg q12h; systemic GNR 10 mg TMP/kg/day divided; PJP 15 mg TMP/kg/day divided (UCSF)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">30",
+          "15–30",
+          "<15",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "SSTI / UTI PO",
+            "1 DS q12h",
+            "1 DS q24h",
+            "1 SS q24h",
+            "1 SS now then every evening",
+            "1 DS q12h"
+          ],
+          [
+            "PJP / CNS infection — TMP component",
+            "15 mg/kg/day divided q8–12h",
+            "7.5 mg/kg/day divided q12–24h",
+            "5 mg/kg q24h",
+            "5 mg/kg IV now then every evening",
+            "15 mg/kg/day IV divided q8–12h"
+          ],
+          [
+            "Systemic GNR / Nocardia / S. maltophilia — TMP component",
+            "10 mg/kg/day divided q8–12h",
+            "5 mg/kg/day divided q12–24h",
+            "2.5 mg/kg q24h",
+            "2.5 mg/kg now then every evening",
+            "10 mg/kg/day divided q8–12h"
+          ]
+        ],
+        "notes": "DS=160/800 mg; SS=80/400 mg. Weight and regimen are indication-specific; monitor potassium, CBC and renal function. Severe renal impairment may require an alternative or specialist supervision; no automatic dose calculation.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Trimethoprim/sulfamethoxazole",
+            "url": "https://idmp.ucsf.edu/content/tmp-smx-trimethoprim-sulfamethoxazole"
+          }
+        ]
+      }
+    },
+    "drug-065": {
+      "name": "Doxycycline",
+      "source_entry": 20,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "100 mg q12h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same; no supplement"
+        ],
+        [
+          "CRRT",
+          "Same"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          "No dialysis",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Selected systemic adult regimen",
+            "100 mg IV/PO q12h",
+            "100 mg IV/PO q12h",
+            "100 mg IV/PO q12h"
+          ]
+        ],
+        "notes": "No routine renal adjustment for this regimen; indication, pregnancy, age and cation interactions still matter.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Doxycycline",
+            "url": "https://idmp.ucsf.edu/content/doxycycline"
+          }
+        ]
+      }
+    },
+    "drug-091": {
+      "name": "Colistin (colistimethate sodium)",
+      "source_entry": 21,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7437259/",
+          "label": "International polymyxin consensus 2019 (R8–R9, RRT and polymyxin B recommendations)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2019 consensus R9: load 300 mg CBA (~9 MIU) IV over 0.5–1 h, first maintenance 12–24 h later; renal/MIC-specific maintenance. Specialist verification mandatory."
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "2019 R12 example for target Css,avg 2 mg/L: 130 mg CBA/day baseline (~3.95 MIU/day), plus after HD 40 mg CBA for 3 h or 50 mg CBA for 4 h (~1.2 or 1.6 MIU). Confirm units, session and TDM; do not use chemical CMS mg."
+        ],
+        [
+          "CRRT",
+          "2019 consensus R14: 440 mg CBA/day (~13.3 MIU/day) for target Css,avg 2 mg/L; high-risk PK-based reference, not universally valid at all effluent rates; specialist and TDM."
+        ],
+        [
+          "PD / SLED",
+          "2019 consensus R13: for SLED add 10% of baseline CMS daily dose per hour of SLED; specialist verification of regimen, units and dialysis duration required. No PD dosing established here."
+        ]
+      ]
+    },
+    "drug-092": {
+      "name": "Polymyxin B",
+      "source_entry": 22,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7437259/",
+          "label": "International polymyxin consensus 2019 (R8–R9, RRT and polymyxin B recommendations)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Consensus 2–2.5 mg/kg load then 1.25–1.5 mg/kg q12h; specialist"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "No routine renal adjustment in consensus; specialist dosing and monitoring"
+        ],
+        [
+          "CRRT",
+          "No routine renal adjustment; consult ID/TDM"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-087": {
+      "name": "Rifampin",
+      "source_entry": 23,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "600 mg daily for many adult indications (TB weight/indication protocol)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same routine dose; after HD convenient"
+        ],
+        [
+          "CRRT",
+          "Same routine dose"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-061": {
+      "name": "Clindamycin",
+      "source_entry": 24,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "600 mg IV q8h or 450 mg PO q8h; 900 mg IV q8h toxin indication"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same; no supplement"
+        ],
+        [
+          "CRRT",
+          "Same"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          "No dialysis",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Uncomplicated infection",
+            "600 mg IV or 450 mg PO q8h",
+            "Same",
+            "Same"
+          ],
+          [
+            "Necrotizing SSTI / invasive GAS adjunct",
+            "900 mg IV q8h",
+            "Same",
+            "Same"
+          ]
+        ],
+        "notes": "No routine renal adjustment; monitor diarrhea / C. difficile risk. Source control and appropriate companion therapy remain essential.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Clindamycin",
+            "url": "https://idmp.ucsf.edu/content/clindamycin"
+          }
+        ]
+      }
+    },
+    "drug-009": {
+      "name": "Amoxicillin/clavulanate",
+      "source_entry": 25,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "875/125 mg PO q12h (selected adult indications)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500/125 mg PO daily after HD (UCSF most indications); US label may require different supplementation; do not use 875 mg routine ESRD tablet"
+        ],
+        [
+          "CRRT",
+          "500/125 mg PO q12h (UCSF most indications); other sites differ"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">30",
+          "10–29",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Most indications, immediate-release PO",
+            "875/125 mg q12h",
+            "500/125 mg q12h",
+            "500/125 mg q24h",
+            "500/125 mg once then every evening (UCSF)",
+            "500/125 mg q12h"
+          ]
+        ],
+        "notes": "US labeling excludes the 875/125 strength when GFR <30; label and institutional IHD schedules differ (label adds replacement doses during/end HD). Do not combine them. Verify formulation and local protocol; high-dose bacteremia regimens are not included here.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Amoxicillin/clavulanate",
+            "url": "https://idmp.ucsf.edu/content/amoxicillin-clavulanate"
+          },
+          {
+            "label": "DailyMed — renal impairment, section 2.6",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52ab3500-d088-4693-acea-9b83c0843f66"
+          }
+        ]
+      }
+    },
+    "drug-080": {
+      "name": "Metronidazole",
+      "source_entry": 26,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "500 mg q8–12h depending site"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500 mg IV/PO q12h intra-abdominal infection or q8h other indications (UCSF); align after HD where feasible"
+        ],
+        [
+          "CRRT",
+          "Same indication-specific UCSF interval"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">10",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Intra-abdominal / bacteremia (not C. difficile) IV or PO",
+            "500 mg q12h",
+            "500 mg q12h",
+            "500 mg q12h",
+            "500 mg q12h"
+          ],
+          [
+            "Other indications IV or PO",
+            "500 mg q8h",
+            "500 mg q12h",
+            "500 mg q8h",
+            "500 mg q8h"
+          ]
+        ],
+        "notes": "Institutional schedules; verify hepatic function and prolonged-use neurotoxicity. Not a universal C. difficile regimen.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Metronidazole",
+            "url": "https://idmp.ucsf.edu/content/metronidazole"
+          }
+        ]
+      }
+    },
+    "drug-083": {
+      "name": "Nitrofurantoin",
+      "source_entry": 27,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "100 mg monohydrate/macrocrystals q12h for 5 days in suitable patients"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Avoid in ESRD/HD; inadequate urinary levels and toxicity"
+        ],
+        [
+          "CRRT",
+          "Avoid in severe renal dysfunction/CRRT; alternative"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-084": {
+      "name": "Fosfomycin",
+      "source_entry": 28,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "PO 3 g once for eligible cystitis; IV product-specific"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Oral: no reliable universal HD regimen; avoid in anuric patient. US IV Contepo UCSF: 4 g initial then 4 g post-HD only; do not extrapolate to other IV products."
+        ],
+        [
+          "CRRT",
+          "IV Contepo UCSF: 8 g q12h; oral not interchangeable"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-085": {
+      "name": "Fosfomycin",
+      "source_entry": 28,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "PO 3 g once for eligible cystitis; IV product-specific"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Oral: no reliable universal HD regimen; avoid in anuric patient. US IV Contepo UCSF: 4 g initial then 4 g post-HD only; do not extrapolate to other IV products."
+        ],
+        [
+          "CRRT",
+          "IV Contepo UCSF: 8 g q12h; oral not interchangeable"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-035": {
+      "name": "Aztreonam",
+      "source_entry": 29,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2 g q8h for serious infection"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "2 g IV initial then daily in evening, after HD (UCSF protocol; label differs)"
+        ],
+        [
+          "CRRT",
+          "2 g q12h"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-026": {
+      "name": "Cefiderocol",
+      "source_entry": 30,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=75c0c785-38e0-4049-a6fb-b77581f5b35c&type=display",
+          "label": "Fetroja FDA labeling, renal/CRRT dosing and PK"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2 g q8h over 3 h at CrCl 60–119; ARC needs q6h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "CrCl 60–119: 2 g q8h; ≥120: 2 g q6h; 30–59: 1.5 g q8h; 15–29: 1 g q8h; <15: 0.75 g q12h. All over 3 h. Confirm label and residual function."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "0.75 g q12h over 3 h, after HD on session days"
+        ],
+        [
+          "CRRT",
+          "Label by effluent: ≤2 L/h 1.5 g q12h; 2.1–3 L/h 2 g q12h; 3.1–4 L/h 1.5 g q8h; ≥4.1 L/h 2 g q8h; all 3 h"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-036": {
+      "name": "Aztreonam/avibactam",
+      "source_entry": 31,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217906s000lbl.pdf",
+          "label": "Emblaveo FDA label 2025, section 2"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        },
+        {
+          "url": "https://doi.org/10.1093/jac/dkag409",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Load 2.67 g then 2 g q6h over 3 h at CrCl >50 (total combination)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Load 1.33 g then 0.9 g q12h over 3 h; after HD"
+        ],
+        [
+          "CRRT",
+          "Insufficient data; specialist PK review"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-040": {
+      "name": "Sulbactam/durlobactam",
+      "source_entry": 32,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0167aec-a89d-4e96-afe5-2ccf3e89fe72",
+          "label": "Xacduro FDA label, section 2.2, 2.3"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37182534/",
+          "label": "Kaye et al., ATTACK, Lancet Infect Dis 2023, PMID 37182534"
+        },
+        {
+          "url": "https://doi.org/10.1128/aac.01674-23",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1 g + 1 g q6h over 3 h at CrCl 45–129"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Dose 2 g total: CrCl ≥130 q4h; 45–129 q6h; 30–44 q8h; 15–29 q12h; <15 as HD initiation regimen. All 3 h infusion."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "2 g total q12h for first 3 doses, then q24h for initiating at CrCl <15; administer after HD"
+        ],
+        [
+          "CRRT",
+          "No established numeric regimen in reviewed source"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-033": {
+      "name": "Meropenem/vaborbactam",
+      "source_entry": 33,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e237fd0f-3050-42a3-b43e-b6fb4824e93d",
+          "label": "Vabomere FDA label, 2026 section 2"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "4 g total (2+2) q8h over 3 h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Uses MDRD eGFR: ≥50 4 g q8h; 30–49 2 g q8h; 15–29 2 g q12h; <15 1 g q12h. All over 3 hours."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "1 g total q12h, one dose after HD on HD days"
+        ],
+        [
+          "CRRT",
+          "2 g total q8h (UCSF)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-034": {
+      "name": "Imipenem/cilastatin/relebactam",
+      "source_entry": 34,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be32f468-738b-40df-a425-591e12f65159",
+          "label": "Recarbrio FDA label, section 2"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8532761/",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1.25 g total (500/500/250 mg) q6h over 30 min"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "500 mg total (200/200/100 mg) q6h; after HD and time intervals from session per label"
+        ],
+        [
+          "CRRT",
+          "No confirmed UCSF regimen; specialist review"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-025": {
+      "name": "Ceftolozane/tazobactam",
+      "source_entry": 35,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31658965/",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1.5 g q8h cUTI/cIAI; 3 g q8h pneumonia"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "cUTI/cIAI: 750 mg load then 150 mg q8h; pneumonia: 2.25 g load then 450 mg q8h; after HD on session days. UCSF extended 3 h vs labeled 1 h"
+        ],
+        [
+          "CRRT",
+          "No UCSF established regimen; specialist based on modality/effluent/MIC"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-069": {
+      "name": "Eravacycline",
+      "source_entry": 36,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "1 mg/kg q12h over about 60 min"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "No adjustment"
+        ],
+        [
+          "CRRT",
+          "No established CRRT-specific adjustment; review severe illness"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-066": {
+      "name": "Minocycline",
+      "source_entry": 37,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "200 mg load then 100 mg q12h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Usual 100 mg q12h after 200 mg load; UCSF AMR example 200 mg q12h is off-label and exceeds renal label ceiling of 200 mg/day; specialist only"
+        ],
+        [
+          "CRRT",
+          "No validated universal CRRT regimen; expert selection"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "drug-039": {
+      "name": "Ceftazidime/avibactam",
+      "source_entry": 38,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9c2803f-dc9c-4b19-b4a3-8303bc8c15fd",
+          "label": "Avycaz FDA label, renal dose table (section 2)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "IDSA 2026 AMR guidance, published 30 July 2026 (final expert guidance)"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "2.5 g q8h over 2 h (label); extended infusion institutional"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Using Cockcroft–Gault CrCl: >50 2.5 g q8h; 31–50 1.25 g q8h; 16–30 0.94 g q12h; 6–15 0.94 g q24h; ≤5 0.94 g q48h. US label 2 h."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "US label CrCl ≤5: 0.94 g q48h after HD; UCSF selected severe infections 0.94 g daily over 3 h, individualized. Do not combine."
+        ],
+        [
+          "CRRT",
+          "2.5 g q8h over 3 h (UCSF)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antifungal-drug-fluconazole": {
+      "name": "Fluconazole",
+      "source_entry": 39,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+          "label": "IDSA candidiasis final guideline 2016, recommendations 1–5"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/content/fluconazole",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Selected candidemia 800 mg load then 400 mg daily; site/species-specific"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Full indicated loading dose; maintenance protocol 400 mg after HD for severe susceptible infections (UCSF); label full indicated dose after HD and reduced dose on non-HD days; do not combine"
+        ],
+        [
+          "CRRT",
+          "Severe infection UCSF 800–1200 mg/day divided; specialist MIC/effluent review"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">50",
+          "≤50, no dialysis",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Repeated systemic treatment maintenance",
+            "100% of indication-specific dose",
+            "50% of indication-specific dose",
+            "Label: full dose after HD; reduced doses on other days",
+            "UCSF severe infection reference: 800–1200 mg/day IV/PO divided q12–24h; specialist review"
+          ]
+        ],
+        "notes": "Choose organism and site-specific initial dose separately; an initial loading dose is generally not reduced simply for kidney impairment. Single-dose vaginal candidiasis does not require renal adjustment under label. CVVHD may clear drug substantially; no extrapolation to other modalities.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Fluconazole",
+            "url": "https://idmp.ucsf.edu/content/fluconazole"
+          },
+          {
+            "label": "DailyMed — fluconazole renal impairment",
+            "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91adb548-9875-47e9-8054-578ed8c7572e"
+          }
+        ]
+      }
+    },
+    "antifungal-drug-itraconazole": {
+      "name": "Itraconazole",
+      "source_entry": 40,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43ded1aa-f825-40fe-aa9a-addd36a07f06",
+          "label": "Itraconazole FDA labeling, renal PK"
+        },
+        {
+          "url": "https://www.medicines.org.uk/emc/medicine/42332/spc",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Frequently 200 mg once or twice daily depending on site/formulation; loading for systemic disease per guideline"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Oral: no fixed renal adjustment established; small PK studies no meaningful HD effect; TDM"
+        ],
+        [
+          "CRRT",
+          "Limited CRRT data; use TDM; avoid automatic IV cyclodextrin extrapolation"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antifungal-drug-voriconazole": {
+      "name": "Voriconazole",
+      "source_entry": 41,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+          "label": "IDSA candidiasis final guideline 2016, recommendations 1–5"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25645660/",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "IV 6 mg/kg q12h x2 then 4 mg/kg q12h; adult PO labeled regimen differs"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "No active drug renal adjustment; prefer PO if feasible (SBECD IV vehicle accumulates with CrCl <50); no supplement"
+        ],
+        [
+          "CRRT",
+          "Active-drug dose often unchanged; SBECD may be removed by CRRT but assess delivered therapy and TDM"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antifungal-drug-amphotericin-b-deoxycholate": {
+      "name": "Amphotericin B deoxycholate",
+      "source_entry": 42,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+          "label": "IDSA candidiasis final guideline 2016, recommendations 1–5"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6495018/",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "0.5–1 mg/kg daily commonly, indication-specific (verify product maximum)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "No routine supplemental dose; individualize indication and toxicity"
+        ],
+        [
+          "CRRT",
+          "Limited CRRT-specific dosing; same active drug not predictably removed; expert"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antifungal-drug-liposomal-amphotericin-b": {
+      "name": "Liposomal Amphotericin B",
+      "source_entry": 43,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+          "label": "IDSA candidiasis final guideline 2016, recommendations 1–5"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7925490/",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "3–5 mg/kg daily usually; disease-specific higher doses require specialist"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same disease-specific dose; no supplement"
+        ],
+        [
+          "CRRT",
+          "Same disease-specific dose in UCSF (example 5 mg/kg daily invasive disease)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antiviral-acyclovir": {
+      "name": "Acyclovir",
+      "source_entry": 44,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/content/acyclovir-iv",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "IV HSV encephalitis 10 mg/kg q8h; PO depends on indication"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "IV non-CNS HSV 2.5 mg/kg daily, CNS/disseminated 5 mg/kg daily after HD (UCSF); PO HSV 200 mg q12h, VZV 400 mg q12h (local protocol; label may differ)"
+        ],
+        [
+          "CRRT",
+          "IV non-CNS 5 mg/kg q24h, CNS/disseminated 10 mg/kg q12h (UCSF)"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ],
+      "reviewed": {
+        "review_date": "2026-12-28",
+        "scope": "Adult selected institutional reference regimens, not individualized orders",
+        "bands": [
+          ">50",
+          "25–50",
+          "10–25",
+          "<10",
+          "IHD",
+          "CVVHD"
+        ],
+        "rows": [
+          [
+            "Non-CNS HSV IV",
+            "5 mg/kg q8h",
+            "5 mg/kg q12h",
+            "5 mg/kg q24h",
+            "2.5 mg/kg q24h",
+            "2.5 mg/kg now then every evening",
+            "5 mg/kg q24h"
+          ],
+          [
+            "HSV encephalitis / disseminated VZV IV",
+            "10 mg/kg q8h",
+            "10 mg/kg q12h",
+            "10 mg/kg q24h",
+            "5 mg/kg q24h",
+            "5 mg/kg now then every evening",
+            "10 mg/kg q12h"
+          ]
+        ],
+        "notes": "IV only; oral dosing differs. Weight selection in obesity must follow local protocol. Monitor renal function, mental status, hydration and infusion duration; review exact cutoffs with label.",
+        "refs": [
+          {
+            "label": "UCSF IDMP — Acyclovir",
+            "url": "https://idmp.ucsf.edu/content/acyclovir-iv"
+          }
+        ]
+      }
+    },
+    "antiviral-valacyclovir": {
+      "name": "Valacyclovir",
+      "source_entry": 45,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/content/valacyclovir",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "Zoster 1 g q8h; genital HSV indication-specific"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Zoster 500 mg daily after HD; HSV dose depends on treatment/prophylaxis; UCSF 500 mg daily example"
+        ],
+        [
+          "CRRT",
+          "Insufficient data; prefer regimen-specific acyclovir with expert review"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antiviral-ganciclovir": {
+      "name": "Ganciclovir",
+      "source_entry": 46,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=993151ed-cea7-49a7-a967-fac3e9b3c85f",
+          "label": "Ganciclovir FDA labeling, induction/maintenance renal dosage"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24145543/",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "5 mg/kg q12h induction, then 5 mg/kg q24h maintenance (normal renal)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "1.25 mg/kg after each HD (induction); 0.625 mg/kg after each HD maintenance/prophylaxis; typically 3x/week"
+        ],
+        [
+          "CRRT",
+          "2.5 mg/kg q12h treatment; 2.5 mg/kg q24h prophylaxis (UCSF CVVHD), adjust flow"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antiviral-valganciclovir": {
+      "name": "Valganciclovir",
+      "source_entry": 47,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d0bbc91-27f6-29bc-e063-6394a90a0027",
+          "label": "Valganciclovir FDA labeling, sections 2.5 and 8.6"
+        },
+        {
+          "url": "https://doi.org/10.1093/cid/ciaa537",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "900 mg q12h induction, 900 mg daily maintenance/prophylaxis (normal renal)"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Use indication- and formulation-specific renal bands from linked label or institutional source; no automatic interpolation. Reassess in AKI and changing renal replacement."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "FDA: tablets should not be used in HD (CrCl <10); IV ganciclovir preferred. Some transplant protocols use off-label oral schedules; no routine HD tablet recommendation here."
+        ],
+        [
+          "CRRT",
+          "UCSF off-label 450 mg daily treatment or q48h prophylaxis; expert review, IV preferred if unstable"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antiviral-oseltamivir": {
+      "name": "Oseltamivir",
+      "source_entry": 48,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "UCSF IDMP – adult IHD/CVVHD dosing (accessed 2026-12-26; expert institutional protocol, not regulatory labeling)"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis",
+          "label": "UCSF IDMP – non-dialysis adult dosing (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+          "label": "CDC influenza clinical recommendations, Table 3 (accessed 2026-12-26)"
+        },
+        {
+          "url": "https://www.cdc.gov/flu/pdf/professionals/antivirals/Antiviral-Medications-Table3.pdf",
+          "label": "CDC influenza dosage table, treatment & prophylaxis"
+        },
+        {
+          "url": "https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "75 mg q12h for 5 days treatment (uncomplicated); prophylaxis 75 mg daily"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Treatment CrCl >60 75 mg q12h; 31–60 30 mg q12h; 11–30 30 mg daily; ESRD HD/CAPD see above."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Treatment 30 mg promptly then after each HD within 5 days; CDC prophylaxis 30 mg after alternate HD sessions (not a fixed weekly schedule)"
+        ],
+        [
+          "CRRT",
+          "75 mg q12h treatment UCSF CVVHD; individualize"
+        ],
+        [
+          "PD / SLED",
+          "CAPD regimen explicitly above; do not extrapolate to APD."
+        ]
+      ]
+    },
+    "antiviral-entecavir": {
+      "name": "Entecavir",
+      "source_entry": 49,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a1cbf7e-0352-aa3b-080c-222a6423ecd8",
+          "label": "Entecavir FDA label, renal dose table section 2.4"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=046e61c9-9298-4b2e-b76e-b26b81fecd20&setid=046e61c9-9298-4b2e-b76e-b26b81fecd20",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "0.5 mg daily usual; 1 mg daily lamivudine-refractory or decompensated disease"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "Tablet intervals for usual 0.5 mg: CrCl ≥50 q24h, 30–49 q48h, 10–29 q72h, <10/HD/CAPD q7d. Usual 1 mg indication can use q48h and q72h at corresponding bands, then q7d. Daily solution alternatives in label."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "0.5 mg every 7 days usual or 1 mg every 7 days for corresponding 1 mg indication, after HD; alternative daily oral solution per label"
+        ],
+        [
+          "CRRT",
+          "Unestablished; consult HBV/renal pharmacist"
+        ],
+        [
+          "PD / SLED",
+          "CAPD: label same interval as HD, no HD timing requirement."
+        ]
+      ]
+    },
+    "antiviral-tenofovir-df-tdf": {
+      "name": "Tenofovir disoproxil fumarate (TDF)",
+      "source_entry": 50,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418",
+          "label": "Viread FDA label, renal dosing"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "300 mg q24h"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "CrCl ≥50 q24h; 30–49 q48h; 10–29 q72–96h; HD q7d/12 hours of cumulative dialysis; no established CrCl <10 without HD schedule."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "300 mg every 7 days or after ~12 cumulative hours of HD, after session; typical 3x4-h HD"
+        ],
+        [
+          "CRRT",
+          "No validated universal CRRT schedule; specialist"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    "antiviral-tenofovir-af-taf": {
+      "name": "Tenofovir alafenamide (TAF)",
+      "source_entry": 51,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2",
+          "label": "Vemlidy FDA label, adult HBV and HD"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "25 mg daily with food"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "No adjustment at CrCl ≥15 or chronic HD; not recommended <15 without chronic HD."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "25 mg daily with food; give after HD on session days; not recommended below CrCl 15 without chronic HD"
+        ],
+        [
+          "CRRT",
+          "Insufficient data"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    }
+  },
+  "unlinked_source_records": [
+    {
+      "name": "Sofosbuvir/Velpatasvir",
+      "source_entry": 52,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f30631a-ee3b-4cfe-866b-964df3f0a44f",
+          "label": "Epclusa FDA label, sections 2.6, 7, 8.6, 12.3, 14.6"
+        },
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2022/11/KDIGO-2022-Hepatitis-C-in-CKD-Guideline.pdf",
+          "label": "KDIGO 2022 HCV in CKD final guideline, Chapter 2, Figure 1, p S144"
+        },
+        {
+          "url": "https://www.hcvguidelines.org/guidance/patients-with-renal-impairment/",
+          "label": "AASLD/IDSA HCV guidance: persons with renal impairment"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31195062/",
+          "label": "Borgia et al., J Hepatol 2019, PMID 31195062"
+        },
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=996466df-f236-4804-b10f-838aa83231a1&type=display",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "400/100 mg daily for 12 weeks in typical eligible treatment-naive chronic HCV"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "No adjustment by renal impairment; ribavirin separate and individualized."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same 400/100 mg daily; no supplement, no required HD timing"
+        ],
+        [
+          "CRRT",
+          "No established regimen-specific CRRT data"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    },
+    {
+      "name": "Glecaprevir/Pibrentasvir",
+      "source_entry": 53,
+      "source_status": "pending_scientific_approval",
+      "source_refs": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bf99777-0401-9095-8645-16c6e907fcc0",
+          "label": "Mavyret FDA label, sections 2, 4, 7, 8.6, 12.3, 14.5"
+        },
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2022/11/KDIGO-2022-Hepatitis-C-in-CKD-Guideline.pdf",
+          "label": "KDIGO 2022 HCV in CKD final guideline, Chapter 2, Figure 1, p S144"
+        },
+        {
+          "url": "https://www.hcvguidelines.org/guidance/patients-with-renal-impairment/",
+          "label": "AASLD/IDSA HCV guidance: persons with renal impairment"
+        },
+        {
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1704053",
+          "label": "Gane et al., EXPEDITION-4, NEJM 2017, DOI 10.1056/NEJMoa1704053"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bf99777-0401-9095-8645-16c6e907fcc0",
+          "label": "Audit source"
+        }
+      ],
+      "source_draft_rows": [
+        [
+          "Normal renal function",
+          "300/120 mg daily (three 100/40 tablets together with food); 8 weeks typical eligible treatment-naive"
+        ],
+        [
+          "Renal impairment, no dialysis",
+          "No adjustment across renal impairment; hepatic contraindication is independent."
+        ],
+        [
+          "Intermittent high-flux HD",
+          "Same; not significantly removed; no supplement"
+        ],
+        [
+          "CRRT",
+          "Insufficient CRRT-specific data"
+        ],
+        [
+          "PD / SLED",
+          "No independently confirmed PD or SLED regimen in this draft. For PD peritonitis, use ISPD-specific IP regimens, not these systemic HD doses."
+        ]
+      ]
+    }
+  ]
+}
